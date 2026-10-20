@@ -50,6 +50,7 @@
 
 # Juodzbalis et al. 2026 (JADES Type 1 AGN census), arXiv v2 table tab:all_objecs: GS-210600 is printed with the
 # Dec of the first row (GS-30148179, -27.77985). JADES 210600 is at -27.77204 in Perez-Gonzalez+24, Kocevski+25,
-# Kokorev+24, Barro+25 (DJA) and Rinaldi+25, with the same RA (53.16611) and z (6.31).
+# Kokorev+24, Barro+25 (DJA) and Rinaldi+25, with the same RA (53.16611) and z (6.31); Comastri+26 (Type 1 table, objects
+# taken from Juodzbalis+25) prints -27.7720397.
 - {paper: juodzbalis2026, id: JADES-GS-210600, dec: -27.77204,
    reason: "Juodzbalis+26 table repeats the Dec of GS-30148179 (-27.77985, 28\" off) for GS-210600; Dec of JADES 210600 from Perez-Gonzalez+24 (JADES-GS-53.16611-27.77204), matching Kocevski+25 and Barro+25"}
