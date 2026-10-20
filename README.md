@@ -61,7 +61,8 @@ added; put their arXiv ID in `data/arxiv_ignore.yaml` with a short reason so the
 Published tables sometimes contain slips (swapped positions, a wrong digit). `objects.csv` always
 stays exactly as published; fixes go in `data/corrections.yaml` with the reason and the independent
 source of the corrected value, and the web page marks those entries as corrected. The current fixes
-cover position mix-ups in Yue+24 and Perger+25, a Dec typo in Lin+26, and a Dec slip in Zhang+25.
+cover position mix-ups in Yue+24 and Perger+25, a Dec typo in Lin+26, a Dec slip in Zhang+25, two
+mistyped positions in Jones+25, and a repeated Dec in Juodžbalis+26.
 
 ## How objects are merged
 
