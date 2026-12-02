@@ -1,0 +1,420 @@
+arxiv,title,class,reason,table_source,n_objects
+2611.41581,Inflationary Origins of Not-Quite-Primordial Black Holes,b,"theory (inflationary origin of PBH seeds for LRDs), no objects",none,
+2611.41482,From Little Red Dots to Living Worlds: Following the First Prebiotic Molecules Through Cosmic Time,b,"theory (prebiotic molecules in LRDs), no objects",none,
+2611.40984,Constraining the Fraction of Little Red Dots in JADES Protoclusters at $3 \leq z < 6$,d,JADES IDs only (Dark Horse broad-line objects); no coordinates,arXiv LaTeX (IDs only),
+2611.37914,DAJE-JWST Spectroscopy of the Lensed Little Red Dot A2744-QSO1: A Massive Black Hole Enshrouded in Dense Gas,c,single object A2744-QSO1 (new DAJE spectra); already in zoo (furtak2023),none,1
+2611.37832,Radio constraints on obscuring columns in local LRD analogues,b,"radio free-free constraints on published local LRD analogues; modelling, no new objects",none,
+2611.37786,JWST/MIRI analysis of star formation and supermassive black hole growth from cosmic dawn to cosmic noon,b,MIRI population study of star formation and black-hole growth; no LRD object table,none,
+2611.36572,The imprint of synchronized-pair seeding of LRDs with direct collapse black holes,b,"theory (direct-collapse pair seeding of LRDs), no objects",none,
+2611.34743,Black holes in little red and blue dots drive no superwinds in the first 1.5 billion years,a,"Zenodo sources.csv lists 157 identifiers (139 LRDs, 18 little blue dots) with RA/Dec/z; 145 in zoo, 12 new (11 LBDs); sample_is_lrd false",Zenodo 24533555 (sources.csv),157
+2611.34144,Radio Emission From Low-redshift Little Red Dots,d,"radio study of 44 low-z LRDs compiled from lin2026, lin2026c, Ding+26, Park+26 and Lin, R.+25; positions only as J-names to 1 s / 1 arcsec",arXiv LaTeX (J-names),44
+2611.33798,Less massive black holes in faint hosts: SED fitting of Little Red Dots within the Black Hole Star scenario,c,"all 22 tabulated objects are zoo objects (barro2025, degraaff2026)",arXiv LaTeX,22
+2611.29615,Velocity-Window Dependence of the Broad H$α$ Width-Luminosity Relation in Little Red Dots,c,"known RUBIES/JADES LRDs by ID (degraaff2026, wang2026)",none,
+2611.28209,"Quasi-hostless LRDs with intrinsically red, faint UV continua",c,"all 5 objects are zoo objects (weibel2026, degraaff2026)",arXiv LaTeX,5
+2611.27856,"Hotter than Little Red Dots: Two Quasars with $T\sim10^4\,\mathrm{K}$ blackbody-like continua at $z\sim4$",a,2 broad-line objects (BBQs); sample_is_lrd false,arXiv LaTeX,2
+2611.26685,Little Red Dots at Cosmic Noon: Spectroscopy Reveals Declining Abundance but a Non-Evolving Luminosity Function Shape,a,spectroscopic-target table (~24 rows; 31 of 39 coordinate rows in zoo via lyon2026/ma2026); 266-candidate table promised online,arXiv LaTeX,24
+2611.26620,Little Red Dots from Primordial Vacuum Bubbles,b,"theory (PBHs from vacuum bubbles), no objects",none,
+2611.24387,Radio emission from a local Little Red Dot: a challenge to the ionized cocoon scenario,c,objects are the local LRDs of lin2026,arXiv LaTeX,
+2611.22316,Lord/Egg of the LRDs: One geometry for its many faces,c,objects are the local LRDs of lin2026,arXiv LaTeX,
+2611.21838,Super-Eddington Accretion onto Compact Objects: Theory Meets Observation,b,"review of super-Eddington accretion, no objects",none,
+2611.12861,Little Red Dots from Primordial Black Holes: Non-Gaussianity and Accretion Evade $μ$-Distortion Constraints,b,"theory (PBHs, non-Gaussianity), no objects",none,
+2611.09397,Where the red rise stops: JWST/MIRI reveals a near-infrared turnover in the Little Red Dot Abell2744-QSO1,c,single object A2744-QSO1 (MIRI imaging); already in zoo (furtak2023),none,1
+2611.07006,Black Hole Seeds and Little Red Dots: Connecting Formation and Growth with a JWST Multi-Cycle Treasury Program,b,"JWST multi-cycle treasury programme white paper, no objects",none,
+2611.05349,"UV spectra of little red dots: Broad-line N/C, gas recycling and black hole masses",b,UV-line analysis of known LRDs; no coordinate table,none,
+2611.03819,Towards Self-consistent Modeling of Quasi-Stars and their NLTE Spectra: Implications for Little Red Dots,b,"theory (quasi-star NLTE spectra), no objects",none,
+2611.03812,The STARfall pathway: forging intermediate-mass black holes through stellar collisions in dense star clusters,b,"theory (stellar collisions / IMBH formation), no objects",none,
+2611.03801,"Ly$α$ in Compact Broad-Line Emitters, Including Little Red Dots, Is More Closely Linked to the Host Galaxy than to the Broad-Line Nucleus",d,12 CBE objects listed by ID only; no coordinates,arXiv LaTeX (IDs only),12
+2611.00202,A Supermagnified Little Red Dot with a Resolved Host,b,"single lensed LRD (""Best Friend"", MACS1423); no coordinates printed",none,1
+2611.00195,EMBER: A Little Red Dot Candidate at $z_{\rm spec}=10.36$ in the Seed Black Hole Era,a,"single LRD at z=10.36 (EMBER, COSMOS); position given in the text; not in zoo",arXiv LaTeX (text),1
+2610.37852,Core-collapse universality for inelastic self-interacting dark matter halos,b,theory (SIDM core collapse); LRDs mentioned only in body,none,
+2610.37643,"What shapes the bright end of the UV luminosity function? Stellar mass, star-formation variability, and dust in JADES",b,"UV luminosity function of JADES galaxies, not an LRD sample; LRDs mentioned only in body",none,
+2610.36089,Heavy Seeds and the Multi-scale Fueling of Early Supermassive Black Holes and Little Red Dots,b,"simulations (heavy seeds), no objects",none,
+2610.35570,SPAM: Survey Overview and JWST/NIRCam Multi-Band Photometry Catalog,b,"general NIRCam photometry catalogue (SPAM/CEERS), not an LRD sample; LRDs mentioned only in body",none,
+2610.34552,Multiphase Gas Structure in JWST Little Red Dots,b,"theory (multiphase gas in LRD envelopes), no objects",none,
+2610.33297,Initial Conditions of Magnetized AGN Accretion Disks from Cloud Capture and Disruption,b,"theory (magnetized accretion discs), no objects",none,
+2610.33155,"$El\ Ascua$: An ultra-luminous, radio-loud, Compton-thick AGN at $z\sim 3.8$ hiding in plain sight revealed by MINERVA multi-band MIRI observations",b,single Compton-thick MIRI AGN (not an LRD); LRDs mentioned only in body,none,
+2610.32519,Scalar-Field Singularities and Cyclic Cosmology in Brans-Dicke Theory,b,theory (Brans-Dicke cosmology); LRDs mentioned only in body,none,
+2610.32430,Local Analogs of Little Red Dots: Clues to the X-ray Weakness,c,all 6 local LRDs are in lin2026b,arXiv LaTeX,6
+2610.31881,Semi-Analytic Predictions for Strong-Lensing Perturbers in Cold and Self-Interacting Dark Matter,b,theory (SIDM lensing perturbers); LRDs mentioned only in body,none,
+2610.31078,Self-Supervised Representation Learning for JWST Galaxy Images and Low Resolution Spectra,b,"machine-learning method (stellar masses), not an LRD sample; LRDs mentioned only in body",none,
+2610.29887,A Little Red Dot emerging from a nitrogen-rich UV-luminous galaxy with Very Massive Stars,b,single object (COLA1); no coordinates printed,none,1
+2610.29868,Evaluating Zero-Shot Anomaly Detection for Identifying Unusual Galaxy Morphologies in CEERS and NGDEEP,b,"anomaly-detection method for galaxy morphologies, not an LRD sample; LRDs mentioned only in body",none,
+2610.29070,The MAGE Project: Size Evolution and Disk Formation in Massive Galaxies at Cosmic Dawn,b,simulations (MAGE galaxy sizes); LRDs mentioned only in body,none,
+2610.28890,Not so Fast: Revised Calibration of SIDM Core Collapse,b,theory (SIDM core-collapse calibration); LRDs mentioned only in body,none,
+2610.28735,Discovery of a Broad-Line Active Galactic Nucleus at $z = 9.98$,a,"single broad-line AGN at z=9.98 (MoM-BL-z10, UDS); not in zoo; sample_is_lrd false",arXiv LaTeX,1
+2610.28723,"Poisson Clustering and Seed Effect of PBHs: Implications for Microlensing, Gravitational Waves, Little Red Dots and Ultra-Faint Dwarf Galaxies",b,"theory (PBH clustering), no objects",none,
+2610.28720,The Balmer Absorber Strength Problem of Little Red Dots,b,"theory (Balmer absorber strength), no objects",none,
+2610.27076,Balmer breaks in accreting super-massive black hole binaries,b,theory (Balmer breaks from SMBH binary discs); LRDs mentioned only in body,none,
+2610.26727,Cosmological implications of two mock TianQin standard siren catalogs generated under different background cosmological models,b,"gravitational-wave cosmology forecast, unrelated; LRDs mentioned only in body",none,
+2610.26560,PRISMS/U13151. A Glimpse into the Earliest Phases of Galaxy Formation through an Ultra-Faint System $\approx$ 500 Myr after the Big Bang,b,single faint z~10 galaxy (not an LRD); LRDs mentioned only in body,none,
+2610.23806,Clustering of JWST LRDs. Implications for PBHs and other early-forming seeds,b,"theory (LRD clustering vs PBH seeds) from published abundances, no objects",none,
+2610.23089,Maximal efficiency of geometric beaming and polarization of highly super-Eddington X-ray sources,b,theory (geometric beaming of super-Eddington sources); LRDs mentioned only in body,none,
+2610.21524,Direct measures of black hole masses through cosmic time,b,review / white paper on direct BH mass measurements; LRDs mentioned only in body,none,
+2610.20722,An Attenuation Bump at z=9.3: Probing Dust Diversity at Cosmic Dawn,b,single z=9.3 galaxy with UV bump (not an LRD); LRDs mentioned only in body,none,
+2610.20719,Wandering intermediate-mass black holes and off-nuclear tidal disruption events from early star clusters,b,"theory (wandering IMBHs, off-nuclear TDEs); LRDs mentioned only in body",none,
+2610.20709,How Little Red Dots Turn Blue: Evolution of Kelvin-Helmholtz Contracting Black Hole Envelopes and Observational Diagnostics,b,"theory (contracting black-hole envelopes), no objects",none,
+2610.20697,A Vision for Little Red Dots in the Low-Redshift Universe with ALMA2040,b,"ALMA2040 vision / mock observations, no objects",none,
+2610.19838,A heterogeneous set of unusual quasars selected from astrometry and broad-band photometry,b,unusual quasars selected from Gaia astrometry; not an LRD sample,none,
+2610.19317,Deep X-ray View of a Distant Protocluster Anchored by a Quasar at $z=6.63$: No Evidence for Enhanced X-ray AGN Activity,b,"X-ray AGN in a z=6.63 quasar protocluster, not an LRD sample; LRDs mentioned only in body",none,
+2610.18986,Scalar-Assisted Growth of Supermassive Black Holes: Boson-Mass Windows and Observational Constraints,b,theory (scalar-assisted BH growth); LRDs mentioned only in body,none,
+2610.18968,"The Dance of the Little Red Dots: Spectroscopy of Two Blue Companions at z = 3.9 and 5.5 Reveals Young, Metal-Poor Starbursts Merging with Their LRDs within a Few Hundred Myr",b,two LRD-companion pairs; no coordinates printed,none,2
+2610.18960,How JWST is Revolutionizing Our View of Early Galaxy Formation,b,review of JWST early-galaxy results; LRDs mentioned only in body,none,
+2610.17559,A radio counterpart of the local little-red-dot J092359+415736,c,single local LRD J092359+415736 (lin2026b),arXiv LaTeX,1
+2610.15255,Anisotropic Radiation in Super-Eddington Active Galactic Nuclei: The Responsivity of Broad-Line Regions to Continuum Variability,b,"reverberation of local super-Eddington AGN, not LRDs",none,
+2610.12577,"The road to $H_0$, $Ω_m$, and $w$ with a global neutrino-telescope network",b,"theory (neutrino-telescope cosmology forecast), no objects",none,
+2610.08964,Can LISA See Inside the Little Red Dots?,b,"theory (LISA inspirals in LRDs), no objects",none,
+2610.03877,Internal Radiative Feedback Triggers Global Collapse and Direct-Collapse Black Hole Formation in Metal-free Atomic-Cooling Haloes,b,"simulations (direct-collapse BH formation), no objects",none,
+2609.36002,Connecting the Dots: Prospects for Detecting Multi-Source Inflation through Scale-Dependent and Stochastic Bias of Little Red Dots,b,"theory (inflation constraints from LRD clustering), no objects",none,
+2609.35991,Enhanced density fluctuations: consequences for stellar dynamics and dark matter substructure,b,"theory (enhanced density fluctuations), no objects",none,
+2609.34903,Exploring the observed properties of JWST Little Red Dots with cosmological simulations and dust radiative transfer,b,"simulations + radiative transfer, no observed objects",none,
+2609.29072,High-z galaxies with the JWST and the ELT: Toward Ever-finer Detail,b,"review (JWST and ELT high-z galaxies), no objects",none,
+2609.27130,Search for High-Ionization Nebular Emission (SHINE). I. A Systematically Selected [Ne V] Sample at z > 3 with JWST/NIRSpec PRISM,a,25 [NeV] emitters; sample_is_lrd false; low priority,arXiv LaTeX,25
+2609.26999,The lifetimes and properties of Little Red Dots in the AMBRA simulation,b,"simulations (AMBRA LRD lifetimes), no observed objects",none,
+2609.26553,Constraining Inflation with Little Red Dots,b,"theory (inflation constraints from LRD clustering), no objects",none,
+2609.25349,Calcium Triplet Absorption is Common around Little Red Dots,b,"CaT absorption in known LRDs; no coordinates (most in zoo; GLIMPSE-17775 is not, see 2511.07515)",none,
+2609.24987,"EPOCHS-DR2 I: Expanded data release and properties of $6.5<z<16.5$ photometrically selected galaxies across NIRCam deep fields covering $\sim700\,\rm arcmin^2$ with the galfind software",d,34 LRDs; catalogue available on request only (Zenodo 18613231 is software),none,34
+2609.24588,LATED: Ly$α$-anchored photometric selection of candidate metal-free and extremely metal-poor star formation from the end of reionisation to cosmic noon,b,"Pop III candidate photometric selection (not LRDs), no LRD table",none,
+2609.22623,Balmer Absorption Series and Broad Metal Lines in Two Luminous Little Red Dots,c,"RUBIES-EGS-49140 and RUBIES-EGS-42046 (hviding2025, degraaff2026)",none,2
+2609.22507,Inflated Supermassive Stars as Little Red Dots and Progenitors of Supermassive Black Holes,b,"theory (inflated supermassive stars), no objects",none,
+2609.21337,A large overdensity of LRD-like galaxies discovered by JWST in the SPT2349-56 protocluster at z=4.30,a,11 ultra-red LRD-like galaxies in the SPT2349-56 protocluster; none in zoo; photometric,arXiv LaTeX,11
+2609.20920,Little Red Dots As Super-Eddington Fountain Flows,b,"theory (super-Eddington fountain flows), no objects",none,
+2609.20913,Free-Free Radio Emission from Little Red Dots as a Probe of Ionized Gas,b,"theory (free-free radio emission from LRDs), no objects",none,
+2609.20022,Rapid Dark Growth of Seed Black Holes in Self-Interacting Dark Matter,b,"theory (SIDM seed growth), no objects",none,
+2609.20021,Little Red Dots as a Transient Phase of Self-Interacting Dark Matter Assisted Black Hole Growth,b,"theory (SIDM-assisted BH growth), no objects",none,
+2609.16992,Lyman-$α$ forest 1D flux power spectrum constraints on QSO-assisted reionization models,b,"theory (Lya forest constraints on QSO reionization), no objects",none,
+2609.16122,A Dark-matter Origin of Little Red Dots: Early Seeding and Super-Bondi Accretion,b,"theory (dark-matter origin of LRDs), no objects",none,
+2609.13444,Host Galaxy UV Emission and Dust Reddening in Little Red Dots,b,re-analysis of 13 published LRD spectra; no object table,none,13
+2609.12049,Little Red Dots are Direct-Collapse Black Hole-Forming Galaxies,b,"theory (DCBH models compared with published spectra), no new objects",none,
+2609.11879,Learning JWST. I. A Foundation Model for New Population Discoveries and Morphology-Aware Photometric Redshift Measurements in the JADES Survey,a,"coordinate table, 8 objects not in zoo",arXiv LaTeX,
+2609.11094,"SPURS: An Ultra-deep View Inside the Compact, Nitrogen-Enriched Nuclei of Little Red Dots",a,"15 LRDs with UV spectra (SPURS/DIVER); 11 in zoo, 4 new (incl. GN-2004)",arXiv LaTeX,15
+2609.10803,The THRILS Factor: Investigating the properties of Little Red Dots (LRDs) at 3<z<6 with JWST/NIRSpec,a,"9 THRILS/C3PO LRDs in EGS; 4 in zoo, 5 new",arXiv LaTeX,9
+2609.10319,Extending the Little Red Dot population at intermediate redshift with VIPERS,a,14 VIPERS objects (4-decimal coordinates); facility ground,arXiv LaTeX,14
+2609.09274,Overmassive No More: The Case for Little Red Dots Hosting Black Hole Seeds as Massive as Single Supermassive Stars,b,"theory (supermassive-star BH masses for published LRDs), no new objects",none,
+2609.09271,The Ashes of Supermassive Stars: Globular Cluster-like Aluminum Enhancement in Little Red Dots,a,"4-5 LRDs; 3 in zoo, 1 new (GN-2004, also in 2609.11094)",arXiv LaTeX,5
+2609.09265,A Spectral Framework for Testing the Quasi-Star Hypothesis in Little Red Dots I: Weighing LRDs by Their Super-Eddington Luminosity Ratios---No Signs of Overmassive Black Holes,b,spectral modelling of 5 known LRDs; no coordinates (4 in zoo; CAPERS-UDS-23216 is not),none,5
+2609.09078,Small-Scale Clustering of Primordial Black Holes: The Little Red Dot Mass Function and the High-Redshift Galaxy Tension,b,"theory (PBH clustering), no objects",none,
+2609.08145,The Roman eXtreme Deep Field (RXDF),b,"Roman survey programme description, no objects",none,
+2609.07025,Between Little Red Dots and Star-Forming Galaxies: A Sequence in the Optical Continuum Slope,b,optical-slope sequence of LRDs and galaxies (population study); no object table,none,
+2609.06926,Little Red Dot Cosmology: A Matter-Era Baryon Acoustic Oscillations Probe of $Λ$CDM,b,"theory (BAO forecast with LRDs), no objects",none,
+2609.06239,Connecting the little dots in polarized light,b,polarization model of SDSS J1025+1402; theory,none,
+2609.00437,Formation of Heavy Seed Black Holes and Little Red Dots-like Compact Clusters in Metal-enriched Star-forming Regions,b,"simulations (heavy seeds in metal-enriched regions), no observed objects",none,
+2609.00115,Early Supermassive Black Holes and Little Red Dots Require Free-Fall Growth,b,"theory (free-fall SMBH growth), no objects",none,
+2609.00113,Weighing Little Red Dots with Transient Events,b,"theory (transient rates in LRDs), no objects",none,
+2609.00033,Lynx2030 Science Analysis Group: Final Report,b,"mission report (Lynx2030 SAG), no objects",none,
+2608.30459,Broad-band host measurements of little red dots and similar compact nuclei require source-conditioned polychromatic PSFs,b,"method paper (polychromatic PSFs for host fits), no object table",none,
+2608.29727,Primordial Black Hole Seeds for Little Red Dots in $f(R)$ Gravity,b,"theory (PBH seeds in f(R) gravity), no objects",none,
+2608.29011,Can Little Red Dots Contribute To The Early Universe Cosmic Dust Budget?,b,"theory (dust production by LRDs), no objects",none,
+2608.28975,Little Red Dots as Shock-Powered High-Energy Neutrino Sources,b,"theory (LRDs as neutrino sources), no objects",none,
+2608.28745,Super-Eddington Little Blue Dots May Reionize Helium Too Early,b,"theory (helium reionization by LBDs), no objects",none,
+2608.27596,Formation of black hole stars via star--black hole collisions,b,"theory (star-black hole collisions), no objects",none,
+2608.25021,The ionizing properties of JWST's compact broad-line emitters,a,20 blue broad-line emitters,arXiv LaTeX,20
+2608.23671,"More Numerous and Bluer: Companions of the Brightest Little Red Dots Differ from Control Galaxies at $>3σ$, Hinting at Synchronized Black Hole Seed Formation",b,companion statistics of 253 LRDs from earlier catalogues; no object table,none,253
+2608.23498,The Road to Normalcy: Environment-Driven Evolutionary Pathways for Primordial Black Holes,b,"simulations (PBH seeds and environment), no observed objects",none,
+2608.21522,Beyond orientation: Evidence for distinct physical regimes among Little Red Dots and Little Blue Dots,d,280 sources; catalogue promised on GitHub on publication,none,280
+2608.16200,A Radio-Bright Local Little Red Dot Analog,b,"radio study of one local LRD analogue (J2048-0024); not in zoo, radio position only",none,1
+2608.14534,ATLAS. IV. A JWST+MUSE Demographic Study of Ly$α$ Profiles in Little Red Dots,a,44 LRDs + 9 type-1 + 11 type-2 AGN; 32 of 43 LRDs in zoo,arXiv LaTeX,64
+2608.12487,Ripples in the OCEANS: Broad Line Variability of Little Red Dots,c,all 6 objects are zoo objects (taylor2025),arXiv LaTeX,6
+2608.10832,ATLAS. III. Dust Around Little Red Dots: Hydrogen Line Ratios beyond Dust-free Non-Case B Models,c,all 22 objects are zoo objects (lin2026c and others),arXiv LaTeX,22
+2608.05283,Emission line formation in scattering dominated media: implications for LRDs,b,"theory (line formation in scattering media), no objects",none,
+2608.05267,Where did all the Little Red Dots go? The abundance of LRD analogues among objects with broad lines at $z < 0.35$,a,9 local LRDs (SDSS); facility SDSS,arXiv LaTeX,9
+2608.04101,Implications of Broad [O III] 4364 and UV Line Emission in Two Little Red Dots at z ~ 7 - 8,c,"RUBIES-EGS-49140 and CAPERS-EGS-8752 (degraaff2026, hviding2025)",none,2
+2608.02739,Galaxy-LRD Strong Lenses: A Missing Population?,b,"theory (predicted galaxy-LRD strong lenses), no objects",none,
+2608.01647,NEXUS: Spectral Variability of Little Red Dots and Blue Active Galactic Nuclei at $2 \lesssim z \lesssim 6$,a,"32 rows in Table1.txt, 25 in zoo",arXiv source (Table1.txt),32
+2608.00297,How greedy is the Universe? An entropy ledger and a causal envelope for early black hole growth,b,"theory (entropy budget of BH growth), no objects",none,
+2607.28715,Misaligned or chaotic? A strong break of axial symmetry in the local LRD J1025 revealed with VLT/FORS2 spectropolarimetry,c,single local LRD J1025+1402 (lin2026),none,1
+2607.26269,ATLAS. II. Extremely High Incidence of Balmer Line Absorption with Predominant Blueshifts in LRDs: Statistical Insights through Comparison with Type 1 AGNs,a,"literature compilation of Balmer absorbers (53 positions, 47 in zoo); low priority",arXiv LaTeX,53
+2607.22835,Unsupervised selection and characterisation of Little Red Dots in JWST surveys with manifold learning,d,ranked candidate list promised on GitHub upon acceptance,none,
+2607.20617,A dust-free hierarchically nested supermassive-star model for James Webb Space Telescope Little Red Dots,b,"theory (nested supermassive-star model), no objects",none,
+2607.19057,"An (in)complete NIRSpec census of Balmer absorption in Type 1 AGN -- radiation-driven outflows in little red dots, quasars and variable stars",c,all 16 parsed rows are zoo objects (juodzbalis2026),arXiv LaTeX,47
+2607.17448,Optically Thick Outflow Driven by Supercritical Accretion May Explain Little Red Dots,b,"theory (supercritical outflow model), no objects",none,
+2607.09647,Spatial decomposition of Little Red Dots with JWST/NIRSpec IFU into broad-line red cores and narrow-line blue host galaxies,c,all 5 IFU targets are zoo objects (matthee2024),arXiv LaTeX,5
+2607.07698,Tracing the Evolution of the Balmer Break from Cosmic Dawn to Cosmic Noon with JWST,b,Balmer-break galaxy population study; not an LRD sample,none,
+2607.02666,The MIRI Early Obscured-AGN Wide Survey (MEOW): A Population of Hidden AGN at $z \gtrsim 5$ Revealed by JWST/MIRI Imaging,b,MIRI-selected obscured AGN; out of zoo scope,arXiv LaTeX,
+2606.31515,"The metallicities of little red dot host galaxies: LRDs are metal poor, but not pristine",b,host metallicities of known LRDs; no object table,none,
+2606.30802,A Census of the 200 Most Massive Galaxies Spectroscopically Observed with JWST at zspec $\sim$3-15,b,"massive-galaxy sample, not an LRD selection",none,
+2606.30757,Unveil the nature of JWST-AGN and Little Red Dots with SKAO continuum surveys,b,"SKAO forecast, no objects",none,
+2606.30711,"Little Red Dots as Intermediate Mass, Super-Eddington Engines: Insights from Type IIn Supernovae and The 1837-1856 Great Eruption of $η$ Carinae",b,"interpretation (LRDs vs SNe IIn / eta Car), no new objects",none,
+2606.30253,No evolution in the number density of little red dots from cosmic dawn to cosmic noon,a,"18 objects, 3 in kapoor2026",arXiv LaTeX,18
+2606.29607,General Relativistic Shock Wave Solutions with Black Hole Formation: The Singular Isothermal Sphere Case,b,"theory (GR shock solutions), no objects",none,
+2606.28296,Memoirs of the curvaton: non-perturbative non-Gaussianity and supermassive primordial black holes,b,"theory (curvaton PBHs), no objects",none,
+2606.27427,"SEEDZ: Rapid Galaxy Assembly as a Pathway to Supermassive Stars, Dense Stellar Environments and Massive Black Hole Seeds",b,"simulations (SEEDZ), no observed objects",none,
+2606.23778,Constraints on the Gas Geometry Surrounding Little Red Dots through Narrow-Line Diagnostics,a,"18 objects; 14 in zoo, 4 new in GOODS-S",arXiv LaTeX,18
+2606.23683,Little Red Dots on FIRE: Exploring the formation and observational signatures of ultra-compact early galaxies,b,"simulations (FIRE ultra-compact galaxies), no observed objects",none,
+2606.21614,"Little Red and Blue Dots: AGN-excited narrow lines, Lyman-$α$ emission, and resemblance to standard quasars",d,"JADES IDs only, no coordinates; 35 of 41 IDs are zoo objects, 6 Dark Horse IDs (GS 13064, 160128, 165902, 175773, 215262, 634042) are not",arXiv LaTeX (IDs only),41
+2606.21105,Little Red Dots as Supermassive Counterparts of SS 433: A Hyper-Eddington Accretion Framework,b,"theory (hyper-Eddington SS 433 analogy), no objects",none,
+2606.18342,"Compact Core, Extended Reach: A Bipolar kpc-Scale Elongation in a Little Red Dot at $z \approx 5.5$",c,"single LRD JADES-GS-204851 (barro2025, asada2026)",none,1
+2606.12509,The nature of `little blue dots',b,radiative-transfer models (little blue dots); theory,none,
+2606.12355,UV-to-optical insights into the BH$^*$ model in little red dots,d,"99 LRDs; Zenodo 22057251 has only the appendix PDF, no coordinates",none,99
+2606.11345,"JADES: the mass-metallicity relation at $z=1-10$. New calibrations, extremely metal-poor galaxies, and chemical diversity",b,"JADES mass-metallicity relation of star-forming galaxies, not an LRD sample",none,
+2606.10160,Aether-SHELLQs: JWST integral-field spectroscopy of candidate obscured quasars at z ~ 6,b,"six ground-selected obscured quasar candidates at z~6 (SHELLQs), not LRDs; out of zoo scope",none,
+2606.09970,Through the Veil: Ly$α$ Illuminates the Host Galaxies of Little Red Dots,c,all 34 tabulated objects are zoo objects (degraaff2026),arXiv LaTeX,34
+2606.09726,ATLAS. I. A Scaling Relation of LRDs between Broad H$α$ and Bolometric Luminosities: Enhanced Broad H$α$ Emission Relative to Low-$z$ Type 1 AGN,a,37 LRDs + 23 non-LRDs; 56 of 61 in zoo,arXiv LaTeX,60
+2606.06585,"A Population of Red Galaxies with Very Strong Emission Lines at $z > 5$ Revealed by the NIRCam Medium Bands: ''Classic'' LRDs, Dusty Star-Forming Galaxies, and a Missing Population of LRDs",d,17 red emission-line galaxies listed by ID only,arXiv LaTeX (IDs only),17
+2606.06575,The quasi-star model for Little Red Dots: potential and challenges,b,"theory (quasi-star model), no objects",none,
+2606.05281,Little red dots as a cosmological probe: constraining $H_0$ with quasi-periodic pulsations,b,"theory (H0 from LRD pulsations), no objects",none,
+2606.04712,The Extreme Rarity and Physical Properties of Low-redshift AGNs with Balmer Absorption,b,low-z SDSS AGN with Balmer absorption (statistics); no LRD object table,none,
+2606.04711,"ABCD: The Nuclear Structure of the Little Red Dots Revealted through Absorption, Break, Continuum, and Decrement",c,all 14 objects are zoo objects (baccus2026),arXiv LaTeX,14
+2606.03522,"The UV Side of Little Red Dots: Red, Compact, and Iron-Enhanced Rest-UV Emission with a Strong Downturn around Ly$α$",b,rest-UV analysis of known LRDs; no object table,none,
+2606.03375,Little Red Dot progenitors from Compact Starbursts: A Natural Path to Early AGN Formation,b,"simulations (compact starbursts as LRD progenitors), no observed objects",none,
+2606.02773,Reduced incidence of little red dots at z < 3 based on number density and halo mass evolution,b,number-density and halo-mass modelling of LRDs at z<3; no object table,none,
+2606.02539,JWST's Little Red Dots as collapsed Supermassive Dark Stars,b,"theory (collapsed supermassive dark stars), no objects",none,
+2606.01870,Mass and Spin Growth of Very Massive Stars in Star Clusters Potentially Associated with Little Red Dots,b,"N-body simulations (very massive stars in clusters), no objects",none,
+2606.00258,OCEANS of Absorption: High-resolution NIRSpec Spectroscopy Reveals Diverse Balmer-line Absorption in Little Red Dots,c,"all 10 objects are zoo objects (kocevski2025, taylor2025)",arXiv LaTeX,10
+2606.00205,Ultraviolet diversity of Little Red Dots as a probe for direct-collapse black hole ages,b,"simulations (DCBH ages from UV), no observed objects",none,
+2605.31077,Super-Eddington accretion of black holes in early nuclear bursts gives birth to Little Red Dots,b,"theory (BH seeding model), no objects",none,
+2605.30414,A Rapid Evolution in the Observed Mbh/M* Relation at z > 3 Revealed via Spectro-photometric SED-Modeling,a,"34 objects (MRT on Zenodo 20419666); 32 in zoo, 2 new",Zenodo 20419666 (MRT),34
+2605.29895,Transient Signatures of Star-Envelope Collisions in Little Red Dots,b,"theory (star-envelope collision transients), no objects",none,
+2605.27903,Double Dots: Compact Pairs Mark Little Red Dots and High-Redshift Broad-line AGNs,a,63 compact pairs in Abell 2744; 27 in zoo,arXiv LaTeX,63
+2605.24264,A Redshift-based Red Selection of Dusty Star-forming Galaxies,b,DSFG colour selection in A2744; not an LRD sample,arXiv LaTeX,
+2605.24112,The Lumina Project: The Demographics of Active Galactic Nuclei from Quasars to Little Red Dots at $z\geq 3$,b,"simulations (Lumina AGN demographics), no observed objects",none,
+2605.21589,A Magnetized Black Hole Envelope Model for Little Red Dots,b,"theory (magnetized BH envelope), no objects",none,
+2605.16485,Halo-driven Origin and Evolution of Overmassive Black Holes and Little Red Dots,b,"theory (halo-driven overmassive BHs), no objects",none,
+2605.15263,Quenching of X-ray emission in little red dots by both Compton-thick gas and high accretion rates,b,"theory (X-ray quenching models), no objects",none,
+2605.14922,"DREAMS. JWST Spectroscopy of a $z=8.3$ Galaxy with an ALMA Dust Continuum Detection: Early Dust, Very High $T_{\rm dust}$, and a Multi-wavelength [OIII] Ratio Discrepancy",b,single z=8.3 dusty galaxy MACS0416-Y1 (not an LRD),none,
+2605.14233,"A new sample of Little Red Dots at $z<0.45$ in DESI DR1: Broad Balmer lines, low ionization spectrum and no variability",a,9 local LRDs from DESI DR1 (8 in lin2026c) + 11 ambiguous sources; facility ground,arXiv LaTeX,9
+2605.12141,"Non-LTE atmosphere models of very luminous sources and their applicability to Little Red Dots, quasi-stars, and similar objects",b,"theory (non-LTE atmosphere models), no objects",none,
+2605.07976,Testing the BH* model: A UV-to-optical spectral fitting of The Cliff,c,single object The Cliff (spectral fitting); already in zoo (degraaff2025),none,1
+2605.05074,"Little red dots as obscured little blue dots: relative abundances, luminosities, and black-hole masses",b,"theory (LRD/LBD unification from published LFs), no objects",none,
+2605.04685,"Compact, AGN-hosting Dwarf Galaxies with ""Little Red Dots""-like SEDs in the Local Universe",b,local compact AGN dwarfs with LRD-like SEDs; no object table,none,
+2604.25991,The GlimmIr: Spectroscopic Variability in a z~7 LRD Indicates Rapid Changes in Both the Narrow and Broad Line Regions,c,single LRD RUBIES-EGS-49140 (hviding2025),none,1
+2604.22924,Supermassive stars with embedded stellar black hole cores: dense assembling star clusters as faint multiple Little Red Dot systems,b,"simulations (supermassive stars in clusters), no objects",none,
+2604.19988,Pulsational mass loss from supermassive stars creates the compact shells of Little Red Dots,b,"theory (supermassive-star pulsational mass loss), no objects",none,
+2604.16539,Predicting Supermassive Black Hole-Host Mass Offsets from Broadband Photometry Across Cosmological Simulations with Forecasts for LSST,b,"simulations / ML forecast, no observed objects",none,
+2604.14551,"Discovery of low-redshift analogues to ""Little Red Dots"" in DESI: A later evolutionary stage of compact LRDs?",a,5 low-z LRD analogues from DESI; none in zoo; facility ground,arXiv LaTeX,5
+2604.13000,How I Wonder What You Are -- JWST's Little Red Dots do not TWINKLE,c,variability of GOODS-N LRDs from zhang2026c; table positions given to 3 decimals only,arXiv LaTeX,
+2604.11677,Do little red dots really form a distinct class of astronomical objects?,b,statistical comparison of LRDs with other AGN; no object table,none,
+2604.09399,Paschen Jumps in Little Red Dots: Evidence for Nebular Continua,b,Paschen jumps in a subset of known LRDs; no object table,none,
+2604.09177,The Cliff: A Metal-Poor Little Red Dot Hosting an Overmassive Black Hole at $z = 3.55$,c,The Cliff (degraaff2025),none,1
+2604.08687,GLIMPSED: Direct evidence for a fast active galactic nucleus-driven outflow from a z=6.64 little red dot host galaxy,c,single object GLIMPSE 329380 (baccus2026),arXiv LaTeX,1
+2604.07138,The Way We Tally Becomes the Tale: the Impact of Selection Strategies on the Inferred Evolution of Little Red Dots Across Cosmic Time,d,412 photometric LRDs in JADES; no table in the source,none,412
+2604.04216,Wings of little dots: Exponential broad lines from a stratified BLR,b,"theory (stratified BLR exponential wings), no objects",none,
+2604.03563,SPURS: Evidence for Clumpy Neutral Envelopes and Ionized IGM Surrounding Little Red Dots in Abell 2744 from Ultra-Deep Rest-UV Spectroscopy,c,"Abell2744-QSO1 and UNCOVER-2476 (furtak2023, labbe2025)",none,2
+2604.03370,Holes in the BH$^\star$? AGN signatures in the FUV spectrum of a black-hole dominated Little Red Dot at $z=7.04$,c,Abell2744-QSO1 (furtak2023),none,1
+2604.01684,Smoluchowski Coagulation Equation and the Evolution of Primordial Black Hole Clusters,b,"theory (PBH cluster coagulation), no objects",none,
+2604.01304,Supermassive Primordial Black Holes from a Catalyzed Dark Phase Transition for Little Red Dots,b,"theory (dark phase transition PBHs), no objects",none,
+2603.29652,Constraints on the host galaxy and AGN properties of three z > 6 JWST AGN from NOEMA observations,c,"all 3 targets are zoo objects (comastri2026, juodzbalis2026, harikane2023)",arXiv LaTeX,3
+2603.28335,"A Black Hole Star at Cosmic Noon: Extreme Balmer break, photospheric continuum, and broad absorption by thick winds in a Little Red Dot at z=1.7",c,single LRD PAN-BH*-1 (weibel2026),arXiv LaTeX,1
+2603.26872,"A cosmological framework for stellar collisions at high redshift in proto-globular clusters, nuclear star clusters, and Little Red Dots",b,"theory (stellar collisions in dense systems), no objects",none,
+2603.24700,"A PANORAMIC of UV-optical morphologies of ""Little Red Dots"": Two groups of LRDs distinguished by UV half-light radius",d,PANORAMIC LRD sample; no object table in the source,none,
+2603.22277,Little Red and Blue Dots: simply stratified Broad Line Regions,c,all LRDs in the 32-row table are zoo objects (matthee2024 and others; GOODS-N RAs printed as RA-360); the rest are X-ray quasars,arXiv LaTeX,32
+2603.21714,A quasi-star is born: formation and evolution of accreting quasi-stars as a pathway to Little Red Dots at non-zero metallicity,b,"theory (quasi-star formation), no objects",none,
+2603.17967,JWST Reveals Two Overmassive Black Hole Candidates in Dwarf Galaxies at z $\approx$ 0.7: Pushing Black Hole Searches into the Dwarf-Galaxy Regime,b,"two z~0.7 compact dwarfs with IR excess (Pelias, Neleus); not LRDs",arXiv LaTeX (text),2
+2603.17667,The Engine and its Flows: Little Red Dot spectra are shaped by the column densities of their gas envelopes,a,"18 broad-Halpha sources; 17 in zoo, 1 new (ALT-69688); Dec sign typo for FRESCO-GS-13971",arXiv LaTeX,18
+2603.15761,Out of oxygen: Extremely metal-poor galaxy candidates identified at $2.5 < z < 6.5$ with deep JADES medium-band imaging,b,extremely metal-poor galaxy candidates (not LRDs),none,
+2603.15736,Halo assembly bias in the early Universe: a clustering probe of the origin of the Little Red Dots,b,"theory (halo assembly bias / clustering), no objects",none,
+2603.13736,Blackbody Quasar and Radio Source (BBQSORS): A Candidate of Transitional Little Red Dots with a $T\sim10^4\ K$ Blackbody Spectrum,a,"single radio-loud blackbody quasar at z=1.715 (Subaru/PFS, EGS area); facility ground; sample_is_lrd false",arXiv LaTeX,1
+2603.10162,The X-ray weakness of Little Red Dots and JWST-selected AGN: comparison with local AGN in different accretion regimes,b,X-ray weakness compared with local AGN; no new object table,none,
+2603.02317,Synthetic Spectral Library of Optically Thick Atmospheres for Little Red Dots,b,"theory (synthetic spectral library of thick atmospheres), no objects",none,
+2603.01668,A Unified Explanation for JWST Little Red Dots and High-Redshift Low-Mass Disk-like Galaxies: Prolate Galaxies Viewed End-on vs Side-on,b,"theory (orientation of prolate galaxies), no objects",none,
+2602.23310,"Extreme Emission Line Galaxies in CEERS Are Powered by Star Formation, not AGN",b,extreme emission-line galaxies in CEERS; not an LRD sample,none,
+2602.22386,Little Red Dots as Obscured Little Blue Dots: A Super-Eddington Unification Model,b,"theory (super-Eddington unification model), no objects",none,
+2602.21002,Constraints on dynamically-formed massive black holes in Little Red Dots from X-ray non-detections,b,"theory (X-ray constraints on dynamically formed BHs), no objects",none,
+2602.20247,Little Red Dots: One Photometric Tag Concealing Diverse Spectroscopic Flavors of Massive Star Formation and Black Hole Activity,d,"249 LRDs; v3 source has no object table, Zenodo 22206191 has stacked spectra only",none,249
+2602.17329,MIDIS: The identification of deep MIRI-red sources as candidates for extreme Balmer-break and line emitting galaxies at high-z,b,MIRI-red sources (Balmer-break / line-emitter candidates); not an LRD selection,arXiv LaTeX,8
+2602.15952,Gas Accretion versus BH Merger driven Growth Modes of Supermassive Black Holes and Implications for the Little Red Dots,b,"simulations (BH growth modes), no observed objects",none,
+2602.15935,Little Red Dots as Globular Clusters in Formation,b,"theory (LRDs as forming globular clusters), no objects",none,
+2602.15929,Toward Black Hole Stars: supermassive black hole growth in nuclear clusters via stellar-object and gas accretion,b,"theory (BH growth in nuclear clusters), no objects",none,
+2602.14496,"Back to Normal Again: Possible Destinies of JWST overmassive SMBHs and ""Little Red Dots"" in the View of Shin-Uchuu Simulation",b,"simulations (Shin-Uchuu), no observed objects",none,
+2602.12548,The Structure and Evolution of LRDs: Insights from JWST NIRSpec Medium and High Resolution Spectroscopy at $z\sim4$,c,"JADES IDs, all zoo objects (degraaff2026)",arXiv LaTeX (IDs),
+2602.12325,Direct pathway to the Early Supermassive Black Holes: A Red Super-Eddington Quasar in a Massive Starburst Host at $z=7.2$,a,single red quasar GNz7q at z=7.19; not in zoo; sample_is_lrd false,arXiv LaTeX,1
+2602.06954,Spectral Appearance of Self-gravitating Disks Powered by Stellar Objects: Universal Effective Temperature in the Optical Continuum and Application to Little Red Dots,b,"theory (self-gravitating discs), no objects",none,
+2602.06024,Water absorption confirms cool atmospheres in two little red dots,c,WIDE-EGS-2974 and UNCOVER-20698 (degraaff2026),none,2
+2602.05135,Growth of High-Redshift Quasars from Fermion Dark Matter Seeds,b,"theory (fermion dark-matter seeds), no objects",none,
+2602.02702,Connecting the Dots: UV-Bright Companions of Little Red Dots as Lyman-Werner Sources Enabling Direct Collapse Black Hole Formation,a,"85 rows, 83 in zoo; new A68-LRD1, A383-LRD1",arXiv LaTeX,85
+2601.22214,"The Little Blue and Red Dots Rosetta Stones: Non-Gaussian broad lines, hot dust, and X-ray weakness",c,"GS-3073 and GN-28074 (comastri2026, juodzbalis2024)",none,2
+2601.22213,Little Red Dots on FIRE: The Ability of Bursty Galaxies to Host an Abundant Population of High-Redshift AGN,b,"simulations (FIRE bursty galaxies), no observed objects",none,
+2601.21676,Little Red Dots and Supermassive Black Hole Seed Formation in Ultralight Dark Matter Halos,b,"theory (ultralight dark matter seeds), no objects",none,
+2601.20929,Little Red Dot $-$ Host Galaxy $=$ Black Hole Star: A Gas-Enshrouded Heart at the Center of Every Little Red Dot,b,model of LRDs as host plus black-hole star; no object table,none,
+2601.18864,Inside the cocoon: a comprehensive explanation of the spectra of Little Red Dots,a,"53 LRDs with coordinates; 52 in zoo (degraaff2026), 1 new (GLIMPSE-17775, also 2511.07515)",arXiv LaTeX,53
+2601.17416,"The rest ultraviolet to infrared spectral energy distributions of heavily reddened quasars are ""V-shaped"" and hot-dust poor",b,63 heavily reddened quasars from ground surveys; out of zoo scope,arXiv LaTeX,63
+2601.16772,Improved measurements of the age of JWST galaxies at z=6-10,b,ages of JWST galaxies at z=6-10; not an LRD sample,none,
+2601.15960,JADES: A Prominent Galaxy Overdensity Candidate within the First 500 Myr,b,z~10.5 galaxy overdensity candidate in JADES (not LRDs),none,
+2601.14368,The Little Red Dots Are Direct Collapse Black Holes,b,"theory (LRDs as DCBHs), no objects",none,
+2601.11704,"Hedorah, the first yellow supergiant Kaiju star candidate at $z=3.7$ revealed by JWST behind AS1063",b,lensed yellow supergiant star (not an LRD),none,
+2601.11466,"Pseudo Little Red Dot: an Active Black Hole Embedded in a Dense and Dusty, Metal-Poor Starburst Galaxy at z=5.96",c,single object Pseudo-LRD-NOM (asada2026),arXiv LaTeX,1
+2601.11203,Little Red Dots as Hidden Neutrino Sources,b,"theory (LRDs as neutrino sources), no objects",none,
+2601.11125,Discovery of a gas-enshrouded broad-line AGN at z $\sim$ 7,b,single lensed broad-line AGN (A2744-z7DLA); no coordinates printed,none,1
+2601.09778,The X-Ray Dot: Exotic Dust or a Late-Stage Little Red Dot?,b,"single object (the X-Ray Dot, z=3.28); no coordinates printed",none,1
+2601.08936,A possible pathway to UHZ1-type systems at z~10 by heterogeneous mass primordial black holes as dark matter,b,"theory (PBH pathway to UHZ1-type systems), no objects",none,
+2601.06015,"VENUS: Two Faint Little Red Dots Separated by $\sim70\,\mathrm{pc}$ Hidden in a Single Lensed Galaxy at $z\sim7$",a,"two faint LRDs 70 pc apart (VENUS, lensed); not in zoo",arXiv LaTeX,2
+2601.04955,Overmassive black holes and little red dots naturally form in simulations,b,"simulations (Nature 657, 621), no observed objects",none,
+2601.00089,Little Red Dots: The Assembly of Early Supermassive Black Holes in the JWST Era,b,"review of LRDs, no object table",none,
+2601.00044,Born in the Dark: The Catastrophic Collapse of Fuzzy Dark Matter Solitons as the Origin of Little Red Dots,b,"theory (fuzzy dark-matter solitons), no objects",none,
+2512.19666,Primordial Black-Hole-Based Pathways to Little Red Dots,b,"theory (PBH pathways), no objects",none,
+2512.18000,The Clustering of Little Red Dots from Ultra-Strongly Self-Interacting Dark Matter,b,"theory (uSIDM clustering prediction), no objects",none,
+2512.17997,Pulsational Instability of Quasi-Stars: Interpreting the Variability of Little Red Dots,b,"theory (quasi-star pulsations), no objects",none,
+2512.16365,The AGN nature of strong CIII emitters in the Early Universe with JWST,b,"CIII] emitter sample, not an LRD selection",none,
+2512.14822,HELM's deep: Highly Extincted Low-Mass galaxies seen by JWST,b,highly extincted low-mass galaxies; not an LRD sample,none,
+2512.14066,Primordial Black Holes as Seeds for Extremely Overmassive AGN Observed by JWST,b,"theory (PBH seeds for A2744-QSO1), no new objects",none,
+2512.13957,From ASTRID to BRAHMA -- The role of overmassive black holes in little red dots in cosmological simulations,b,"simulations (ASTRID/BRAHMA), no observed objects",none,
+2512.11985,High-Redshift Galaxy Candidates at z > 6 as Revealed by JWST Observations of MACS0647,a,2 LRD rows of a 57-object catalogue,arXiv LaTeX,2
+2512.11665,Rapid sinking and efficient mergers of supermassive black holes in compact high-redshift galaxies,b,"simulations (SMBH mergers in compact galaxies), no observed objects",none,
+2512.11050,"Balmer Transition Signatures from Gas-Enshrouded, Dust-Poor Active Galactic Nuclei",b,"theory (Balmer transition signatures), no objects",none,
+2512.05180,Little red dot variability over a century reveals black hole envelope via a giant Einstein cross,a,two lensed LRDs behind RXCJ2211-0350 with image positions; not in zoo,arXiv LaTeX,2
+2512.05097,Highly-ionized gas in lensed z = 6.027 Little Red Dot seen through [OIII] 88$μ$m with ALMA,b,single lensed LRD at z=6.03; no coordinates printed,none,1
+2512.04208,A Black-Hole Envelope Interpretation for Cosmological Demographics of Little Red Dots,b,"theory (BH-envelope demographics), no objects",none,
+2512.03331,Radio Detection of a Local Little Red Dot,c,local LRD J1047+0739 radio (lin2026),arXiv LaTeX,1
+2512.03239,(Re)solving the Complex Multiscale Morphology and V-shaped Spectral Energy Distribution of a Newly Discovered Strongly Lensed Little Red Dot in A383,a,same multiply imaged LRD as 2512.02117; becomes (c) once that is ingested,arXiv LaTeX,1
+2512.03130,A Critical Evaluation of the Physical Nature of the Little Red Dots,b,"review of the nature of LRDs, no object table",none,
+2512.02117,VENUS: When Red meets Blue -- A multiply imaged Little Red Dot with an apparent blue companion behind the galaxy cluster Abell 383,a,"multiply imaged LRD (VENUS, 42.014 -3.526); not in zoo",arXiv LaTeX,1
+2512.02096,Discovery of two little red dots transitioning into quasars,a,two LRDs transitioning into quasars (COSMOS); not in zoo,arXiv LaTeX,2
+2512.02093,COSMOS-3D: Dense Circumnuclear Gas across Black Hole Growth Phases at z ~ 3,a,broad-line AGN in COSMOS-3D (same objects as 2512.02096); becomes (c) once that is ingested,arXiv LaTeX,2
+2511.16082,Too Quiet for Comfort: Local Little Red Dots Lack Variability over Decades,c,"three local LRDs J1022, J1025, J1047 (lin2026)",none,3
+2511.10725,Back to basics: Little Red Dots as galaxies and dust-obscured AGNs in a synthetic NIRCam sky simulated with L-GalaxiesBH,b,"simulations (synthetic NIRCam sky), no observed objects",none,
+2511.09278,Little red dots as embryos of active galactic nuclei,b,"theory (LRDs as AGN embryos), no objects",none,
+2511.08683,Bridging scales: Modeling suppressed Bondi accretion on black holes and its impact on galaxy growth,b,simulations (suppressed Bondi accretion); LRDs mentioned only in body,none,
+2511.08477,Supermassive Dark Stars and their remnants as a possible solution to three recent cosmic dawn puzzles,b,"theory (supermassive dark stars), no objects",none,
+2511.07714,Probing the Physical Origin of the Balmer Decrement in the Broad-line Region of Nearby Active Galactic Nuclei via Spectral Variability,b,variability of local AGN Balmer decrements (not LRDs),none,
+2511.07578,From Feedback-Free Star Clusters to Little Red Dots via Compaction,b,"theory (feedback-free starbursts to LRDs), no objects",none,
+2511.07515,The Deepest GLIMPSE of a Dense Gas Cocoon Enshrouding a Little Red Dot,a,single LRD GLIMPSE-17775 at z=3.50 (Abell S1063); not in zoo,arXiv LaTeX,1
+2511.05029,Discovery of an X-ray Luminous Radio-Loud Quasar at $z=3.4$: A Possible Transitional Super-Eddington Phase,b,"single radio-loud X-ray quasar at z=3.4 (eFEDS), not an LRD",none,
+2511.04210,"NANOGrav 15-year gravitational-wave signals from binary supermassive black-holes seeded by primordial black holes, and implications for the origins of Little Red Dots",b,"theory (PBH binaries and NANOGrav), no objects",none,
+2510.26990,Faint active galactic nuclei supplied 31-75% of hydrogen-ionizing photons at z>5,b,"ionizing budget from published AGN LFs, no object table",none,
+2510.25830,Extended Components of Little Red Dots in the Rest-Frame Optical,c,sample taken from Akins+24 (akins2025),arXiv LaTeX,
+2510.21709,"From nuclear star clusters to Little Red Dots: black hole growth, mergers, and tidal disruptions",b,"theory (nuclear star clusters to LRDs), no objects",none,
+2510.18142,Ultra-Strongly Self-Interacting Dark Matter: From Phenomenology to Astrophysical Observables,b,"theory (uSIDM framework), no objects",none,
+2510.17952,Evolutionary Tracks and Spectral Properties of Quasi-stars and Their Correlation with Little Red Dots,b,"theory (quasi-star evolutionary tracks), no objects",none,
+2510.08354,Mephisto: Self-Improving Large Language Model-Based Agents for Automated Interpretation of Multi-band Galaxy Observations,b,"LLM-agent method paper (Mephisto), no object table",none,
+2510.06408,The rise and fall of Little Red Dots could be driven by the environment,a,"""The Stingray"" LRD system in MACS1149 (CANUCS); not in zoo",arXiv LaTeX,3
+2510.06362,Evidence of violation of Case B recombination in Little Red Dots,c,"known LRDs (RUBIES-EGS-49140, JADES-GN-68797/73488/38147, CEERS-1244), all in zoo (hviding2025, degraaff2026, barro2025, taylor2025)",none,8
+2510.02801,A z ~ 0.4 Galaxy Reflecting the high-redshift Little Red Dots: An Extended Starburst with an Overmassive Black Hole,b,local LRD analogue J2048-0024 (also 2608.16200); J-name only,none,1
+2510.01322,Heavy seeds and the first black holes: Insights from the BRAHMA simulations,b,"simulations (BRAHMA heavy seeds), no observed objects",none,
+2510.00103,The warm outer layer of a Little Red Dot as the source of [Fe II] and collisional Balmer lines with scattering wings,c,GN-9771 (matthee2024),none,1
+2510.00101,Irony at z=6.68: a bright AGN with forbidden Fe emission and multi-component Balmer absorption,c,RUBIES-EGS-49140 (hviding2025),none,1
+2509.21236,"Limitations on Morphological Fitting for JWST ""Little Red Dots""",c,13 of 14 objects are zoo objects (kokorev2024),arXiv LaTeX,14
+2509.20455,BlackTHUNDER: Shedding light on a dormant and extreme little red dot at z=8.50,c,single UNCOVER LRD at z~8.5 (labbe2025),none,1
+2509.20453,On the Fate of Little Red Dots,b,"theory (fate of stellar-only LRDs), no objects",none,
+2509.19585,NEXUS: A Search for Nuclear Variability with the First Two JWST NIRCam Epochs,b,"NEXUS variability-selected nuclei; out of scope (like Sun+25, Young+25); catalogue described in the paper",none,
+2509.19422,Spectral Uniformity of Little Red Dots: A Natural Outcome of Coevolving Seed Black Holes and Nascent Starbursts,b,"theory (coevolving seeds and starbursts), no objects",none,
+2509.17484,Islands of Electromagnetic Tranquility in Our Galactic core and Little Red Dots that Shelter Molecules and Prebiotic Chemistry,b,"theory / essay (prebiotic chemistry), no objects",none,
+2509.10638,Radiation GRMHD Models of Accretion onto Stellar-Mass Black Holes: II. Super-Eddington Accretion,b,"simulations (GRMHD super-Eddington accretion), no objects",none,
+2509.09607,Discovery of Multiply Ionized Iron Emission Powered by an Active Galactic Nucleus in a z~7 Little Red Dot,c,"CEERS-10444 (kocevski2025, yue2024)",none,1
+2509.07611,Balmer Absorption in Iron Low-Ionization Broad Absorption Line Quasars,b,low-z FeLoBAL quasars with Balmer absorption (not LRDs),none,
+2509.07100,"Active galactic nuclei-heated dust revealed in ""little red dots""",b,stacking of 302 LRDs; no object table,none,
+2509.05434,What you see is what you get: empirically measured bolometric luminosities of Little Red Dots,c,"A2744-45924 and RUBIES-BLAGN-1 (labbe2024, wang2024)",none,2
+2509.03576,How similar are narrow-line Seyfert 1 galaxies and high-z type 1 AGN?,b,"review (NLS1s vs high-z type 1 AGN), no object table",none,
+2509.03571,Do Little Red Dots Vary?,b,"theory (LRD variability predictions), no objects",none,
+2509.03291,What Do Radio Emission Constraints Tell Us About Little Red Dots as Tidal Disruption Events?,b,"theory (radio constraints on TDE scenario) from published limits, no objects",none,
+2509.03283,A two-phase model of galaxy formation: IV. Seeding and growing supermassive black holes in dark matter halos,b,"theory (SMBH seeding model), no objects",none,
+2509.02664,Little Red Dots Are Nurseries of Massive Black Holes,b,"theory (LRDs as BH-seed nurseries), no objects",none,
+2509.02662,No Luminous Little Red Dots: A Sharp Cutoff in Their Luminosity Function,a,single bright ground-selected LRD candidate at z~4.6 (COSMOS); facility ground,arXiv LaTeX,1
+2508.21748,A direct black hole mass measurement in a Little Red Dot at the Epoch of Reionization,c,Abell2744-QSO1 (furtak2023),none,1
+2508.21678,Investigating Little Red Dots with UV Excess: Are They the High-Redshift Siblings of Blue Hot DOGs?,b,UV-excess LRDs; no object table,none,
+2508.20177,MEGA: Spectrophotometric SED Fitting of Little Red Dots Detected in JWST MIRI,c,"MIRI-detected LRDs; all 8 positions are zoo objects (kocevski2025, zhang2025)",arXiv LaTeX,8
+2508.19618,The BlueDOG at Cosmic Noon: A Possible Analog to Little Red Dots?,c,BlueDOG UNCOVER-29255 (kocevski2025),none,1
+2508.18358,The Missing Hard Photons of Little Red Dots: Their Incident Ionizing Spectra Resemble Massive Stars,b,photoionization modelling of LRD spectra; no object table,none,
+2508.16795,On the Variability Features of Active Galactic Nuclei in Little Red Dots,b,variability features of LRD AGN (models and statistics); no object table,none,
+2508.14897,Little Red Dots as Direct-collapse Black Hole Nurseries,b,"simulations (DCBH nurseries), no observed objects",none,
+2508.14155,Little Red Dots and their Progenitors from Direct Collapse Black Holes,b,"simulations (DCBH progenitors), no observed objects",none,
+2508.13541,Little Red reionization factories,b,"theory note (LRDs as reionization factories), no objects",none,
+2508.08768,"Impact of Resonance, Raman, and Thomson Scattering on Hydrogen Line Formation in Little Red Dots",b,"theory (resonance/Raman/Thomson scattering), no objects",none,
+2508.02792,Luminous Mid-IR Selected Obscured Quasars at Cosmic Noon in SDSS Stripe82 II: Spectroscopic Diversity and Broad H$α$ Emissions,b,mid-IR-selected obscured quasars in SDSS Stripe 82; out of zoo scope,none,
+2508.01372,A Nitrogen-rich AGN Powering a Large Ionizing Bubble at z=8.63,c,single AGN at z=8.63 in MACS1149 (taylor2026),arXiv LaTeX,1
+2508.00774,A Novel Formation Channel for Supermassive Black Hole Binaries in the Early Universe via Primordial Black Holes,b,"theory (PBH-driven SMBH binaries), no objects",none,
+2508.00057,Discovery of a Little Red Dot candidate at $z\gtrsim10$ in COSMOS-Web based on MIRI-NIRCam selection,a,single z>10 LRD candidate in COSMOS-Web (same object as 2611.00195); comparison table from literature,arXiv LaTeX,1
+2507.23774,"Lord of LRDs: Insights into a ""Little Red Dot"" with a low-ionization spectrum at z = 0.1",c,single local LRD (lin2026),arXiv LaTeX,1
+2507.22014,Little Red Dots as self-gravitating discs accreting on supermassive stars: Spectral appearance and formation pathway of the progenitors to direct collapse black holes,b,"theory (self-gravitating discs on supermassive stars), no objects",none,
+2507.20684,"A deep dive down the broad-line region: permitted OI, CaII and FeII emission in an AGN Little Red Dot at z=5.3",c,A2744-45924 (labbe2024),none,1
+2507.17833,Not-quite-primordial black holes seeded by cosmic string loops,b,"theory (cosmic-string seeds), no objects",none,
+2507.17738,Beyond the Dot: an LRD-like nucleus at the Heart of an IR-Bright Galaxy and its implications for high-redshift LRDs,a,single LRD-like nucleus in an IR-bright galaxy in GOODS-N; not in zoo; sample_is_lrd false,arXiv LaTeX,1
+2507.15556,"Signatures of Exploding Supermassive PopIII Stars at High Redshift in JWST, EUCLID and Roman Space Telescope",b,"theory (exploding supermassive Pop III stars), no objects",none,
+2507.12618,Supermassive Stars Match the Spectral Signatures of JWST's Little Red Dots,b,"theory (supermassive-star spectra vs published LRDs), no new objects",none,
+2507.09085,Little Red Dots As Late-stage Quasi-stars,b,"theory (late-stage quasi-stars), no objects",none,
+2507.08929,Ruling out dominant electron scattering in Little Red Dots' Rosetta Stone using multiple hydrogen lines,c,Rosetta Stone GN-28074 (juodzbalis2024),none,1
+2507.07190,The Balmer Break and Optical Continuum of Little Red Dots from Super-Eddington Accretion,b,"theory (super-Eddington Balmer break), no objects",none,
+2507.07171,Little Red Dots from Small-Scale Primordial Black Hole Clustering,b,"theory (PBH clustering), no objects",none,
+2507.04011,Investigating the Growth of Little Red Dot Descendants at z<4 with the JWST,b,statistical study of LRD descendants at z<4; no object table,none,
+2507.03230,Little Red Dots from Ultra-Strongly Self-Interacting Dark Matter,b,"theory (uSIDM seeding), no objects",none,
+2506.20634,The VLA Frontier Fields Survey: A 6GHz High-resolution Radio Survey of Abell2744,b,"VLA 6 GHz radio catalogue of Abell 2744; LRDs only stacked (no detections), no LRD table",none,
+2506.19589,Black Holes in the Red-sequence Elliptical Galaxies at Redshifts $\sim 0.7-2.5$: Not Dark Energy Source but Remnants of Little Red Dots,b,"theory (BHs in red-sequence ellipticals as LRD remnants), no objects",none,
+2506.17641,Dark Bondi Accretion Aided by Baryons and the Origin of JWST Little Red Dots,b,"theory (dark Bondi accretion), no objects",none,
+2506.14870,JADES and BlackTHUNDER: rest-frame Balmer-line absorption and the local environment in a Little Red Dot at z = 5,c,"JADES-GS-159717 (comastri2026, barro2025)",none,1
+2506.12141,A big red dot at cosmic noon,c,"single ""big red dot"" at cosmic noon (kapoor2026)",arXiv LaTeX,1
+2506.04004,Lonely Little Red Dots: Challenges to the AGN-nature of little red dots through their clustering and spectral energy distributions,d,"124 lonely LRDs; no table in v4 source, no journal MRT found",none,124
+2506.03244,"Cosmic Outliers: Low-Spin Halos Explain the Abundance, Compactness, and Redshift Evolution of the Little Red Dots",b,"theory (low-spin haloes), no objects",none,
+2506.02289,Radiation GRMHD Models of Accretion onto Stellar-Mass Black Holes: I. Survey of Eddington Ratios,b,"simulations (GRMHD accretion survey), no objects",none,
+2505.22600,Dust Budget Crisis in Little Red Dots,b,"theory (dust budget of LRDs), no objects",none,
+2505.22567,A black hole in a near-pristine galaxy 700 million years after the Big Bang,c,Abell2744-QSO1 (furtak2023),none,1
+2505.20439,The Properties of Little Red Dot Galaxies in the ASTRID Simulation,b,"simulations (ASTRID LRD counterparts), no observed objects",none,
+2505.18873,An upper limit of 10$^6$ M$_\odot$ in dust from ALMA observations in 60 Little Red Dots,c,60 LRDs taken from Akins+24 (akins2025),arXiv LaTeX,60
+2505.14768,X-ray properties of massive compact relic galaxies,b,local compact relic ellipticals (not LRDs),none,
+2505.14025,Quasar identifications from the slitless spectra: a test from 3D-HST,b,HST grism quasar candidates at z=0.8-1.6 (not LRDs),none,
+2505.12719,Composite spectrum of Little Red Dot from a standard inner disk and an unstable outer disk,b,"theory (composite disc spectrum), no objects",none,
+2505.09669,Chandra Rules Out Super-Eddington Accretion Models For Little Red Dots,b,Chandra stacking of LRDs; no new object table,none,
+2505.09542,A weak Ly$α$ halo for an extremely bright Little Red Dot: Indications of enshrouded SMBH growth,c,single object A2744-45924 (Lya halo); already in zoo (labbe2024),none,1
+2505.08885,XMM-Newton Conclusively Identifies an Active Galactic Nucleus in a Green Pea Galaxy,b,local Green Pea galaxy AGN (not an LRD),none,
+2505.06965,Black Hole Envelopes in Little Red Dots,b,"theory (black-hole envelopes), no objects",none,
+2505.06359,JWST/NIRSpec Observations of High Ionization Emission Lines in Galaxies at High Redshift,b,high-ionization emission-line galaxies; not an LRD sample (18 of 22 positions are zoo objects),arXiv LaTeX,22
+2505.06198,"The ""Dark-Matter Dominated"" Galaxy Segue 1 Modeled with a Black Hole and no Dark Halo",b,Segue 1 dynamical model (unrelated to LRDs),none,
+2505.05556,"Super-Eddington accretion in high-redshift quasar hosts: Black-hole driven outflows, galaxy quenching, and the nature of little red dots",b,"simulations (super-Eddington quasar hosts), no observed objects",none,
+2505.05322,The Emergence of Little Red Dots from Binary Massive Black Holes,b,"theory (binary massive BHs), no objects",none,
+2505.04825,SHELLQs. Bridging the Gap: JWST Unveils Obscured Quasars in the Most Luminous Galaxies at z > 6,b,SHELLQs ground-selected luminous obscured quasars at z>6 observed with JWST; out of zoo scope (not LRDs),none,
+2505.03183,The Physical Nature of the Off-centered Extended Emission Associated with the Little Red Dots,c,"UNCOVER LRDs MSA 13821, 10686, 45924, 41225 (greene2024, labbe2024)",none,4
+2504.11566,Tracking the assembly of supermassive black holes: a comparison of diverse models across cosmic time,b,"semi-analytic models (SMBH assembly), no observed objects",none,
+2504.08039,Bridging Quasars and Little Red Dots: Insights into Broad-Line AGNs at $z=5-8$ from the First JWST COSMOS-3D Dataset,a,"13 broad-line AGN in COSMOS; 6 in zoo, 7 new",arXiv LaTeX,13
+2504.07196,Joint Survey Processing. III. Compact Oddballs in the COSMOS Field -- Little Red Dots and Transients,b,"HST grism follow-up of 7 ground-selected z~6 AGN candidates, one LRD-like; appendix MRT is a general grism catalogue",arXiv source (MRT),7
+2504.01852,Deciphering the Nature of Virgil: An Obscured AGN Lurking Within an Apparently Normal Lyman-α Emitter During Cosmic Reionization,c,single object Virgil (zhang2025),none,1
+2504.00172,Evidence for evolutionary pathway-dependent black hole scaling relations,b,"theory (pathway-dependent BH scaling relations), no new objects",none,
+2504.00075,Massive Black Holes Seeded by Dark Matter -- Implications for Little Red Dots and Gravitational Wave Signatures,b,"theory (dark-matter seeds), no objects",none,
+2503.23710,Formation of the Little Red Dots from the Core-collapse of Self-interacting Dark Matter Halos,b,"theory (SIDM core collapse), no objects",none,
+2503.16595,Little red dots as young supermassive black holes in dense ionized cocoons,c,"all 11 objects are zoo objects (baccus2026, barro2025, degraaff2026)",arXiv LaTeX,11
+2503.15597,SAPPHIRES: A Galaxy Over-Density in the Heart of Cosmic Reionization at $z=8.47$,b,galaxy overdensity at z~7; not an LRD sample (its one LRD is in zhang2026b),arXiv LaTeX,
+2503.11752,BlackTHUNDER strikes twice: rest-frame Balmer-line absorption and high Eddington accretion rate in a Little Red Dot at $z=7.04$,c,single object A2744-QSO1 (BlackTHUNDER Balmer absorption); already in zoo (furtak2023),none,1
+2503.10958,Dot to dot: high-$z$ little red dots in $M_{\rm bh}$-$M_{\rm \star}$ diagrams with galaxy-morphology-specific scaling relations,b,"theory (morphology-specific scaling relations) for published LRDs, no new objects",none,
+2503.08779,Seeding Cores: A Pathway for Nuclear Star Clusters from Bound Star Clusters in the First Billion Years,b,"simulations (nuclear star clusters), no objects",none,
+2503.07711,Where Have All the Little Red Dots Gone? Supermassive Black Hole Binary Dynamics and its Impact on Galaxy Properties,b,"simulations (SMBH binary dynamics), no observed objects",none,
+2503.05537,Little Red Dots as the Very First Activity of Black Hole Growth,b,"theory (first BH growth activity), no objects",none,
+2503.02059,A confirmed deficit of hot and cold dust emission in the most luminous Little Red Dots,c,A2744-45924 and other luminous zoo LRDs (labbe2024),none,
+2503.01945,No [CII] or dust detection in two Little Red Dots at z$_{\rm spec}$ > 7,c,"two GOODS-N LRDs at z>7, both in comastri2026",arXiv LaTeX,2
+2503.00998,Tentative detection of neutral gas in a Little Red Dot at $z=4.46$,c,A2744-45924 (labbe2024),none,1
+2502.18310,High-velocity outflows in [OIII] emitters at z=2.5-9 from JWST NIRSpec medium-resolution spectroscopy,b,ionised outflows in [OIII] emitters (not LRDs),none,
+2502.07875,Investigating photometric and spectroscopic variability in the multiply-imaged Little Red Dot A2744-QSO1,c,single object A2744-QSO1 (variability); already in zoo (furtak2023),none,1
+2502.03742,Radio emission from little red dots may reveal their true nature,b,"theory (radio emission predictions), no objects",none,
+2501.17925,Possible environmental quenching in an interacting little red dot pair at $z\sim7$,a,interacting LRD pair behind Abell 370; not in zoo,arXiv LaTeX,2
+2501.16648,Three Brown Dwarfs Masquerading as High-Redshift Galaxies in JWST Observations,b,"three brown dwarfs (LRD contaminants), not LRDs",none,
+2501.14026,"Luminous Mid-IR Selected Type-2 Quasars at Cosmic Noon in SDSS Stripe82 I: Selection, Composite Photometry, and Spectral Energy Distributions",b,mid-IR selected type-2 quasars in Stripe82 (not LRDs),none,
+2501.13082,BlackTHUNDER -- A non-stellar Balmer break in a black hole-dominated little red dot at $z=7.04$,c,Abell2744-QSO1 (furtak2023),none,1
+2501.04912,Another piece to the puzzle: radio detection of a JWST detected AGN candidate,b,radio detection of one JWST AGN candidate; coarse positions only,none,1
+2501.03309,Little Red Dots are Tidal Disruption Events in Runaway-Collapsing Clusters,b,"theory (TDEs in runaway clusters), no objects",none,
+2412.14246,"Hidden in Pixels. I. Discovery of dual ""little red dots"" indicates excess clustering on kilo-parsec scales",a,dual-LRD candidates in COSMOS-Web; coordinates in the source,arXiv LaTeX,
+2412.11861,Cosmic Stillness: High Quiescent Galaxy Fractions Across Upper Mass Scales in the Early Universe to z = 7 with JWST,b,quiescent galaxy fractions (not LRDs),none,
+2412.10759,Ultra Diffuse Dwarf Galaxies Hosting Pseudo-bulges,b,local ultra-diffuse dwarf galaxies (not LRDs),none,
+2412.08396,Discovery of Local Analogs to JWST's Little Red Dots,d,"local LRD analogues; tables give only truncated J-names (up to 15"" off)",arXiv LaTeX (J-names),
+2412.05946,"Evaluating the Predictive Capacity of FLARES Simulations for High Redshift ""Little Red Dots""",b,"simulations (FLARES), no observed objects",none,
+2412.04983,"Red, hot, and very metal poor: extreme properties of a massive accreting black hole in the first 500 Myr",c,"single object, in zoo (perger2025, comastri2026)",none,1
+2411.11534,A Little Red Dot at $\mathbf{z=7.3}$ within a Large Galaxy Overdensity,a,single LRD at z=7.26 in a quasar-field overdensity (J1007+2115); table also lists companion galaxies,arXiv LaTeX,1
+2411.04446,The Host Galaxy (If Any) of the Little Red Dots,c,UNCOVER LRDs by MSA ID (greene2024),none,
+2411.03184,The Soltan argument at $z=6$: UV-luminous quasars contribute less than 10% to early black hole mass growth,b,"theory (Soltan argument at z=6), no objects",none,
+2410.20663,Sub-Eddington accreting supermassive primordial black holes explain Little Red Dots,b,"theory (supermassive PBHs) using published COSMOS-Web counts, no objects",none,
+2410.07340,Here There Be (Dusty) Monsters: High Redshift AGN are Dustier Than Their Hosts,a,"29 broad-line AGN in CEERS/JADES/RUBIES; 28 in zoo, 1 new (EGS 214.84423 +52.78959); no LRD flags",arXiv LaTeX,29
+2410.06257,UNCOVER: 404 Error -- Models Not Found for the Triply Imaged Little Red Dot A2744-QSO1,c,single object A2744-QSO1 (SED modelling); already in zoo (furtak2023),none,1
+2410.06141,Halo Mergers Enhance the Growth of Massive Black Hole Seeds,b,"simulations (halo mergers and seeds), no objects",none,
+2410.03830,Suppressed accretion onto massive black hole binaries surrounded by thin disks,b,"theory (accretion onto binaries), no objects",none,
+2410.03827,A Quasar-Anchored Protocluster at z=6.6 in the ASPIRE Survey: II. An Environmental Analysis of Galaxy Properties in an Overdense Structure,b,ASPIRE quasar protocluster galaxies (not LRDs),none,
+2410.00949,"Strong rest-UV emission lines in a ""little red dot"" AGN at $z=7$: Early SMBH growth alongside compact massive star formation?",c,"single LRD PRIMER-COS 7103 (kocevski2025, zhang2025)",arXiv LaTeX,1
+2410.00100,An Investigation Into The Selection and Colors of Little Red Dots and Active Galactic Nuclei,d,LRD/AGN selection study in JADES; no object coordinates printed,none,
+2409.18208,"""Little red dots"" cannot reside in the same dark matter halos as comparably luminous unobscured quasars",b,"theory (LRD vs quasar halo masses), no objects",none,
+2409.14807,Interpreting Multi-band Galaxy Observations with Large Language Model-Based Agents,b,"LLM-agent method paper, no object table",none,
+2409.13441,Searching For JWST's Little Red Dots,a,14 LRD candidates; coordinate table in the source; none in zoo,arXiv LaTeX,14
+2409.11468,Probing the Origin of the Star Formation Excess Discovered by JWST through Gamma-Ray Bursts,b,"theory (GRBs and star formation excess), no objects",none,
+2409.07805,Extremely Dense Gas around Little Red Dots and High-redshift Active Galactic Nuclei: A Non-stellar Origin of the Balmer Break and Absorption Features,b,"theory (dense gas Balmer break), no objects",none,
+2408.12854,Exploring Active Galactic Nuclei and Little Red Dots with the Obelisk simulation,b,"simulations (Obelisk), no observed objects",none,
+2408.11890,Sizes and Stellar Masses of the Little Red Dots Imply Immense Stellar Densities,b,analysis of sizes/stellar densities of known LRDs; no object table,none,
+2408.10403,"A Big Red Dot: Scattered light, host galaxy signatures and multi-phase gas flows in a luminous, heavily reddened quasar at cosmic noon",b,single ground-selected heavily reddened quasar ULASJ2315+043 (not JWST); out of zoo scope,none,
+2408.10305,Not-so-little Red Dots: Two massive and dusty starbursts at z~5-7 pushing the limits of star formation discovered by JWST in the COSMOS-Web survey,b,two massive dusty starbursts in COSMOS; not LRDs,arXiv LaTeX,2
+2408.07745,The Small Sizes and High Implied Densities of `Little Red Dots' with Balmer Breaks Could Explain Their Broad Emission Lines Without an AGN,a,"RUBIES LRDs with sizes; 3 of 4 in zoo, 1 new",arXiv LaTeX,4
+2407.20320,Silencing the Giant: Evidence of AGN Feedback and Quenching in a Little Red Dot at z = 4.13,c,"single LRD GN-72127 (zhang2025, baccus2026)",arXiv LaTeX,1
+2407.15915,Mildly Super-Eddington Accretion Onto Slowly-Spinning Black Holes Explains the X-Ray Weakness of the Little Red Dots,b,"theory (super-Eddington X-ray weakness), no objects",none,
+2407.12965,Little Red Dots from Low-Spin Galaxies at High Redshifts,b,"theory (low-spin galaxies), no objects",none,
+2407.10760,Little Red Dots: Rapidly Growing Black Holes Reddened by Extended Dusty Flows,b,"theory (extended dusty flows), no objects",none,
+2407.05094,Dust in Little Red Dots,c,dust constraints from stacks of COSMOS-Web LRDs taken from Akins+24 (akins2025); no object coordinates,none,
+2406.18207,"MIDIS: MIRI uncovers Virgil, the first Little Red Dot with clear detection of its host galaxy at z ~ 6.6",c,single object Virgil (zhang2025),none,1
+2406.10329,Exploring the AGN Fraction of a Sample of JWST's Little Red Dots at $5 < z < 8$: Overmassive Black Holes Are Strongly Favored,d,LRD AGN-fraction study; no coordinate table in the source and no MRT,none,
+2405.17338,"From Seeds to Supermassive Black Holes: Capture, Growth, Migration, and Pairing in Dense Proto-Bulge Environments",b,"simulations (seed capture and pairing), no objects",none,
+2403.03908,EPOCHS IV: SED Modelling Assumptions and their impact on the Stellar Mass Function at 6.5 < z < 13.5 using PEARLS and public JWST observations,b,EPOCHS galaxy stellar-mass function; not an LRD sample,none,
+2403.02399,JWST/MIRI reveals the true number density of massive galaxies in the early Universe,b,MIRI stellar-mass function of massive galaxies; not an LRD sample,none,
+2402.16942,A NIRCam-dark galaxy detected with the MIRI/F1000W filter in the MIDIS/JADES Hubble Ultra Deep Field,b,single NIRCam-dark MIRI source (Cerberus); not an LRD,none,1
+2402.14706,"Birth of Rapidly Spinning, Overmassive Black Holes in the Early Universe",b,"theory (spinning overmassive BHs), no objects",none,
+2312.04841,Unveiling Luminous Ly$α$ Emitters at $z\approx6$ through JWST/NIRCam Imaging in the COSMOS Field,b,Lyman-alpha emitters at z~6 in COSMOS; not an LRD sample,none,14
+2312.03065,Deciphering the JWST spectrum of a 'little red dot' at $z \sim 4.53$: An obscured AGN and its star-forming host,c,"single LRD J0647_1045 (perger2025, setton2025, degraaff2026)",arXiv LaTeX (text),1
+2308.10900,Little Red Dots or Brown Dwarfs? NIRSpec Discovery of Three Distant Brown Dwarfs Masquerading as NIRCam-Selected Highly-Reddened AGNs,b,"three brown dwarfs masquerading as LRDs (contaminants), not LRDs",none,
