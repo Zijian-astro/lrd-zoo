@@ -1,8 +1,57 @@
 {
- "updated": "2026-11-30",
+ "updated": "2026-12-02",
  "query": "(ti:\"little red dot\" OR ti:\"little red dots\" OR abs:\"little red dot\" OR abs:\"little red dots\" OR abs:LRDs) AND (cat:astro-ph.GA OR cat:astro-ph.CO OR cat:astro-ph.HE OR cat:astro-ph.SR)",
  "ads": true,
  "papers": [
+  {
+   "arxiv": "2611.41581",
+   "title": "Inflationary Origins of Not-Quite-Primordial Black Holes",
+   "authors": [
+    "Soubhik Kumar",
+    "Gabriella Toryk"
+   ],
+   "published": "2026-11-30",
+   "primary": "astro-ph.CO",
+   "journal_ref": null,
+   "sample_hint": false,
+   "abstract": "Primordial Black Holes (PBHs) provide compelling motivation to study an enhanced primordial power spectrum ($\\Delta_{\\mathcal{R}}^2$) on scales much smaller than a megaparsec. In single-field inflation models, these enhancements can be generated from extremely flat regions in the potential, often requiring substantial tuning of parameters. The recently proposed Not-Quite-Primordial Black Hole (NQPBH) scenario, motivated by observations of high redshift black holes by the James Webb Space Telescope, instead considers more moderate enhancements of the primordial scalar power spectrum, $\\Delta_{\\mathcal{R}}^2\\sim10^{-7}$. By focusing on two inflationary mechanisms, we show that these moderate enhancements can be generated with significantly reduced parameter fine tuning. First, we consider a Gaussian feature superimposed on an otherwise smooth background potential, while also providing a microscopic realization of the feature from a two-field model. Second, we investigate a heavy particle-production mechanism in which non-adiabatic production of an additional scalar field sources enhanced $\\Delta_{\\mathcal{R}}^2$. For the first scenario, we find ${\\cal O}(10\\%)$ tuning of parameters, while for the second essentially no fine tuning is required. Both scenarios can explain the observed abundance of `Little Red Dots' for plausible choices of astrophysical parameters. More generally, these mechanisms provide a way to generate supermassive black hole seeds in the early universe, with ",
+   "first_seen": "2026-12-02",
+   "status": "todo"
+  },
+  {
+   "arxiv": "2611.41482",
+   "title": "From Little Red Dots to Living Worlds: Following the First Prebiotic Molecules Through Cosmic Time",
+   "authors": [
+    "Yu Wang",
+    "Remo Ruffini",
+    "Giorgio Sonnino"
+   ],
+   "published": "2026-11-30",
+   "primary": "astro-ph.GA",
+   "journal_ref": null,
+   "sample_hint": false,
+   "abstract": "Little Red Dots (LRDs), compact galaxies seen by the James Webb Space Telescope as early as 0.3~Gyr after the Big Bang ($z\\approx12$), may have made the first prebiotic molecules in their cold, shielded cores. We follow these molecules to the planets they could reach. An LRD makes $\\sim10^{55}$ prebiotic molecules in 10-30~Myr, and star formation, galaxy mergers, outflows, and dust grains carry them to planets. For every LRD, about two planets that form from its gas stay habitable for more than a billion years, receive a steady supply of these molecules, and have the ultraviolet light, dry land, and phosphorus that prebiotic chemistry needs. Each of the two planets later forms long-lasting life with a probability $p_{\\rm abi}=10^{-3}$-$1$. The first such living worlds appear at $z\\approx10$, and the entire observable Universe holds at least $9\\times10^{10}\\,p_{\\rm abi}$ of them. Today a galaxy like the Milky Way hosts $\\sim0.7\\,p_{\\rm abi}$, but only $1\\times10^{-8}\\,p_{\\rm abi}$ lie within 25~pc of the Sun, so it is no surprise that the Milky Way contains the Earth and that no second biosphere has been found near it.",
+   "first_seen": "2026-12-02",
+   "status": "todo"
+  },
+  {
+   "arxiv": "2611.40984",
+   "title": "Constraining the Fraction of Little Red Dots in JADES Protoclusters at $3 \\leq z < 6$",
+   "authors": [
+    "Carl Audric Guia",
+    "Fengwu Sun",
+    "Daniel J. Eisenstein",
+    "Brant E. Robertson",
+    "Andrew J. Bunker"
+   ],
+   "published": "2026-11-30",
+   "primary": "astro-ph.GA",
+   "journal_ref": null,
+   "sample_hint": true,
+   "abstract": "We measure the fraction of little red dots (LRDs) among H$\\alpha$-emitting galaxies in protocluster environments, extending environmental studies of LRDs below $z=4$. Using JADES NIRCam F322W2 $+$ F356W $+$ F444W grism data from the GTO-4540 program, we probe down to $z \\approx 2.7$, below the $z \\approx 3.75$ limit of the F356W$+$F444W surveys previously used to measure the LRD fraction from grism spectroscopy. The survey of 1,445 spectroscopically confirmed galaxies at $z=0-9$ enable the identification of 16 protocluster candidates via density-based clustering and one LRD via its broad H$\\alpha$ emission and compact morphology. We extend the sample with the deeper NIRSpec classifications of the JADES ``Dark Horse'' program, yielding eight LRDs at $3.4 \\le z \\le 6.6$ and two broad-line active galactic nuclei (BLAGN) that are not LRDs. The protocluster LRD fraction is low across the full redshift range with no significant trend once luminosity-matched. In every redshift bin, the LRD fractions in the protocluster and field populations are statistically indistinguishable, showing no evidence for a dependence on large-scale environment. This is consistent with---and extends to $3 \\le z < 4$---the environment-independent AGN fraction reported at $3.9 < z < 6$. We discuss the implications of an environment-independent LRD fraction for early black-hole growth and for the fate of high-redshift LRDs in the lower-redshift protoclusters that descend from them.",
+   "first_seen": "2026-12-02",
+   "status": "todo"
+  },
   {
    "arxiv": "2611.37914",
    "title": "DAJE-JWST Spectroscopy of the Lensed Little Red Dot A2744-QSO1: A Massive Black Hole Enshrouded in Dense Gas",
