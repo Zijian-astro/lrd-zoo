@@ -14,7 +14,9 @@ Two more sources feed the inbox:
   VizieR  - always. A keyword search finds catalogues about LRDs, and published papers in the inbox
             are looked up by their VizieR name (from the journal reference or the ADS bibcode). A paper
             with a VizieR table gets "vizier": [names]; the catalogues are listed under the top-level
-            "vizier" key (with first_seen), including LRD catalogues that match no paper here.
+            "vizier" key (with first_seen), including LRD catalogues that match no paper here. When CDS
+            in Strasbourg does not answer (it took VizieR offline after a security incident on
+            2026-11-30), the official mirrors at CfA and IDIA are used instead.
   ADS     - only when ADS_API_TOKEN is set. A full-text search finds papers that mention little red
             dots only in the body ("fulltext_only": true), and every inbox paper gets its
             journal bibcode and DOI, which make the VizieR lookup exact.
@@ -69,7 +71,9 @@ SAMPLE_HINT = re.compile(
 MAX_ISSUES_PER_RUN = 10
 UA = {"User-Agent": "lrd-zoo-monitor/1.1 (https://github.com/Zijian-astro/lrd-zoo)"}
 
-VIZIER = "https://vizier.cds.unistra.fr/viz-bin/asu-tsv"
+# VizieR at CDS, then official mirrors (CfA mirrors all of VizieR; IDIA can lag behind).
+# The first host that answers moves to the front, so the rest of the run uses it directly.
+VIZIER_HOSTS = ["https://vizier.cds.unistra.fr", "https://vizier.cfa.harvard.edu", "https://vizier.idia.ac.za"]
 VIZIER_WORDS = ["little red dot", "LRDs"]  # -words searches catalogue titles, descriptions and authors
 VIZIER_ANCHOR = "J/A+A/693/L2"  # a catalogue that exists, added to every -source lookup (see update_vizier)
 ADS = "https://api.adsabs.harvard.edu/v1/search/query"
@@ -325,11 +329,30 @@ def ads_enrich(token, papers):
 
 # ---------- VizieR ----------
 
+def vizier_get(query, timeout=120):
+    """GET viz-bin/asu-tsv from the first VizieR host that answers with ASU output ('#' header lines)."""
+    errors = []
+    for host in list(VIZIER_HOSTS):
+        try:
+            body = http(f"{host}/viz-bin/asu-tsv?{query}", timeout=timeout)
+            if not body.lstrip().startswith(b"#"):  # e.g. an HTML maintenance page served with 200
+                raise ValueError("not an ASU response")
+        except (urllib.error.URLError, TimeoutError, ConnectionError, ValueError) as e:
+            errors.append(f"{host}: {e}")
+            continue
+        if host != VIZIER_HOSTS[0]:
+            print(f"  VizieR: {'; '.join(errors)}; using {host}")
+            VIZIER_HOSTS.remove(host)
+            VIZIER_HOSTS.insert(0, host)
+        return body
+    raise RuntimeError("no VizieR host answered (" + "; ".join(errors) + ")")
+
+
 def vizier_meta(**params):
     """Catalogue-level metadata from VizieR's ASU interface (no table rows)."""
     q = urllib.parse.urlencode({"-meta": "", "-out.max": 0, **params})
     cats, cur, in_table = [], None, False
-    for line in http(f"{VIZIER}?{q}", timeout=120).decode("utf-8", "replace").splitlines():
+    for line in vizier_get(q).decode("utf-8", "replace").splitlines():
         if line.startswith("#RESOURCE="):
             cur, in_table = {}, False
             cats.append(cur)
@@ -598,7 +621,7 @@ def main():
     try:
         update_vizier(registry, papers, zoo_bibs)
     except Exception as e:  # keep last run's VizieR links
-        print(f"VizieR check failed: {e}")
+        warn(f"VizieR check failed ({e}); VizieR links in the inbox are kept from the last run")
     for p in papers:
         p.pop("ads_cds", None)
 
