@@ -1,0 +1,17 @@
+key: zhang2026c
+first_author: Zhang
+label: "Zhang, J.+26"
+authors: "Zhang, J., Egami, E., Sun, F., Lin, X., Lyu, J., Zhu, Y., et al."
+year: 2026
+title: "Abundant Population of Broad Halpha Emitters in the GOODS-N Field Revealed by CONGRESS, FRESCO, and JADES"
+journal: "ApJ, 997, 250"
+arxiv: "2505.02895"
+doi: "10.3847/1538-4357/ae2681"
+selection: grism
+sample_is_lrd: false      # broad Halpha emitters; the paper gives no per-object LRD classification
+tags: [grism, photometry]
+fields: [GOODS-N]
+n_objects: 19
+source_url: "https://arxiv.org/e-print/2505.02895"
+source_note: "arXiv v2 LaTeX source, Tables/Tab1_Congress.tex (10 CONGRESS emitters) and Tables/Tab2_Fresco.tex (9 FRESCO emitters): JADES DR2 ID, RA, Dec, z_spec. All rows. f444w only for the FRESCO table (the CONGRESS table gives F356W). Converted with ingest.py."
+notes: "Compact broad-Halpha emitters (FWHM>1000 km/s) at z=3.9-5.5 found in NIRCam F444W grism spectra; 9 are new, the rest were reported by Covelo-Paz+24 (CONGRESS) or Matthee+24 (FRESCO). The paper tests LRD colour selections on these sources (Sect. 5) but shows the per-object result only in a figure, so the lrd column is left empty and none of these rows counts as an LRD on its own."

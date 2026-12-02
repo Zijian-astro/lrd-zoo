@@ -1,0 +1,17 @@
+key: casey2026
+first_author: Casey
+facility: SDSS
+authors: "Casey, Q. O., Hickox, R. C., Cleri, N. J., Cohn, J. H., Alexander, D. M., Durodola, E., Whalen, K. E., Hviding, R. E., Ananna, T. T."
+year: 2026
+title: "A Population of Little Red Dot-like Quasars in SDSS"
+journal: "ApJ, 1009, 220"
+arxiv: "2606.26098"
+doi: "10.3847/1538-4357/aea419"
+selection: local
+sample_is_lrd: false      # 1295 photometric 'Local Red Dots' (SDSS quasars); the 244 V-shaped ones have lrd=1
+tags: [ground-spec, photometry, xray]
+fields: [SDSS]
+n_objects: 1295
+source_url: "https://content.cld.iop.org/journals/0004-637X/1009/2/220/revision1/apjaea419t1_mrt.txt"
+source_note: "ApJ machine-readable Table 1 'The photometrically selected LoRDs' (apjaea419t1_mrt.txt; the arXiv source has only a 5-row excerpt). All 1295 rows. RA/Dec converted from the SDSS J-names with astropy (the table has no separate coordinates); 3 rows checked against SDSS DR16Q (VizieR VII/289), all within 0.11 arcsec. lrd=1 for VShape=True (244, matching the paper's 111 red1 + 133 red2 V-LoRDs). xray from log L_X and its upper-limit flag. Converted with ingest.py."
+notes: "SDSS DR16Q quasars at z=0.28-0.88 whose SDSS colours match the Greene+24 red1/red2 LRD selections redshifted to z=0.78/0.38 ('LoRDs'); not JWST. V-shaped continua are fitted on the SDSS spectra; 679 spectra were too noisy for the fit (V-shape left blank). Only the V-shaped subset is flagged lrd=1; the paper calls all of them 'LRD-like quasars', so the other rows have lrd empty, not 0. Positions are the truncated SDSS names (<0.15 arcsec offset). z is the DR16Q redshift (2 decimals). X-ray results are XMM-Newton archival (det = measured L_X, nondet = upper limit, empty = no coverage)."

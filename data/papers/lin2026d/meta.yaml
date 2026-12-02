@@ -1,0 +1,16 @@
+key: lin2026d
+first_author: Lin
+authors: "Lin, X., Fan, X., Sun, F., Zhang, J., Egami, E., Helton, J. M., Wang, F., et al."
+year: 2026
+title: "The Large-scale Environments of Low-luminosity AGNs at 3.9 < z < 6 and Implications for Their Host Dark Matter Halos from a Complete NIRCam Grism Redshift Survey"
+journal: "ApJ, 997, 61"
+arxiv: "2505.02896"
+doi: "10.3847/1538-4357/ae1eef"
+selection: grism
+sample_is_lrd: false      # low-luminosity AGN (broad Halpha or V-shaped SED); the paper gives no per-object LRD classification
+tags: [grism, photometry]
+fields: [GOODS-N]
+n_objects: 28
+source_url: "https://arxiv.org/e-print/2505.02896"
+source_note: "arXiv v2 (accepted) LaTeX source, 02_DataSample.tex: table tab:broadline_agn 'The broad-line selected AGN sample in this work' (23 rows: 19 from the CONGRESS/FRESCO NIRCam grism, 4 from JADES NIRSpec) and table tab:vshaped_agn 'The V-shaped SED-selected AGNs in this work' (5 rows): JADES DR3 ID, RA, Dec, z_spec. All 28 rows. broad_line=1 for the 23 broad-line rows, empty for the 5 V-shaped rows (no broad line required). z_type=grism for all (the captions say z_spec is from the NIRCam grism). No machine-readable table on IOP (the tables are printed in full). Not on VizieR. Converted with ingest.py."
+notes: "Low-luminosity AGN at z=3.9-6 in GOODS-N used for a clustering analysis against 782 grism Halpha emitters. The 19 grism-selected broad-line AGN are the Zhang, J.+26 sample (zhang2026c) and the 4 NIRSpec-selected ones are from Maiolino+23; 3 of the 5 V-shaped-SED objects (JADES-GN-1055902, -1029892, -1066100) were not in the zoo before. The paper says 7 of the 23 broad-line AGN have V-shaped SEDs, and lists beta_UV/beta_opt per row, but does not call any object an LRD, so lrd is left empty. IDs are JADES DR3; 9994014 is not in DR3 (diffraction-spike mask) and comes from Matthee+24. Positions are printed to 4 decimals (up to ~0.18\")."

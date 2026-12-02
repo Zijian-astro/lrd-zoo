@@ -1,0 +1,16 @@
+key: tumborang2026
+first_author: "Euclid Collaboration (Tumborang et al.)"
+label: "Tumborang+26"
+facility: Euclid
+authors: "Euclid Collaboration, Tumborang, A. A., Caputi, K. I., Rinaldi, P., Bisigello, L., Girardi, G., Iani, E., et al."
+year: 2026
+title: "Euclid: Scaled-up little red dots and other sources with v-shaped spectral energy distributions at z>4"
+arxiv: "2604.16178"
+selection: photometric
+sample_is_lrd: true       # the paper calls all 16 "Euclid LRDs/LBDs" and does not separate them per object
+tags: [photometry]
+fields: [COSMOS]
+n_objects: 16
+source_url: "https://arxiv.org/e-print/2604.16178"
+source_note: "arXiv v1 LaTeX source, main.tex table 'table:lrd_candidates' (the 16 compact V-shaped z>4 sources: ID, RA, Dec, z_phot, beta_red, beta_blue, log M*). No cuts. Converted with ingest.py. Not on VizieR."
+notes: "Euclid VIS/NISP + Spitzer/IRAC selection over 0.75 deg2 of COSMOS (not JWST); positions printed to 5 decimals. The paper's table is 'LRDs/LBDs' and it does not say which are which: only 2 rows (75516, 199013) pass the stricter beta_red>0 'Cut 1', the other 14 pass only 'Cut 2' (beta_red>-1), so most are closer to little blue dots; beta_red is in the row notes. z is LePhare z_phot (4.1-5.2). 199013 prefers a QSO template in the paper's LePhare fit. IDs are the paper's COSMOS catalogue numbers, prefixed 'Euclid-COSMOS-'. The 233 V-shaped sources without the compactness cut and the 22 AGN-matched V-shaped sources (Table 'agn_matches') are not ingested."

@@ -1,0 +1,1296 @@
+id,ra,dec,z,z_type,field,lrd,spec,xray,notes
+SDSS J231224.75+290710.9,348.103125,29.119694,0.28,spec,SDSS,,ground,,local red2; not V-shaped
+SDSS J132700.12+490344.4,201.750500,49.062333,0.28,spec,SDSS,,ground,,local red2; not V-shaped
+SDSS J092621.14+310847.8,141.588083,31.146611,0.28,spec,SDSS,1,ground,det,local red2; V-shaped (V-LoRD)
+SDSS J104947.35+452323.2,162.447292,45.389778,0.28,spec,SDSS,,ground,,local red2; SDSS spectrum too noisy for V-shape fit
+SDSS J010906.64+001825.2,17.277667,0.307000,0.28,spec,SDSS,,ground,,local red2; SDSS spectrum too noisy for V-shape fit
+SDSS J020228.72-045045.9,30.619667,-4.846083,0.29,spec,SDSS,,ground,det,local red2; not V-shaped
+SDSS J215751.23-010511.7,329.463458,-1.086583,0.29,spec,SDSS,,ground,,local red2; not V-shaped
+SDSS J004255.11+224356.9,10.729625,22.732472,0.29,spec,SDSS,,ground,,local red2; not V-shaped
+SDSS J220041.70+123218.6,330.173750,12.538500,0.29,spec,SDSS,,ground,,local red2; not V-shaped
+SDSS J220337.17-004225.7,330.904875,-0.707139,0.29,spec,SDSS,1,ground,,local red2; V-shaped (V-LoRD)
+SDSS J225837.27+274513.6,344.655292,27.753778,0.29,spec,SDSS,1,ground,,local red2; V-shaped (V-LoRD)
+SDSS J004906.00+282640.1,12.275000,28.444472,0.30,spec,SDSS,,ground,,local red2; not V-shaped
+SDSS J000159.77+065926.4,0.499042,6.990667,0.30,spec,SDSS,,ground,,local red2; SDSS spectrum too noisy for V-shape fit
+SDSS J081549.89+441427.2,123.957875,44.240889,0.30,spec,SDSS,,ground,,local red2; SDSS spectrum too noisy for V-shape fit
+SDSS J005231.42-005148.2,13.130917,-0.863389,0.30,spec,SDSS,,ground,,local red2; not V-shaped
+SDSS J080837.03+534855.9,122.154292,53.815528,0.30,spec,SDSS,,ground,,local red2; not V-shaped
+SDSS J023738.66-051133.9,39.411083,-5.192750,0.30,spec,SDSS,,ground,,local red2; SDSS spectrum too noisy for V-shape fit
+SDSS J132629.30+012100.6,201.622083,1.350167,0.30,spec,SDSS,1,ground,det,local red2; V-shaped (V-LoRD)
+SDSS J084704.13+570834.8,131.767208,57.143000,0.31,spec,SDSS,,ground,,local red2; not V-shaped
+SDSS J012041.64+261136.6,20.173500,26.193500,0.31,spec,SDSS,,ground,,local red2; not V-shaped
+SDSS J230158.37+062512.5,345.493208,6.420139,0.31,spec,SDSS,,ground,,local red2; not V-shaped
+SDSS J114255.14+304658.4,175.729750,30.782889,0.31,spec,SDSS,,ground,,local red2; SDSS spectrum too noisy for V-shape fit
+SDSS J233652.47+005705.9,354.218625,0.951639,0.31,spec,SDSS,,ground,,local red2; not V-shaped
+SDSS J124746.68+135616.9,191.944500,13.938028,0.31,spec,SDSS,1,ground,,local red2; V-shaped (V-LoRD)
+SDSS J033248.49-001012.3,53.202042,-0.170083,0.31,spec,SDSS,1,ground,,local red2; V-shaped (V-LoRD)
+SDSS J110714.07+395336.0,166.808625,39.893333,0.31,spec,SDSS,1,ground,,local red2; V-shaped (V-LoRD)
+SDSS J022430.56-050841.8,36.127333,-5.144944,0.32,spec,SDSS,1,ground,det,local red2; V-shaped (V-LoRD)
+SDSS J085700.04+353433.5,134.250167,35.575972,0.33,spec,SDSS,1,ground,,local red2; V-shaped (V-LoRD)
+SDSS J022026.28-041623.6,35.109500,-4.273222,0.33,spec,SDSS,1,ground,det,local red2; V-shaped (V-LoRD)
+SDSS J075005.93+475401.8,117.524708,47.900500,0.33,spec,SDSS,1,ground,,local red2; V-shaped (V-LoRD)
+SDSS J095746.83+303024.2,149.445125,30.506722,0.33,spec,SDSS,1,ground,,local red2; V-shaped (V-LoRD)
+SDSS J164911.48+492438.9,252.297833,49.410806,0.34,spec,SDSS,1,ground,,local red2; V-shaped (V-LoRD)
+SDSS J004710.56-031206.8,11.794000,-3.201889,0.34,spec,SDSS,,ground,,local red2; SDSS spectrum too noisy for V-shape fit
+SDSS J154326.99+492053.8,235.862458,49.348278,0.34,spec,SDSS,,ground,,local red2; SDSS spectrum too noisy for V-shape fit
+SDSS J160048.35+522602.4,240.201458,52.434000,0.34,spec,SDSS,1,ground,,local red2; V-shaped (V-LoRD)
+SDSS J080821.55+055834.9,122.089792,5.976361,0.34,spec,SDSS,1,ground,,local red2; V-shaped (V-LoRD)
+SDSS J221120.38+010905.6,332.834917,1.151556,0.34,spec,SDSS,1,ground,,local red2; V-shaped (V-LoRD)
+SDSS J020112.55-092016.7,30.302292,-9.337972,0.34,spec,SDSS,,ground,det,local red2; SDSS spectrum too noisy for V-shape fit
+SDSS J020258.94-002807.5,30.745583,-0.468750,0.34,spec,SDSS,1,ground,,local red2; V-shaped (V-LoRD)
+SDSS J151011.94+074342.0,227.549750,7.728333,0.34,spec,SDSS,,ground,det,local red2; not V-shaped
+SDSS J022010.02-005646.6,35.041750,-0.946278,0.34,spec,SDSS,1,ground,,local red2; V-shaped (V-LoRD)
+SDSS J075947.73+112507.3,119.948875,11.418694,0.34,spec,SDSS,1,ground,,local red2; V-shaped (V-LoRD)
+SDSS J103016.32+053421.0,157.568000,5.572500,0.34,spec,SDSS,1,ground,det,local red2; V-shaped (V-LoRD)
+SDSS J020239.62+205438.0,30.665083,20.910556,0.34,spec,SDSS,,ground,,local red2; SDSS spectrum too noisy for V-shape fit
+SDSS J123357.04+125855.9,188.487667,12.982194,0.35,spec,SDSS,,ground,,local red2; not V-shaped
+SDSS J225731.07+002443.1,344.379458,0.411972,0.35,spec,SDSS,,ground,,local red2; not V-shaped
+SDSS J155531.09+584040.1,238.879542,58.677806,0.35,spec,SDSS,1,ground,,local red2; V-shaped (V-LoRD)
+SDSS J013434.87+001228.5,23.645292,0.207917,0.35,spec,SDSS,,ground,,local red2; SDSS spectrum too noisy for V-shape fit
+SDSS J163946.60+390649.9,249.944167,39.113861,0.35,spec,SDSS,,ground,,local red2; SDSS spectrum too noisy for V-shape fit
+SDSS J000750.50+005815.2,1.960417,0.970889,0.35,spec,SDSS,,ground,det,local red2; not V-shaped
+SDSS J092315.30+502953.1,140.813750,50.498083,0.35,spec,SDSS,,ground,nondet,local red2; SDSS spectrum too noisy for V-shape fit
+SDSS J021350.92-040819.3,33.462167,-4.138694,0.35,spec,SDSS,,ground,det,local red2; SDSS spectrum too noisy for V-shape fit
+SDSS J164553.87+382007.9,251.474458,38.335528,0.35,spec,SDSS,1,ground,,local red2; V-shaped (V-LoRD)
+SDSS J224906.93+180053.9,342.278875,18.014972,0.35,spec,SDSS,1,ground,,local red2; V-shaped (V-LoRD)
+SDSS J075136.97+271927.7,117.904042,27.324361,0.35,spec,SDSS,1,ground,,local red2; V-shaped (V-LoRD)
+SDSS J011536.11+003352.4,18.900458,0.564556,0.36,spec,SDSS,1,ground,det,local red2; V-shaped (V-LoRD)
+SDSS J014750.84+005143.2,26.961833,0.862000,0.36,spec,SDSS,1,ground,,local red2; V-shaped (V-LoRD)
+SDSS J011110.89+001709.2,17.795375,0.285889,0.36,spec,SDSS,,ground,nondet,local red2; SDSS spectrum too noisy for V-shape fit
+SDSS J085910.40+423911.3,134.793333,42.653139,0.36,spec,SDSS,1,ground,,local red2; V-shaped (V-LoRD)
+SDSS J114609.18+503239.2,176.538250,50.544222,0.36,spec,SDSS,,ground,,local red2; not V-shaped
+SDSS J142832.06+262735.9,217.133583,26.459972,0.36,spec,SDSS,,ground,det,local red2; SDSS spectrum too noisy for V-shape fit
+SDSS J002216.51+274542.6,5.568792,27.761833,0.36,spec,SDSS,,ground,,local red2; SDSS spectrum too noisy for V-shape fit
+SDSS J083350.65+554215.7,128.461042,55.704361,0.36,spec,SDSS,,ground,,local red2; not V-shaped
+SDSS J171344.84+364254.0,258.436833,36.715000,0.36,spec,SDSS,1,ground,,local red2; V-shaped (V-LoRD)
+SDSS J011955.27+033000.2,19.980292,3.500056,0.36,spec,SDSS,,ground,det,local red2; not V-shaped
+SDSS J013600.23+004602.8,24.000958,0.767444,0.36,spec,SDSS,,ground,,local red2; SDSS spectrum too noisy for V-shape fit
+SDSS J162300.33+124049.7,245.751375,12.680472,0.36,spec,SDSS,,ground,,local red2; not V-shaped
+SDSS J034758.30+010708.5,56.992917,1.119028,0.36,spec,SDSS,,ground,,local red2; SDSS spectrum too noisy for V-shape fit
+SDSS J075557.70+463317.2,118.990417,46.554778,0.36,spec,SDSS,1,ground,,local red2; V-shaped (V-LoRD)
+SDSS J105224.07+373004.5,163.100292,37.501250,0.37,spec,SDSS,,ground,,local red2; not V-shaped
+SDSS J165600.17+412413.4,254.000708,41.403722,0.37,spec,SDSS,,ground,,local red2; SDSS spectrum too noisy for V-shape fit
+SDSS J083233.47+572220.1,128.139458,57.372250,0.37,spec,SDSS,,ground,,local red2; not V-shaped
+SDSS J080731.73+395350.4,121.882208,39.897333,0.37,spec,SDSS,,ground,,local red2; SDSS spectrum too noisy for V-shape fit
+SDSS J155658.80+403345.9,239.245000,40.562750,0.37,spec,SDSS,,ground,,local red2; not V-shaped
+SDSS J022534.77-011525.8,36.394875,-1.257167,0.37,spec,SDSS,1,ground,,local red2; V-shaped (V-LoRD)
+SDSS J214207.22-004033.8,325.530083,-0.676056,0.37,spec,SDSS,1,ground,,local red2; V-shaped (V-LoRD)
+SDSS J000802.63-030948.0,2.010958,-3.163333,0.37,spec,SDSS,,ground,,local red2; not V-shaped
+SDSS J112711.62+354333.6,171.798417,35.726000,0.37,spec,SDSS,,ground,,local red2; SDSS spectrum too noisy for V-shape fit
+SDSS J225624.81+274114.8,344.103375,27.687444,0.37,spec,SDSS,,ground,,local red2; not V-shaped
+SDSS J160053.61+024500.2,240.223375,2.750056,0.37,spec,SDSS,,ground,,local red2; not V-shaped
+SDSS J103002.35+482709.8,157.509792,48.452722,0.38,spec,SDSS,1,ground,,local red2; V-shaped (V-LoRD)
+SDSS J022742.00+002817.0,36.925000,0.471389,0.38,spec,SDSS,1,ground,det,local red2; V-shaped (V-LoRD)
+SDSS J114625.60+490455.0,176.606667,49.081944,0.38,spec,SDSS,,ground,,local red2; SDSS spectrum too noisy for V-shape fit
+SDSS J233404.02+084725.7,353.516750,8.790472,0.38,spec,SDSS,1,ground,,local red2; V-shaped (V-LoRD)
+SDSS J143833.07+033606.5,219.637792,3.601806,0.38,spec,SDSS,1,ground,,local red2; V-shaped (V-LoRD)
+SDSS J090851.38+552808.2,137.214083,55.468944,0.38,spec,SDSS,,ground,,local red2; SDSS spectrum too noisy for V-shape fit
+SDSS J152913.73+370200.6,232.307208,37.033500,0.38,spec,SDSS,1,ground,,local red2; V-shaped (V-LoRD)
+SDSS J035138.03+001956.0,57.908458,0.332222,0.38,spec,SDSS,,ground,,local red2; not V-shaped
+SDSS J152531.52+423458.7,231.381333,42.582972,0.38,spec,SDSS,,ground,,local red2; SDSS spectrum too noisy for V-shape fit
+SDSS J141543.89+405510.5,213.932875,40.919583,0.38,spec,SDSS,1,ground,,local red2; V-shaped (V-LoRD)
+SDSS J141528.24-010514.9,213.867667,-1.087472,0.38,spec,SDSS,,ground,,local red2; not V-shaped
+SDSS J014307.05+155746.1,25.779375,15.962806,0.38,spec,SDSS,,ground,,local red2; not V-shaped
+SDSS J075434.29+394646.9,118.642875,39.779694,0.38,spec,SDSS,,ground,,local red2; SDSS spectrum too noisy for V-shape fit
+SDSS J100526.84+302853.6,151.361833,30.481556,0.38,spec,SDSS,,ground,,local red2; SDSS spectrum too noisy for V-shape fit
+SDSS J115532.89+122707.1,178.887042,12.451972,0.38,spec,SDSS,1,ground,,local red2; V-shaped (V-LoRD)
+SDSS J122959.61+374023.8,187.498375,37.673278,0.38,spec,SDSS,,ground,,local red2; SDSS spectrum too noisy for V-shape fit
+SDSS J122117.19+113406.4,185.321625,11.568444,0.38,spec,SDSS,1,ground,det,local red2; V-shaped (V-LoRD)
+SDSS J000244.22+252650.0,0.684250,25.447222,0.38,spec,SDSS,1,ground,,local red2; V-shaped (V-LoRD)
+SDSS J073513.03+384113.7,113.804292,38.687139,0.38,spec,SDSS,,ground,,local red2; SDSS spectrum too noisy for V-shape fit
+SDSS J211920.33+004436.6,319.834708,0.743500,0.39,spec,SDSS,1,ground,,local red2; V-shaped (V-LoRD)
+SDSS J132444.11-021746.5,201.183792,-2.296250,0.39,spec,SDSS,,ground,,local red2; SDSS spectrum too noisy for V-shape fit
+SDSS J091338.43+503033.5,138.410125,50.509306,0.39,spec,SDSS,,ground,,local red2; not V-shaped
+SDSS J081338.99+524033.6,123.412458,52.676000,0.39,spec,SDSS,,ground,,local red2; not V-shaped
+SDSS J133854.68+482331.9,204.727833,48.392194,0.39,spec,SDSS,,ground,nondet,local red2; SDSS spectrum too noisy for V-shape fit
+SDSS J225049.05+000422.5,342.704375,0.072917,0.39,spec,SDSS,,ground,,local red2; not V-shaped
+SDSS J142213.29+173756.5,215.555375,17.632361,0.39,spec,SDSS,,ground,,local red2; SDSS spectrum too noisy for V-shape fit
+SDSS J012515.30-010511.3,21.313750,-1.086472,0.39,spec,SDSS,,ground,,local red2; not V-shaped
+SDSS J225824.86+203224.0,344.603583,20.540000,0.39,spec,SDSS,,ground,,local red2; not V-shaped
+SDSS J163042.58+234838.4,247.677417,23.810667,0.39,spec,SDSS,1,ground,,local red2; V-shaped (V-LoRD)
+SDSS J024847.28-005747.1,42.197000,-0.963083,0.39,spec,SDSS,1,ground,,local red2; V-shaped (V-LoRD)
+SDSS J111813.82+402837.9,169.557583,40.477194,0.39,spec,SDSS,1,ground,det,local red2; V-shaped (V-LoRD)
+SDSS J150849.06+593641.4,227.204417,59.611500,0.39,spec,SDSS,1,ground,,local red2; V-shaped (V-LoRD)
+SDSS J021046.47-004327.1,32.693625,-0.724194,0.39,spec,SDSS,,ground,,local red2; not V-shaped
+SDSS J224638.09+011355.2,341.658708,1.232000,0.39,spec,SDSS,,ground,,local red2; SDSS spectrum too noisy for V-shape fit
+SDSS J091344.13+353619.6,138.433875,35.605444,0.39,spec,SDSS,,ground,,local red2; not V-shaped
+SDSS J090933.64+591321.7,137.390167,59.222694,0.39,spec,SDSS,,ground,,local red2; SDSS spectrum too noisy for V-shape fit
+SDSS J124106.44-023530.5,190.276833,-2.591806,0.39,spec,SDSS,,ground,,local red2; SDSS spectrum too noisy for V-shape fit
+SDSS J233012.46+211145.7,352.551917,21.196028,0.40,spec,SDSS,,ground,,local red2; not V-shaped
+SDSS J085155.70+244457.4,132.982083,24.749278,0.40,spec,SDSS,,ground,,local red2; not V-shaped
+SDSS J160446.98+312721.2,241.195750,31.455889,0.40,spec,SDSS,1,ground,,local red2; V-shaped (V-LoRD)
+SDSS J231333.93-005109.8,348.391375,-0.852722,0.40,spec,SDSS,,ground,,local red2; not V-shaped
+SDSS J012437.75+311920.9,21.157292,31.322472,0.40,spec,SDSS,,ground,,local red2; not V-shaped
+SDSS J212233.02+005527.2,320.637583,0.924222,0.40,spec,SDSS,1,ground,,local red2; V-shaped (V-LoRD)
+SDSS J235414.98-011845.5,358.562417,-1.312639,0.40,spec,SDSS,,ground,,local red2; not V-shaped
+SDSS J075838.80+435731.1,119.661667,43.958639,0.40,spec,SDSS,,ground,,local red2; not V-shaped
+SDSS J165532.71+423340.7,253.886292,42.561306,0.40,spec,SDSS,1,ground,,local red2; V-shaped (V-LoRD)
+SDSS J002700.33+191012.8,6.751375,19.170222,0.40,spec,SDSS,,ground,,local red2; not V-shaped
+SDSS J114105.76+370604.2,175.274000,37.101167,0.40,spec,SDSS,,ground,,local red2; not V-shaped
+SDSS J130607.07+340011.7,196.529458,34.003250,0.40,spec,SDSS,,ground,,local red2; SDSS spectrum too noisy for V-shape fit
+SDSS J020830.19+234244.4,32.125792,23.712333,0.40,spec,SDSS,,ground,,local red2; not V-shaped
+SDSS J140923.51-012430.5,212.347958,-1.408472,0.40,spec,SDSS,,ground,,local red2; not V-shaped
+SDSS J154246.51+194626.1,235.693792,19.773917,0.40,spec,SDSS,1,ground,,local red2; V-shaped (V-LoRD)
+SDSS J235745.59+043855.1,359.439958,4.648639,0.40,spec,SDSS,1,ground,,local red2; V-shaped (V-LoRD)
+SDSS J023027.05-005857.7,37.612708,-0.982694,0.40,spec,SDSS,1,ground,det,local red2; V-shaped (V-LoRD)
+SDSS J235042.15-010424.9,357.675625,-1.073583,0.40,spec,SDSS,1,ground,,local red2; V-shaped (V-LoRD)
+SDSS J002455.29+081518.5,6.230375,8.255139,0.40,spec,SDSS,1,ground,,local red2; V-shaped (V-LoRD)
+SDSS J233253.64+242210.0,353.223500,24.369444,0.40,spec,SDSS,,ground,,local red2; not V-shaped
+SDSS J081802.05+222244.9,124.508542,22.379139,0.40,spec,SDSS,,ground,,local red2; SDSS spectrum too noisy for V-shape fit
+SDSS J134208.62+565720.0,205.535917,56.955556,0.40,spec,SDSS,,ground,,local red2; not V-shaped
+SDSS J074056.16+311208.1,115.234000,31.202250,0.40,spec,SDSS,,ground,det,local red2; SDSS spectrum too noisy for V-shape fit
+SDSS J101722.09+001236.9,154.342042,0.210250,0.40,spec,SDSS,1,ground,det,local red2; V-shaped (V-LoRD)
+SDSS J084959.83+361644.4,132.499292,36.279000,0.40,spec,SDSS,1,ground,,local red2; V-shaped (V-LoRD)
+SDSS J231845.15-002951.4,349.688125,-0.497611,0.40,spec,SDSS,1,ground,,local red2; V-shaped (V-LoRD)
+SDSS J124616.86+424422.5,191.570250,42.739583,0.40,spec,SDSS,1,ground,,local red2; V-shaped (V-LoRD)
+SDSS J075430.13+215322.4,118.625542,21.889556,0.40,spec,SDSS,1,ground,det,local red2; V-shaped (V-LoRD)
+SDSS J084309.86+294404.6,130.791083,29.734611,0.40,spec,SDSS,,ground,,local red2; not V-shaped
+SDSS J110745.78+600913.8,166.940750,60.153833,0.40,spec,SDSS,1,ground,,local red2; V-shaped (V-LoRD)
+SDSS J082000.21+090727.2,125.000875,9.124222,0.40,spec,SDSS,,ground,,local red2; SDSS spectrum too noisy for V-shape fit
+SDSS J080246.46+471044.5,120.693583,47.179028,0.40,spec,SDSS,,ground,,local red2; SDSS spectrum too noisy for V-shape fit
+SDSS J094507.48+472725.3,146.281167,47.457028,0.40,spec,SDSS,,ground,,local red2; not V-shaped
+SDSS J091302.47+283358.6,138.260292,28.566278,0.40,spec,SDSS,,ground,,local red2; SDSS spectrum too noisy for V-shape fit
+SDSS J214053.14-010643.7,325.221417,-1.112139,0.40,spec,SDSS,,ground,,local red2; SDSS spectrum too noisy for V-shape fit
+SDSS J131215.77+200455.3,198.065708,20.082028,0.41,spec,SDSS,,ground,,local red2; SDSS spectrum too noisy for V-shape fit
+SDSS J134645.51+231137.0,206.689625,23.193611,0.41,spec,SDSS,,ground,,local red2; not V-shaped
+SDSS J150356.55+092245.4,225.985625,9.379278,0.41,spec,SDSS,1,ground,,local red2; V-shaped (V-LoRD)
+SDSS J080100.62+225334.9,120.252583,22.893028,0.41,spec,SDSS,,ground,,local red2; SDSS spectrum too noisy for V-shape fit
+SDSS J020621.67-060952.7,31.590292,-6.164639,0.41,spec,SDSS,,ground,det,local red2; not V-shaped
+SDSS J012144.80+213547.4,20.436667,21.596500,0.41,spec,SDSS,,ground,,local red2; not V-shaped
+SDSS J125635.47+423350.0,194.147792,42.563889,0.41,spec,SDSS,,ground,,local red2; not V-shaped
+SDSS J002334.92+303031.1,5.895500,30.508639,0.41,spec,SDSS,,ground,,local red2; SDSS spectrum too noisy for V-shape fit
+SDSS J083624.84+314744.5,129.103500,31.795694,0.41,spec,SDSS,1,ground,,local red2; V-shaped (V-LoRD)
+SDSS J002326.82+315912.3,5.861750,31.986750,0.41,spec,SDSS,,ground,,local red2; not V-shaped
+SDSS J014815.93+000555.3,27.066375,0.098694,0.41,spec,SDSS,1,ground,,local red2; V-shaped (V-LoRD)
+SDSS J104321.32+590943.0,160.838833,59.161944,0.41,spec,SDSS,,ground,,local red2; not V-shaped
+SDSS J230431.31+045350.7,346.130458,4.897417,0.41,spec,SDSS,,ground,,local red2; SDSS spectrum too noisy for V-shape fit
+SDSS J012746.07-010512.6,21.941958,-1.086833,0.41,spec,SDSS,1,ground,,local red2; V-shaped (V-LoRD)
+SDSS J013457.91+002738.2,23.741292,0.460611,0.41,spec,SDSS,,ground,det,local red2; not V-shaped
+SDSS J114915.95+452939.9,177.316458,45.494417,0.41,spec,SDSS,,ground,,local red2; SDSS spectrum too noisy for V-shape fit
+SDSS J131553.53+412108.9,198.973042,41.352472,0.41,spec,SDSS,,ground,,local red2; SDSS spectrum too noisy for V-shape fit
+SDSS J124205.41+111728.4,190.522542,11.291222,0.41,spec,SDSS,,ground,,local red2; not V-shaped
+SDSS J150013.42+123645.2,225.055917,12.612556,0.41,spec,SDSS,1,ground,,local red2; V-shaped (V-LoRD)
+SDSS J235349.53+183509.1,358.456375,18.585861,0.41,spec,SDSS,,ground,,local red2; SDSS spectrum too noisy for V-shape fit
+SDSS J234631.67+240043.1,356.631958,24.011972,0.41,spec,SDSS,,ground,,local red2; not V-shaped
+SDSS J161207.57+153153.4,243.031542,15.531500,0.41,spec,SDSS,,ground,,local red2; not V-shaped
+SDSS J085505.94+531723.4,133.774750,53.289833,0.41,spec,SDSS,,ground,,local red2; SDSS spectrum too noisy for V-shape fit
+SDSS J223232.25+004500.0,338.134375,0.750000,0.41,spec,SDSS,,ground,,local red2; not V-shaped
+SDSS J104937.98+413754.4,162.408250,41.631778,0.42,spec,SDSS,,ground,,local red2; SDSS spectrum too noisy for V-shape fit
+SDSS J215952.37-010345.0,329.968208,-1.062500,0.42,spec,SDSS,,ground,,local red2; SDSS spectrum too noisy for V-shape fit
+SDSS J103326.27+204931.5,158.359458,20.825417,0.42,spec,SDSS,1,ground,,local red2; V-shaped (V-LoRD)
+SDSS J130701.40+461212.9,196.755833,46.203583,0.42,spec,SDSS,,ground,,local red2; not V-shaped
+SDSS J101418.31+552257.7,153.576292,55.382694,0.42,spec,SDSS,,ground,,local red2; not V-shaped
+SDSS J223159.59+330231.0,337.998292,33.041944,0.42,spec,SDSS,,ground,,local red2; SDSS spectrum too noisy for V-shape fit
+SDSS J004950.04+032356.3,12.458500,3.398972,0.42,spec,SDSS,,ground,,local red2; SDSS spectrum too noisy for V-shape fit
+SDSS J120243.34+424449.5,180.680583,42.747083,0.42,spec,SDSS,,ground,,local red2; not V-shaped
+SDSS J210345.64-005623.1,315.940167,-0.939750,0.42,spec,SDSS,,ground,,local red2; not V-shaped
+SDSS J014812.11+001545.5,27.050458,0.262639,0.42,spec,SDSS,,ground,det,local red2; not V-shaped
+SDSS J133741.77+451013.7,204.424042,45.170472,0.42,spec,SDSS,,ground,,local red2; SDSS spectrum too noisy for V-shape fit
+SDSS J094422.15+343817.5,146.092292,34.638194,0.42,spec,SDSS,,ground,,local red2; SDSS spectrum too noisy for V-shape fit
+SDSS J101139.42+550749.3,152.914250,55.130361,0.42,spec,SDSS,,ground,,local red2; SDSS spectrum too noisy for V-shape fit
+SDSS J135020.26+264101.9,207.584417,26.683861,0.42,spec,SDSS,,ground,nondet,local red2; not V-shaped
+SDSS J084332.31+492116.4,130.884625,49.354556,0.42,spec,SDSS,1,ground,,local red2; V-shaped (V-LoRD)
+SDSS J005916.38+003134.4,14.818250,0.526222,0.42,spec,SDSS,,ground,det,local red2; not V-shaped
+SDSS J112042.00+233227.7,170.175000,23.541028,0.42,spec,SDSS,1,ground,,local red2; V-shaped (V-LoRD)
+SDSS J122928.26+192747.0,187.367750,19.463056,0.42,spec,SDSS,1,ground,,local red2; V-shaped (V-LoRD)
+SDSS J012910.90-011311.3,22.295417,-1.219806,0.42,spec,SDSS,,ground,,local red2; not V-shaped
+SDSS J122933.47+160157.5,187.389458,16.032639,0.42,spec,SDSS,1,ground,,local red2; V-shaped (V-LoRD)
+SDSS J230746.44+312328.8,346.943500,31.391333,0.42,spec,SDSS,1,ground,,local red2; V-shaped (V-LoRD)
+SDSS J223354.25-010759.7,338.476042,-1.133250,0.42,spec,SDSS,,ground,,local red2; SDSS spectrum too noisy for V-shape fit
+SDSS J013234.46+003924.2,23.143583,0.656722,0.42,spec,SDSS,1,ground,,local red2; V-shaped (V-LoRD)
+SDSS J143403.68-025316.3,218.515333,-2.887861,0.42,spec,SDSS,1,ground,,local red2; V-shaped (V-LoRD)
+SDSS J000946.62-000100.0,2.444250,-0.016667,0.42,spec,SDSS,,ground,,local red2; SDSS spectrum too noisy for V-shape fit
+SDSS J081607.19+283657.6,124.029958,28.616000,0.42,spec,SDSS,,ground,,local red2; not V-shaped
+SDSS J010518.12+001545.1,16.325500,0.262528,0.42,spec,SDSS,,ground,det,local red2; not V-shaped
+SDSS J023159.50-073725.7,37.997917,-7.623806,0.42,spec,SDSS,1,ground,det,local red2; V-shaped (V-LoRD)
+SDSS J113002.15+365324.4,172.508958,36.890111,0.42,spec,SDSS,,ground,,local red2; SDSS spectrum too noisy for V-shape fit
+SDSS J163630.76+424414.9,249.128167,42.737472,0.42,spec,SDSS,,ground,,local red2; not V-shaped
+SDSS J235154.40+042822.7,357.976667,4.472972,0.43,spec,SDSS,,ground,,local red2; SDSS spectrum too noisy for V-shape fit
+SDSS J033431.31+005121.5,53.630458,0.855972,0.43,spec,SDSS,1,ground,,local red2; V-shaped (V-LoRD)
+SDSS J155056.13+532847.0,237.733875,53.479722,0.43,spec,SDSS,,ground,,local red2; SDSS spectrum too noisy for V-shape fit
+SDSS J163708.86+403555.3,249.286917,40.598694,0.43,spec,SDSS,,ground,,local red2; SDSS spectrum too noisy for V-shape fit
+SDSS J130523.23+213704.9,196.346792,21.618028,0.43,spec,SDSS,,ground,,local red2; SDSS spectrum too noisy for V-shape fit
+SDSS J012440.84+000127.6,21.170167,0.024333,0.43,spec,SDSS,1,ground,nondet,local red2; V-shaped (V-LoRD)
+SDSS J013801.58-004946.4,24.506583,-0.829556,0.43,spec,SDSS,,ground,,local red2; not V-shaped
+SDSS J012839.75+003342.4,22.165625,0.561778,0.43,spec,SDSS,1,ground,,local red2; V-shaped (V-LoRD)
+SDSS J131201.56+233005.4,198.006500,23.501500,0.43,spec,SDSS,,ground,det,local red2; SDSS spectrum too noisy for V-shape fit
+SDSS J014158.85+163823.0,25.495208,16.639722,0.43,spec,SDSS,1,ground,,local red2; V-shaped (V-LoRD)
+SDSS J164741.14+374135.5,251.921417,37.693194,0.43,spec,SDSS,,ground,,local red2; not V-shaped
+SDSS J020330.67-062901.7,30.877792,-6.483806,0.43,spec,SDSS,,ground,det,local red2; SDSS spectrum too noisy for V-shape fit
+SDSS J085523.61+411705.4,133.848375,41.284833,0.43,spec,SDSS,,ground,,local red2; not V-shaped
+SDSS J010235.46-002624.5,15.647750,-0.440139,0.43,spec,SDSS,,ground,det,local red2; not V-shaped
+SDSS J113529.90+560415.1,173.874583,56.070861,0.43,spec,SDSS,,ground,,local red2; SDSS spectrum too noisy for V-shape fit
+SDSS J125702.60-022108.4,194.260833,-2.352333,0.43,spec,SDSS,1,ground,,local red2; V-shaped (V-LoRD)
+SDSS J002047.14+264204.1,5.196417,26.701139,0.43,spec,SDSS,,ground,,local red2; not V-shaped
+SDSS J092128.63+110146.4,140.369292,11.029556,0.43,spec,SDSS,1,ground,,local red2; V-shaped (V-LoRD)
+SDSS J095318.81+292850.8,148.328375,29.480778,0.43,spec,SDSS,,ground,,local red2; SDSS spectrum too noisy for V-shape fit
+SDSS J234050.89+243617.3,355.212042,24.604806,0.43,spec,SDSS,,ground,,local red2; SDSS spectrum too noisy for V-shape fit
+SDSS J010454.34+270023.9,16.226417,27.006639,0.43,spec,SDSS,,ground,,local red2; SDSS spectrum too noisy for V-shape fit
+SDSS J220108.53+185101.8,330.285542,18.850500,0.43,spec,SDSS,,ground,,local red2; not V-shaped
+SDSS J101609.65+014018.4,154.040208,1.671778,0.43,spec,SDSS,,ground,,local red2; not V-shaped
+SDSS J004715.44+050909.1,11.814333,5.152528,0.43,spec,SDSS,,ground,,local red2; SDSS spectrum too noisy for V-shape fit
+SDSS J222313.25+021023.9,335.805208,2.173306,0.43,spec,SDSS,,ground,,local red2; SDSS spectrum too noisy for V-shape fit
+SDSS J153344.11+554011.4,233.433792,55.669833,0.43,spec,SDSS,,ground,det,local red2; SDSS spectrum too noisy for V-shape fit
+SDSS J221826.15+000012.8,334.608958,0.003556,0.43,spec,SDSS,,ground,det,local red2; not V-shaped
+SDSS J073525.24+435310.3,113.855167,43.886194,0.43,spec,SDSS,1,ground,det,local red2; V-shaped (V-LoRD)
+SDSS J123428.11+571216.2,188.617125,57.204500,0.43,spec,SDSS,,ground,,local red2; SDSS spectrum too noisy for V-shape fit
+SDSS J020513.66-010528.2,31.306917,-1.091167,0.43,spec,SDSS,,ground,,local red2; not V-shaped
+SDSS J114807.53+511319.0,177.031375,51.221944,0.43,spec,SDSS,,ground,,local red2; SDSS spectrum too noisy for V-shape fit
+SDSS J010554.40-010821.9,16.476667,-1.139417,0.43,spec,SDSS,1,ground,,local red2; V-shaped (V-LoRD)
+SDSS J123704.75+173040.4,189.269792,17.511222,0.43,spec,SDSS,1,ground,,local red2; V-shaped (V-LoRD)
+SDSS J085537.81+155409.0,133.907542,15.902500,0.44,spec,SDSS,1,ground,,local red2; V-shaped (V-LoRD)
+SDSS J125906.40-014827.9,194.776667,-1.807750,0.44,spec,SDSS,1,ground,det,local red2; V-shaped (V-LoRD)
+SDSS J231123.48+010625.9,347.847833,1.107194,0.44,spec,SDSS,,ground,,local red2; SDSS spectrum too noisy for V-shape fit
+SDSS J235050.73-002848.5,357.711375,-0.480139,0.44,spec,SDSS,,ground,,local red2; not V-shaped
+SDSS J000123.05+034407.0,0.346042,3.735278,0.44,spec,SDSS,,ground,,local red2; not V-shaped
+SDSS J085109.11+221631.1,132.787958,22.275306,0.44,spec,SDSS,,ground,,local red2; not V-shaped
+SDSS J090751.95+465619.2,136.966458,46.938667,0.44,spec,SDSS,,ground,,local red2; not V-shaped
+SDSS J222946.24+211357.1,337.442667,21.232528,0.44,spec,SDSS,,ground,,local red2; not V-shaped
+SDSS J002956.46+350513.9,7.485250,35.087194,0.44,spec,SDSS,,ground,det,local red2; SDSS spectrum too noisy for V-shape fit
+SDSS J225448.49-011251.5,343.702042,-1.214306,0.44,spec,SDSS,,ground,,local red2; not V-shaped
+SDSS J011107.29+201238.2,17.780375,20.210611,0.44,spec,SDSS,,ground,,local red2; not V-shaped
+SDSS J075537.02+254238.9,118.904250,25.710806,0.44,spec,SDSS,,ground,,local red2; not V-shaped
+SDSS J212305.03+082820.3,320.770958,8.472306,0.44,spec,SDSS,1,ground,,local red2; V-shaped (V-LoRD)
+SDSS J014928.70+223905.9,27.369583,22.651639,0.44,spec,SDSS,,ground,,local red2; not V-shaped
+SDSS J103645.80+085508.2,159.190833,8.918944,0.44,spec,SDSS,,ground,,local red2; not V-shaped
+SDSS J105555.53-014834.8,163.981375,-1.809667,0.44,spec,SDSS,,ground,,local red2; SDSS spectrum too noisy for V-shape fit
+SDSS J021800.10-094027.7,34.500417,-9.674361,0.44,spec,SDSS,,ground,det,local red2; not V-shaped
+SDSS J104833.11+340255.1,162.137958,34.048639,0.44,spec,SDSS,,ground,,local red2; SDSS spectrum too noisy for V-shape fit
+SDSS J102732.23+524947.4,156.884292,52.829833,0.44,spec,SDSS,,ground,,local red2; not V-shaped
+SDSS J112722.28+414715.6,171.842833,41.787667,0.44,spec,SDSS,1,ground,,local red2; V-shaped (V-LoRD)
+SDSS J161104.75+534956.0,242.769792,53.832222,0.44,spec,SDSS,,ground,,local red2; not V-shaped
+SDSS J105404.13-011433.9,163.517208,-1.242750,0.44,spec,SDSS,,ground,,local red2; not V-shaped
+SDSS J210835.39+001713.8,317.147458,0.287167,0.44,spec,SDSS,1,ground,,local red2; V-shaped (V-LoRD)
+SDSS J231929.90+335737.6,349.874583,33.960444,0.44,spec,SDSS,,ground,,local red2; SDSS spectrum too noisy for V-shape fit
+SDSS J021605.09-001019.0,34.021208,-0.171944,0.44,spec,SDSS,,ground,,local red2; not V-shaped
+SDSS J124811.28+184434.9,192.047000,18.743028,0.44,spec,SDSS,1,ground,,local red2; V-shaped (V-LoRD)
+SDSS J140214.25+231405.1,210.559375,23.234750,0.44,spec,SDSS,1,ground,,local red2; V-shaped (V-LoRD)
+SDSS J104712.18+564237.7,161.800750,56.710472,0.44,spec,SDSS,,ground,,local red2; SDSS spectrum too noisy for V-shape fit
+SDSS J093303.77+394300.8,143.265708,39.716889,0.44,spec,SDSS,1,ground,,local red2; V-shaped (V-LoRD)
+SDSS J103527.02+570316.4,158.862583,57.054556,0.44,spec,SDSS,,ground,,local red2; not V-shaped
+SDSS J111155.22-022938.6,167.980083,-2.494056,0.44,spec,SDSS,1,ground,,local red2; V-shaped (V-LoRD)
+SDSS J125301.22+372745.2,193.255083,37.462556,0.44,spec,SDSS,,ground,,local red2; not V-shaped
+SDSS J123806.85+211403.2,189.528542,21.234222,0.44,spec,SDSS,,ground,,local red2; not V-shaped
+SDSS J110400.68+355741.1,166.002833,35.961417,0.44,spec,SDSS,,ground,det,local red2; not V-shaped
+SDSS J015319.34+100440.1,28.330583,10.077806,0.44,spec,SDSS,,ground,,local red2; SDSS spectrum too noisy for V-shape fit
+SDSS J125633.24+423223.6,194.138500,42.539889,0.45,spec,SDSS,,ground,,local red2; SDSS spectrum too noisy for V-shape fit
+SDSS J224021.45-030245.2,340.089375,-3.045889,0.45,spec,SDSS,,ground,,local red2; not V-shaped
+SDSS J010433.03-002154.9,16.137625,-0.365250,0.45,spec,SDSS,1,ground,det,local red2; V-shaped (V-LoRD)
+SDSS J160553.00+455052.2,241.470833,45.847833,0.45,spec,SDSS,,ground,,local red2; not V-shaped
+SDSS J171328.69+402123.7,258.369542,40.356583,0.45,spec,SDSS,,ground,,local red2; not V-shaped
+SDSS J134038.64+402119.0,205.161000,40.355278,0.45,spec,SDSS,,ground,,local red2; SDSS spectrum too noisy for V-shape fit
+SDSS J104517.83+001304.0,161.324292,0.217778,0.45,spec,SDSS,1,ground,,local red2; V-shaped (V-LoRD)
+SDSS J141937.23+191619.8,214.905125,19.272167,0.45,spec,SDSS,,ground,,local red2; SDSS spectrum too noisy for V-shape fit
+SDSS J083659.56+274837.4,129.248167,27.810389,0.45,spec,SDSS,,ground,,local red2; not V-shaped
+SDSS J230726.47+232638.8,346.860292,23.444111,0.45,spec,SDSS,,ground,,local red2; not V-shaped
+SDSS J013613.72-002852.8,24.057167,-0.481333,0.45,spec,SDSS,1,ground,,local red2; V-shaped (V-LoRD)
+SDSS J085158.94+040924.2,132.995583,4.156722,0.45,spec,SDSS,1,ground,,local red2; V-shaped (V-LoRD)
+SDSS J011430.23+000420.9,18.625958,0.072472,0.45,spec,SDSS,,ground,det,local red2; not V-shaped
+SDSS J231037.05+333126.0,347.654375,33.523889,0.45,spec,SDSS,,ground,,local red2; SDSS spectrum too noisy for V-shape fit
+SDSS J132630.43+371218.4,201.626792,37.205111,0.45,spec,SDSS,,ground,,local red2; not V-shaped
+SDSS J133553.88-022636.1,203.974500,-2.443361,0.45,spec,SDSS,,ground,,local red2; not V-shaped
+SDSS J075703.65+301905.4,119.265208,30.318167,0.45,spec,SDSS,,ground,,local red2; SDSS spectrum too noisy for V-shape fit
+SDSS J113553.86+444332.4,173.974417,44.725667,0.45,spec,SDSS,,ground,,local red2; SDSS spectrum too noisy for V-shape fit
+SDSS J105051.36+463501.3,162.714000,46.583694,0.45,spec,SDSS,,ground,,local red2; not V-shaped
+SDSS J125856.80+382708.7,194.736667,38.452417,0.45,spec,SDSS,1,ground,,local red2; V-shaped (V-LoRD)
+SDSS J161809.74+350208.8,244.540583,35.035778,0.45,spec,SDSS,1,ground,nondet,local red2; V-shaped (V-LoRD)
+SDSS J014941.51+084549.0,27.422958,8.763611,0.45,spec,SDSS,1,ground,,local red2; V-shaped (V-LoRD)
+SDSS J005740.64-010158.8,14.419333,-1.033000,0.45,spec,SDSS,,ground,,local red2; not V-shaped
+SDSS J214028.60+014302.3,325.119167,1.717306,0.45,spec,SDSS,,ground,,local red2; SDSS spectrum too noisy for V-shape fit
+SDSS J145851.69+492416.0,224.715375,49.404444,0.45,spec,SDSS,,ground,det,local red2; not V-shaped
+SDSS J020457.53-005755.7,31.239708,-0.965472,0.45,spec,SDSS,1,ground,,local red2; V-shaped (V-LoRD)
+SDSS J225106.81-080107.8,342.778375,-8.018833,0.45,spec,SDSS,,ground,,local red2; not V-shaped
+SDSS J151036.74+510854.6,227.653083,51.148500,0.45,spec,SDSS,1,ground,,local red2; V-shaped (V-LoRD)
+SDSS J225252.09+252501.5,343.217042,25.417083,0.45,spec,SDSS,,ground,,local red2; not V-shaped
+SDSS J230308.41+010103.5,345.785042,1.017639,0.45,spec,SDSS,,ground,,local red2; not V-shaped
+SDSS J150603.04+525134.7,226.512667,52.859639,0.45,spec,SDSS,,ground,,local red2; not V-shaped
+SDSS J213048.18-004229.8,322.700750,-0.708278,0.45,spec,SDSS,1,ground,,local red2; V-shaped (V-LoRD)
+SDSS J221026.82-001720.9,332.611750,-0.289139,0.45,spec,SDSS,1,ground,,local red2; V-shaped (V-LoRD)
+SDSS J111108.46-020010.8,167.785250,-2.003000,0.46,spec,SDSS,1,ground,,local red2; V-shaped (V-LoRD)
+SDSS J145941.33+542038.4,224.922208,54.344000,0.46,spec,SDSS,,ground,,local red2; not V-shaped
+SDSS J074808.11+475539.6,117.033792,47.927667,0.46,spec,SDSS,,ground,,local red2; SDSS spectrum too noisy for V-shape fit
+SDSS J084943.41+445431.8,132.430875,44.908833,0.46,spec,SDSS,,ground,det,local red2; SDSS spectrum too noisy for V-shape fit
+SDSS J091526.44+110005.3,138.860167,11.001472,0.46,spec,SDSS,,ground,,local red2; SDSS spectrum too noisy for V-shape fit
+SDSS J140906.08+362500.9,212.275333,36.416917,0.46,spec,SDSS,1,ground,,local red2; V-shaped (V-LoRD)
+SDSS J155319.58+174940.5,238.331583,17.827917,0.46,spec,SDSS,,ground,,local red2; SDSS spectrum too noisy for V-shape fit
+SDSS J103318.74+104050.8,158.328083,10.680778,0.46,spec,SDSS,1,ground,,local red2; V-shaped (V-LoRD)
+SDSS J235051.11+333645.6,357.712958,33.612667,0.46,spec,SDSS,,ground,,local red2; not V-shaped
+SDSS J143420.31+153931.8,218.584625,15.658833,0.46,spec,SDSS,1,ground,,local red2; V-shaped (V-LoRD)
+SDSS J114845.68+554057.1,177.190333,55.682528,0.46,spec,SDSS,,ground,,local red2; SDSS spectrum too noisy for V-shape fit
+SDSS J110959.03+423733.8,167.495958,42.626056,0.46,spec,SDSS,,ground,,local red2; not V-shaped
+SDSS J121133.10+113720.1,182.887917,11.622250,0.46,spec,SDSS,1,ground,,local red2; V-shaped (V-LoRD)
+SDSS J235310.00+331257.6,358.291667,33.216000,0.46,spec,SDSS,1,ground,,local red2; V-shaped (V-LoRD)
+SDSS J085631.07+105635.7,134.129458,10.943250,0.46,spec,SDSS,1,ground,,local red2; V-shaped (V-LoRD)
+SDSS J133827.97+573344.8,204.616542,57.562444,0.46,spec,SDSS,,ground,,local red2; SDSS spectrum too noisy for V-shape fit
+SDSS J085700.06+100133.3,134.250250,10.025917,0.46,spec,SDSS,1,ground,,local red2; V-shaped (V-LoRD)
+SDSS J235406.50+005221.3,358.527083,0.872583,0.46,spec,SDSS,1,ground,,local red2; V-shaped (V-LoRD)
+SDSS J025042.90-004138.8,42.678750,-0.694111,0.46,spec,SDSS,,ground,,local red2; not V-shaped
+SDSS J155728.73+345331.0,239.369708,34.891944,0.46,spec,SDSS,,ground,,local red2; not V-shaped
+SDSS J120044.12+145651.2,180.183833,14.947556,0.46,spec,SDSS,1,ground,,local red2; V-shaped (V-LoRD)
+SDSS J013209.76+104536.7,23.040667,10.760194,0.46,spec,SDSS,1,ground,,local red2; V-shaped (V-LoRD)
+SDSS J004733.71+341612.7,11.890458,34.270194,0.46,spec,SDSS,1,ground,,local red2; V-shaped (V-LoRD)
+SDSS J083423.93+450159.0,128.599708,45.033056,0.46,spec,SDSS,,ground,,local red2; SDSS spectrum too noisy for V-shape fit
+SDSS J142222.78+524354.0,215.594917,52.731667,0.46,spec,SDSS,,ground,nondet,local red2; not V-shaped
+SDSS J222349.96-010133.5,335.958167,-1.025972,0.46,spec,SDSS,,ground,,local red2; SDSS spectrum too noisy for V-shape fit
+SDSS J103119.32+234518.6,157.830500,23.755167,0.46,spec,SDSS,,ground,,local red2; SDSS spectrum too noisy for V-shape fit
+SDSS J222558.83-014512.1,336.495125,-1.753361,0.46,spec,SDSS,1,ground,,local red2; V-shaped (V-LoRD)
+SDSS J221108.48+261147.4,332.785333,26.196500,0.46,spec,SDSS,,ground,,local red2; SDSS spectrum too noisy for V-shape fit
+SDSS J104959.17+194938.1,162.496542,19.827250,0.46,spec,SDSS,1,ground,,local red2; V-shaped (V-LoRD)
+SDSS J152639.62+132517.0,231.665083,13.421389,0.47,spec,SDSS,1,ground,,local red2; V-shaped (V-LoRD)
+SDSS J002718.77+030950.6,6.828208,3.164056,0.47,spec,SDSS,,ground,,local red2; not V-shaped
+SDSS J085859.81+442346.1,134.749208,44.396139,0.47,spec,SDSS,1,ground,,local red2; V-shaped (V-LoRD)
+SDSS J021944.36-052053.8,34.934833,-5.348278,0.47,spec,SDSS,,ground,det,local red2; not V-shaped
+SDSS J013944.05-004251.4,24.933542,-0.714278,0.47,spec,SDSS,1,ground,det,local red2; V-shaped (V-LoRD)
+SDSS J152900.17+104953.9,232.250708,10.831639,0.47,spec,SDSS,1,ground,nondet,local red2; V-shaped (V-LoRD)
+SDSS J111239.31+055041.8,168.163792,5.844944,0.47,spec,SDSS,1,ground,,local red2; V-shaped (V-LoRD)
+SDSS J105841.94+410415.5,164.674750,41.070972,0.47,spec,SDSS,1,ground,,local red2; V-shaped (V-LoRD)
+SDSS J125401.46+260844.8,193.506083,26.145778,0.47,spec,SDSS,,ground,det,local red2; not V-shaped
+SDSS J160755.63+092219.0,241.981792,9.371944,0.47,spec,SDSS,,ground,,local red2; SDSS spectrum too noisy for V-shape fit
+SDSS J143351.00+422114.9,218.462500,42.354139,0.47,spec,SDSS,,ground,,local red2; not V-shaped
+SDSS J131914.35+332526.7,199.809792,33.424083,0.47,spec,SDSS,1,ground,,local red2; V-shaped (V-LoRD)
+SDSS J132036.44-003205.3,200.151833,-0.534806,0.47,spec,SDSS,1,ground,,local red2; V-shaped (V-LoRD)
+SDSS J121401.65+574312.7,183.506875,57.720194,0.47,spec,SDSS,,ground,,local red2; not V-shaped
+SDSS J231701.83+225749.3,349.257625,22.963694,0.47,spec,SDSS,,ground,,local red2; not V-shaped
+SDSS J232240.94+314813.8,350.670583,31.803833,0.47,spec,SDSS,,ground,,local red2; SDSS spectrum too noisy for V-shape fit
+SDSS J111510.72+531655.9,168.794667,53.282194,0.47,spec,SDSS,,ground,,local red2; SDSS spectrum too noisy for V-shape fit
+SDSS J021607.32-034717.4,34.030500,-3.788167,0.47,spec,SDSS,,ground,det,local red2; SDSS spectrum too noisy for V-shape fit
+SDSS J153822.92+363702.9,234.595500,36.617472,0.47,spec,SDSS,1,ground,,local red2; V-shaped (V-LoRD)
+SDSS J095631.26+131458.2,149.130250,13.249500,0.47,spec,SDSS,1,ground,,local red2; V-shaped (V-LoRD)
+SDSS J172124.57+603514.6,260.352375,60.587389,0.47,spec,SDSS,,ground,,local red2; SDSS spectrum too noisy for V-shape fit
+SDSS J010900.58+082314.0,17.252417,8.387222,0.47,spec,SDSS,,ground,,local red2; not V-shaped
+SDSS J012321.25+310249.0,20.838542,31.046944,0.47,spec,SDSS,,ground,,local red2; not V-shaped
+SDSS J232248.68+043543.5,350.702833,4.595417,0.47,spec,SDSS,1,ground,,local red2; V-shaped (V-LoRD)
+SDSS J141829.31+152924.1,214.622125,15.490028,0.47,spec,SDSS,,ground,,local red2; not V-shaped
+SDSS J233451.53-002320.1,353.714708,-0.388917,0.47,spec,SDSS,,ground,,local red2; not V-shaped
+SDSS J224057.21+203225.8,340.238375,20.540500,0.47,spec,SDSS,,ground,,local red2; not V-shaped
+SDSS J142255.02+202155.1,215.729250,20.365306,0.47,spec,SDSS,1,ground,,local red2; V-shaped (V-LoRD)
+SDSS J000857.88+321007.0,2.241167,32.168611,0.47,spec,SDSS,,ground,,local red2; SDSS spectrum too noisy for V-shape fit
+SDSS J013842.27+242005.9,24.676125,24.334972,0.47,spec,SDSS,,ground,,local red2; not V-shaped
+SDSS J084541.49+553117.8,131.422875,55.521611,0.47,spec,SDSS,,ground,,local red2; not V-shaped
+SDSS J090222.25+480206.4,135.592708,48.035111,0.47,spec,SDSS,,ground,,local red2; not V-shaped
+SDSS J141921.48+254509.8,214.839500,25.752722,0.47,spec,SDSS,,ground,,local red2; not V-shaped
+SDSS J221956.75+005913.3,334.986458,0.987028,0.47,spec,SDSS,1,ground,,local red2; V-shaped (V-LoRD)
+SDSS J151224.60+504622.1,228.102500,50.772806,0.47,spec,SDSS,,ground,,local red2; not V-shaped
+SDSS J143355.52+492821.4,218.481333,49.472611,0.47,spec,SDSS,1,ground,,local red2; V-shaped (V-LoRD)
+SDSS J085159.86+504041.9,132.999417,50.678306,0.47,spec,SDSS,,ground,,local red2; SDSS spectrum too noisy for V-shape fit
+SDSS J222301.79+150531.7,335.757458,15.092139,0.47,spec,SDSS,,ground,,local red2; not V-shaped
+SDSS J222723.77+320145.4,336.849042,32.029278,0.47,spec,SDSS,,ground,,local red2; not V-shaped
+SDSS J015824.83+212951.3,29.603458,21.497583,0.48,spec,SDSS,1,ground,,local red2; V-shaped (V-LoRD)
+SDSS J095455.43+405914.1,148.730958,40.987250,0.48,spec,SDSS,,ground,,local red2; SDSS spectrum too noisy for V-shape fit
+SDSS J015431.03+283755.4,28.629292,28.632056,0.48,spec,SDSS,,ground,,local red2; not V-shaped
+SDSS J235842.25+241323.2,359.676042,24.223111,0.48,spec,SDSS,,ground,,local red2; not V-shaped
+SDSS J143431.82+315310.1,218.632583,31.886139,0.48,spec,SDSS,1,ground,,local red2; V-shaped (V-LoRD)
+SDSS J131755.06+525258.9,199.479417,52.883028,0.48,spec,SDSS,,ground,,local red2; not V-shaped
+SDSS J110600.53+093532.0,166.502208,9.592222,0.48,spec,SDSS,1,ground,,local red2; V-shaped (V-LoRD)
+SDSS J083901.02+505623.3,129.754250,50.939806,0.68,spec,SDSS,,ground,nondet,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J022505.13-053648.1,36.271375,-5.613361,0.68,spec,SDSS,,ground,det,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J130534.07+384356.9,196.391958,38.732472,0.68,spec,SDSS,,ground,,local red1; not V-shaped
+SDSS J231058.26-000827.4,347.742750,-0.140944,0.68,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J150838.89+363316.5,227.162042,36.554583,0.68,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J150405.33+113550.4,226.022208,11.597333,0.68,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J233200.12+081135.4,353.000500,8.193167,0.68,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J214714.22-004642.6,326.809250,-0.778500,0.68,spec,SDSS,1,ground,,local red1; V-shaped (V-LoRD)
+SDSS J005341.77+343727.9,13.424042,34.624417,0.68,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J005311.51+001436.0,13.297958,0.243333,0.68,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J211212.68+061107.1,318.052833,6.185306,0.68,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J000130.73+341446.0,0.378042,34.246111,0.68,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J233241.63+330720.7,353.173458,33.122417,0.68,spec,SDSS,,ground,,local red1; not V-shaped
+SDSS J225712.45+033354.8,344.301875,3.565222,0.68,spec,SDSS,,ground,,local red1; not V-shaped
+SDSS J020542.94-065941.3,31.428917,-6.994806,0.68,spec,SDSS,,ground,det,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J103914.25+290146.2,159.809375,29.029500,0.68,spec,SDSS,1,ground,,local red1; V-shaped (V-LoRD)
+SDSS J154729.19+092517.7,236.871625,9.421583,0.68,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J144424.31+572817.5,221.101292,57.471528,0.68,spec,SDSS,,ground,,local red1; not V-shaped
+SDSS J230706.53-014928.7,346.777208,-1.824639,0.68,spec,SDSS,,ground,,local red1; not V-shaped
+SDSS J134342.47+410256.4,205.926958,41.049000,0.68,spec,SDSS,,ground,,local red1; not V-shaped
+SDSS J014901.42-004838.0,27.255917,-0.810556,0.68,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J073915.16+235543.3,114.813167,23.928694,0.68,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J014916.55+003400.3,27.318958,0.566750,0.68,spec,SDSS,,ground,det,local red1; not V-shaped
+SDSS J014927.02+081005.7,27.362583,8.168250,0.68,spec,SDSS,,ground,,local red1; not V-shaped
+SDSS J105144.54+550048.1,162.935583,55.013361,0.68,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J082821.87+555852.1,127.091125,55.981139,0.68,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J120633.28+594017.8,181.638667,59.671611,0.68,spec,SDSS,,ground,,local red1; not V-shaped
+SDSS J154919.73+030619.9,237.332208,3.105528,0.68,spec,SDSS,1,ground,,local red1; V-shaped (V-LoRD)
+SDSS J220852.63+183133.0,332.219292,18.525833,0.68,spec,SDSS,,ground,,local red1; not V-shaped
+SDSS J013010.09-011121.8,22.542042,-1.189389,0.68,spec,SDSS,,ground,,local red1; not V-shaped
+SDSS J085357.38+525004.8,133.489083,52.834667,0.68,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J150418.88+562149.3,226.078667,56.363694,0.68,spec,SDSS,1,ground,,local red1; V-shaped (V-LoRD)
+SDSS J124836.09+424259.3,192.150375,42.716472,0.68,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J023534.00-004048.8,38.891667,-0.680222,0.68,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J111354.66+124439.0,168.477750,12.744167,0.68,spec,SDSS,1,ground,det,local red1; V-shaped (V-LoRD)
+SDSS J233908.37+273057.2,354.784875,27.515889,0.68,spec,SDSS,,ground,,local red1; not V-shaped
+SDSS J233829.06+221932.3,354.621083,22.325639,0.68,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J160327.32+392235.1,240.863833,39.376417,0.68,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J170606.16+395402.5,256.525667,39.900694,0.69,spec,SDSS,,ground,,local red1; not V-shaped
+SDSS J115729.98+393126.3,179.374917,39.523972,0.69,spec,SDSS,,ground,,local red1; not V-shaped
+SDSS J073428.52+380008.6,113.618833,38.002389,0.69,spec,SDSS,1,ground,,local red1; V-shaped (V-LoRD)
+SDSS J134321.39+321955.5,205.839125,32.332083,0.69,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J221706.94-005359.9,334.278917,-0.899972,0.69,spec,SDSS,1,ground,,local red1; V-shaped (V-LoRD)
+SDSS J102153.81+495927.9,155.474208,49.991083,0.69,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J121106.93+515948.5,182.778875,51.996806,0.69,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J003921.31+000007.8,9.838792,0.002167,0.69,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J212710.71-003740.3,321.794625,-0.627861,0.69,spec,SDSS,,ground,,local red1; not V-shaped
+SDSS J220859.24+194430.5,332.246833,19.741806,0.69,spec,SDSS,1,ground,,local red1; V-shaped (V-LoRD)
+SDSS J144609.93+043010.3,221.541375,4.502861,0.69,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J111249.40+464127.4,168.205833,46.690944,0.69,spec,SDSS,1,ground,,local red1; V-shaped (V-LoRD)
+SDSS J220429.96+273850.4,331.124833,27.647333,0.69,spec,SDSS,,ground,,local red1; not V-shaped
+SDSS J082136.62+563059.9,125.402583,56.516639,0.69,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J110901.42+551056.0,167.255917,55.182222,0.69,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J114504.64+470257.5,176.269333,47.049306,0.69,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J023016.22-044359.8,37.567583,-4.733278,0.69,spec,SDSS,,ground,det,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J015753.29+150137.6,29.472042,15.027111,0.69,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J084827.09+254318.9,132.112875,25.721917,0.69,spec,SDSS,,ground,,local red1; not V-shaped
+SDSS J023943.01+010354.9,39.929208,1.065250,0.69,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J101632.58+435652.8,154.135750,43.948000,0.69,spec,SDSS,1,ground,,local red1; V-shaped (V-LoRD)
+SDSS J113145.15+010824.4,172.938125,1.140111,0.69,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J232215.10+053004.1,350.562917,5.501139,0.69,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J081814.55+215854.9,124.560625,21.981917,0.69,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J234548.28+031007.6,356.451167,3.168778,0.69,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J120248.37+145753.4,180.701542,14.964833,0.69,spec,SDSS,,ground,,local red1; not V-shaped
+SDSS J015810.49+062542.4,29.543708,6.428444,0.69,spec,SDSS,,ground,,local red1; not V-shaped
+SDSS J010259.61+002634.7,15.748375,0.442972,0.69,spec,SDSS,,ground,nondet,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J080016.23+432352.0,120.067625,43.397778,0.69,spec,SDSS,1,ground,,local red1; V-shaped (V-LoRD)
+SDSS J150634.01+130113.3,226.641708,13.020361,0.69,spec,SDSS,1,ground,,local red1; V-shaped (V-LoRD)
+SDSS J020435.86-002321.5,31.149417,-0.389306,0.69,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J124713.49+482706.6,191.806208,48.451833,0.69,spec,SDSS,1,ground,,local red1; V-shaped (V-LoRD)
+SDSS J023920.45-002723.9,39.835208,-0.456639,0.69,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J151718.91+442142.6,229.328792,44.361833,0.69,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J222829.12+303601.7,337.121333,30.600472,0.69,spec,SDSS,1,ground,,local red1; V-shaped (V-LoRD)
+SDSS J101300.97+331907.4,153.254042,33.318722,0.69,spec,SDSS,,ground,,local red1; not V-shaped
+SDSS J073401.39+314309.4,113.505792,31.719278,0.69,spec,SDSS,1,ground,det,local red1; V-shaped (V-LoRD)
+SDSS J220735.67-005829.8,331.898625,-0.974944,0.69,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J221403.11+242358.1,333.512958,24.399472,0.69,spec,SDSS,,ground,,local red1; not V-shaped
+SDSS J114703.56+254600.2,176.764833,25.766722,0.69,spec,SDSS,1,ground,,local red1; V-shaped (V-LoRD)
+SDSS J223440.40+055946.5,338.668333,5.996250,0.69,spec,SDSS,,ground,,local red1; not V-shaped
+SDSS J080821.76+451629.8,122.090667,45.274944,0.69,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J101530.26+480959.9,153.876083,48.166639,0.70,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J105602.67+450040.3,164.011125,45.011194,0.70,spec,SDSS,,ground,,local red1; not V-shaped
+SDSS J232119.49-012900.1,350.331208,-1.483361,0.70,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J005854.73+003011.8,14.728042,0.503278,0.70,spec,SDSS,,ground,,local red1; not V-shaped
+SDSS J013210.60+150934.3,23.044167,15.159528,0.70,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J130459.37+454929.7,196.247375,45.824917,0.70,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J103330.20+473507.4,158.375833,47.585389,0.70,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J000553.36+102746.2,1.472333,10.462833,0.70,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J015042.05-095627.7,27.675208,-9.941028,0.70,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J234503.59+180645.9,356.264958,18.112750,0.70,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J010643.09+255134.5,16.679542,25.859583,0.70,spec,SDSS,1,ground,,local red1; V-shaped (V-LoRD)
+SDSS J012907.95+172921.4,22.283125,17.489278,0.70,spec,SDSS,,ground,,local red1; not V-shaped
+SDSS J092237.03+300448.8,140.654292,30.080222,0.70,spec,SDSS,1,ground,det,local red1; V-shaped (V-LoRD)
+SDSS J232437.27+265646.3,351.155292,26.946194,0.70,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J234957.77-085633.7,357.490708,-8.942694,0.70,spec,SDSS,,ground,,local red1; not V-shaped
+SDSS J020648.97-040743.0,31.704042,-4.128611,0.70,spec,SDSS,,ground,det,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J082100.68+341135.6,125.252833,34.193222,0.70,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J154338.67+451743.4,235.911125,45.295389,0.70,spec,SDSS,1,ground,,local red1; V-shaped (V-LoRD)
+SDSS J133504.28+452449.7,203.767833,45.413806,0.70,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J014747.11-001822.6,26.946292,-0.306278,0.70,spec,SDSS,,ground,det,local red1; not V-shaped
+SDSS J013215.63+011247.3,23.065125,1.213139,0.70,spec,SDSS,1,ground,,local red1; V-shaped (V-LoRD)
+SDSS J162645.75+341346.1,246.690625,34.229472,0.70,spec,SDSS,,ground,,local red1; not V-shaped
+SDSS J020557.52-010416.7,31.489667,-1.071306,0.70,spec,SDSS,1,ground,,local red1; V-shaped (V-LoRD)
+SDSS J113919.61+460645.9,174.831708,46.112750,0.70,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J105049.89+313358.3,162.707875,31.566194,0.70,spec,SDSS,,ground,,local red1; not V-shaped
+SDSS J132528.49+454406.2,201.368708,45.735056,0.70,spec,SDSS,,ground,nondet,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J084311.18+081320.5,130.796583,8.222361,0.70,spec,SDSS,,ground,,local red1; not V-shaped
+SDSS J142923.88+354303.8,217.349500,35.717722,0.70,spec,SDSS,,ground,,local red1; not V-shaped
+SDSS J222940.19+064829.9,337.417458,6.808306,0.70,spec,SDSS,1,ground,,local red1; V-shaped (V-LoRD)
+SDSS J074841.89+435550.9,117.174542,43.930806,0.70,spec,SDSS,1,ground,,local red1; V-shaped (V-LoRD)
+SDSS J075400.60+240741.7,118.502500,24.128250,0.70,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J122716.50+383931.5,186.818750,38.658750,0.70,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J020454.66-051014.4,31.227750,-5.170667,0.70,spec,SDSS,,ground,det,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J093120.42+462745.5,142.835083,46.462639,0.70,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J095649.53+454030.4,149.206375,45.675111,0.70,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J170433.56+313200.8,256.139833,31.533556,0.70,spec,SDSS,1,ground,,local red1; V-shaped (V-LoRD)
+SDSS J015112.96+003028.6,27.804000,0.507944,0.70,spec,SDSS,,ground,det,local red1; not V-shaped
+SDSS J000634.03+005632.3,1.641792,0.942306,0.70,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J135643.47+390041.0,209.181125,39.011389,0.70,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J080035.90+310323.1,120.149583,31.056417,0.70,spec,SDSS,,ground,,local red1; not V-shaped
+SDSS J114804.15+464626.5,177.017292,46.774028,0.70,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J140137.98+534837.7,210.408250,53.810472,0.70,spec,SDSS,,ground,,local red1; not V-shaped
+SDSS J024458.93+005736.9,41.245542,0.960250,0.70,spec,SDSS,1,ground,,local red1; V-shaped (V-LoRD)
+SDSS J012855.54+010103.2,22.231417,1.017556,0.70,spec,SDSS,,ground,,local red1; not V-shaped
+SDSS J142801.72+345554.6,217.007167,34.931833,0.71,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J011228.73+004930.8,18.119708,0.825222,0.71,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J113131.32+504223.3,172.880500,50.706472,0.71,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J212657.62+031402.0,321.740083,3.233889,0.71,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J085943.81+594319.9,134.932542,59.722194,0.71,spec,SDSS,,ground,,local red1; not V-shaped
+SDSS J222721.14+011421.4,336.838083,1.239278,0.71,spec,SDSS,,ground,,local red1; not V-shaped
+SDSS J092904.80+114003.1,142.270000,11.667528,0.71,spec,SDSS,,ground,,local red1; not V-shaped
+SDSS J095019.76+472941.6,147.582333,47.494889,0.71,spec,SDSS,1,ground,,local red1; V-shaped (V-LoRD)
+SDSS J223331.29+201756.2,338.380375,20.298944,0.71,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J110339.18+431851.5,165.913250,43.314306,0.71,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J234322.49+315918.1,355.843708,31.988361,0.71,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J123855.87+535510.5,189.732792,53.919583,0.71,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J093408.01+503339.9,143.533375,50.561083,0.71,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J215605.30+183547.8,329.022083,18.596611,0.71,spec,SDSS,,ground,,local red1; not V-shaped
+SDSS J165352.32+343837.1,253.468000,34.643639,0.71,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J085750.23+504554.2,134.459292,50.765056,0.71,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J161955.74+560601.9,244.982250,56.100528,0.71,spec,SDSS,,ground,,local red1; not V-shaped
+SDSS J110930.27+531209.4,167.376125,53.202611,0.71,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J095216.45+585107.4,148.068542,58.852056,0.71,spec,SDSS,,ground,,local red1; not V-shaped
+SDSS J103306.85+533212.4,158.278542,53.536778,0.71,spec,SDSS,,ground,nondet,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J081640.10+544320.5,124.167083,54.722361,0.71,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J005953.68+065259.5,14.973667,6.883194,0.71,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J083021.52+515611.1,127.589667,51.936417,0.71,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J163545.24+322504.4,248.938500,32.417889,0.71,spec,SDSS,,ground,,local red1; not V-shaped
+SDSS J120601.16+485010.7,181.504833,48.836306,0.71,spec,SDSS,,ground,det,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J083701.06+272747.0,129.254417,27.463056,0.71,spec,SDSS,,ground,,local red1; not V-shaped
+SDSS J015333.85-075619.8,28.391042,-7.938833,0.71,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J142643.85-001026.7,216.682708,-0.174083,0.71,spec,SDSS,1,ground,,local red1; V-shaped (V-LoRD)
+SDSS J002447.96-004456.4,6.199833,-0.749000,0.71,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J234641.03+045545.7,356.670958,4.929361,0.71,spec,SDSS,,ground,,local red1; not V-shaped
+SDSS J113354.23+511800.9,173.475958,51.300250,0.71,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J002133.85+234943.5,5.391042,23.828750,0.71,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J011456.83-002842.2,18.736792,-0.478389,0.71,spec,SDSS,,ground,det,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J120453.98+351650.9,181.224917,35.280806,0.71,spec,SDSS,,ground,det,local red1; not V-shaped
+SDSS J091153.85+300147.9,137.974375,30.029972,0.71,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J215822.77+213648.2,329.594875,21.613389,0.71,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J102946.30+051537.1,157.442917,5.260306,0.71,spec,SDSS,1,ground,det,local red1; V-shaped (V-LoRD)
+SDSS J012856.91+044814.5,22.237125,4.804028,0.71,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J225311.01+004103.2,343.295875,0.684222,0.71,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J010105.36-001920.8,15.272333,-0.322444,0.71,spec,SDSS,,ground,det,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J122209.72+503448.0,185.540500,50.580000,0.71,spec,SDSS,,ground,,local red1; not V-shaped
+SDSS J004627.23+312349.8,11.613458,31.397167,0.71,spec,SDSS,,ground,,local red1; not V-shaped
+SDSS J140900.43+535428.8,212.251792,53.908000,0.71,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J023324.07-042629.9,38.350292,-4.441639,0.71,spec,SDSS,,ground,det,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J082007.17+325412.0,125.029875,32.903333,0.71,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J154439.31+472716.3,236.163792,47.454528,0.71,spec,SDSS,,ground,,local red1; not V-shaped
+SDSS J233738.02+010056.1,354.408417,1.015583,0.71,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J124447.57+110728.0,191.198208,11.124444,0.71,spec,SDSS,,ground,,local red1; not V-shaped
+SDSS J103342.56+473053.3,158.427333,47.514806,0.72,spec,SDSS,,ground,,local red1; not V-shaped
+SDSS J083443.01+274538.1,128.679208,27.760583,0.72,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J112144.05+354454.8,170.433542,35.748556,0.72,spec,SDSS,,ground,,local red1; not V-shaped
+SDSS J163120.80+353048.1,247.836667,35.513361,0.72,spec,SDSS,,ground,,local red1; not V-shaped
+SDSS J002227.59+005518.8,5.614958,0.921889,0.72,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J230959.39+190214.5,347.497458,19.037361,0.72,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J142723.52+004958.5,216.848000,0.832917,0.72,spec,SDSS,1,ground,,local red1; V-shaped (V-LoRD)
+SDSS J114545.53+581440.1,176.439708,58.244472,0.72,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J010043.49+322805.9,15.181208,32.468306,0.72,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J010512.10-033334.2,16.300417,-3.559500,0.72,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J135839.91+412913.4,209.666292,41.487056,0.72,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J141615.82+543126.4,214.065917,54.524000,0.72,spec,SDSS,,ground,det,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J085718.01+360936.6,134.325042,36.160167,0.72,spec,SDSS,,ground,,local red1; not V-shaped
+SDSS J023611.39+010857.5,39.047458,1.149306,0.72,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J014449.00+004838.1,26.204167,0.810583,0.72,spec,SDSS,1,ground,,local red1; V-shaped (V-LoRD)
+SDSS J020601.42-043806.0,31.505917,-4.635000,0.72,spec,SDSS,,ground,det,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J134635.32+373339.8,206.647167,37.561056,0.72,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J213135.42-003712.7,322.897583,-0.620194,0.72,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J162008.34+540650.1,245.034750,54.113917,0.72,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J220531.94+010257.6,331.383083,1.049333,0.72,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J092738.98+465257.7,141.912417,46.882694,0.72,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J001017.76+212818.4,2.574000,21.471778,0.72,spec,SDSS,,ground,,local red1; not V-shaped
+SDSS J132621.15+591905.2,201.588125,59.318111,0.72,spec,SDSS,,ground,,local red1; not V-shaped
+SDSS J230730.97+025332.4,346.879042,2.892333,0.72,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J072932.94+401233.2,112.387250,40.209222,0.72,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J225306.65+044914.8,343.277708,4.820778,0.72,spec,SDSS,,ground,,local red1; not V-shaped
+SDSS J134811.44+452024.3,207.047667,45.340083,0.72,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J024034.93-011348.0,40.145542,-1.230000,0.72,spec,SDSS,,ground,,local red1; not V-shaped
+SDSS J004738.31+240540.1,11.909625,24.094472,0.72,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J102830.54+301525.3,157.127250,30.257028,0.72,spec,SDSS,,ground,,local red1; not V-shaped
+SDSS J014948.78+205629.1,27.453250,20.941417,0.72,spec,SDSS,,ground,,local red1; not V-shaped
+SDSS J104429.67+281508.9,161.123625,28.252472,0.72,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J102619.93+404736.1,156.583042,40.793361,0.72,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J015947.02+275234.6,29.945917,27.876278,0.73,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J162055.97+502456.6,245.233208,50.415722,0.73,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J012314.89+034851.9,20.812042,3.814417,0.73,spec,SDSS,,ground,,local red1; not V-shaped
+SDSS J235327.07+063529.6,358.362792,6.591556,0.73,spec,SDSS,,ground,,local red1; not V-shaped
+SDSS J103428.50+261311.1,158.618750,26.219750,0.73,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J115336.21+393755.8,178.400875,39.632167,0.73,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J224515.28+244157.6,341.313667,24.699333,0.73,spec,SDSS,,ground,,local red1; not V-shaped
+SDSS J231932.06+224847.4,349.883583,22.813167,0.73,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J215235.63+253751.7,328.148458,25.631028,0.73,spec,SDSS,,ground,,local red1; not V-shaped
+SDSS J003512.50+092326.2,8.802083,9.390611,0.73,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J150608.18+403028.4,226.534083,40.507889,0.73,spec,SDSS,,ground,,local red1; not V-shaped
+SDSS J164709.14+352044.7,251.788083,35.345750,0.73,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J170352.14+304221.0,255.967250,30.705833,0.73,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J154137.56+370241.3,235.406500,37.044806,0.73,spec,SDSS,,ground,,local red1; not V-shaped
+SDSS J230826.69+223452.8,347.111208,22.581333,0.73,spec,SDSS,,ground,det,local red1; not V-shaped
+SDSS J135144.73+481128.5,207.936375,48.191250,0.73,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J002720.14+242106.4,6.833917,24.351778,0.73,spec,SDSS,,ground,,local red1; not V-shaped
+SDSS J150749.11+394720.2,226.954625,39.788944,0.73,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J134945.06+485710.9,207.437750,48.953028,0.73,spec,SDSS,1,ground,,local red1; V-shaped (V-LoRD)
+SDSS J124132.88+452312.1,190.387000,45.386694,0.73,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J160630.06+400239.6,241.625250,40.044333,0.73,spec,SDSS,1,ground,,local red1; V-shaped (V-LoRD)
+SDSS J014123.84+000824.5,25.349333,0.140139,0.73,spec,SDSS,1,ground,det,local red1; V-shaped (V-LoRD)
+SDSS J155106.78+581140.3,237.778250,58.194528,0.73,spec,SDSS,,ground,,local red1; not V-shaped
+SDSS J233852.28+071033.6,354.717833,7.176000,0.73,spec,SDSS,1,ground,,local red1; V-shaped (V-LoRD)
+SDSS J005641.20-002353.7,14.171667,-0.398250,0.73,spec,SDSS,,ground,nondet,local red1; not V-shaped
+SDSS J014853.88-002426.4,27.224500,-0.407333,0.73,spec,SDSS,,ground,det,local red1; not V-shaped
+SDSS J020504.45-065412.5,31.268542,-6.903472,0.73,spec,SDSS,,ground,det,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J231134.98+041137.8,347.895750,4.193833,0.73,spec,SDSS,,ground,,local red1; not V-shaped
+SDSS J113220.12+495331.7,173.083833,49.892139,0.73,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J223839.31+010014.6,339.663792,1.004056,0.73,spec,SDSS,,ground,det,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J083947.18+393356.4,129.946583,39.565667,0.73,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J122849.57+495654.4,187.206542,49.948444,0.73,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J140741.57+594451.7,211.923208,59.747694,0.73,spec,SDSS,1,ground,,local red1; V-shaped (V-LoRD)
+SDSS J121616.11+380718.0,184.067125,38.121667,0.73,spec,SDSS,,ground,,local red1; not V-shaped
+SDSS J222603.64+002449.2,336.515167,0.413667,0.73,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J090924.28+540058.9,137.351167,54.016361,0.73,spec,SDSS,,ground,,local red1; not V-shaped
+SDSS J103757.90+440140.7,159.491250,44.027972,0.73,spec,SDSS,1,ground,,local red1; V-shaped (V-LoRD)
+SDSS J132552.63+041200.7,201.469292,4.200194,0.73,spec,SDSS,,ground,,local red1; not V-shaped
+SDSS J010257.73+045644.2,15.740542,4.945611,0.73,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J233301.74+305346.0,353.257250,30.896111,0.73,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J022538.91-012519.8,36.412125,-1.422167,0.73,spec,SDSS,,ground,,local red1; not V-shaped
+SDSS J024949.76-000943.2,42.457333,-0.162000,0.73,spec,SDSS,1,ground,,local red1; V-shaped (V-LoRD)
+SDSS J012907.11+222120.8,22.279625,22.355778,0.73,spec,SDSS,,ground,,local red1; not V-shaped
+SDSS J132240.67+073404.8,200.669458,7.568000,0.73,spec,SDSS,,ground,,local red1; not V-shaped
+SDSS J010839.35+274551.3,17.163958,27.764250,0.73,spec,SDSS,,ground,,local red1; not V-shaped
+SDSS J125829.30+422157.3,194.622083,42.365917,0.73,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J005009.81-003900.6,12.540875,-0.650167,0.73,spec,SDSS,,ground,,local red1; not V-shaped
+SDSS J110001.83+505119.3,165.007625,50.855361,0.73,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J024039.69-001841.4,40.165375,-0.311500,0.73,spec,SDSS,,ground,nondet,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J104341.48+435928.5,160.922833,43.991250,0.73,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J141401.99+604728.4,213.508292,60.791222,0.74,spec,SDSS,,ground,,local red1; not V-shaped
+SDSS J211146.95+005855.0,317.945625,0.981944,0.74,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J143249.19+571354.7,218.204958,57.231861,0.74,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J235225.51+353756.8,358.106292,35.632444,0.74,spec,SDSS,1,ground,,local red1; V-shaped (V-LoRD)
+SDSS J134810.54+475925.6,207.043917,47.990444,0.74,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J084522.94+550415.2,131.345583,55.070889,0.74,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J170106.06+342045.8,255.275250,34.346056,0.74,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J081215.99+362137.5,123.066625,36.360417,0.74,spec,SDSS,,ground,,local red1; not V-shaped
+SDSS J114751.04+480250.1,176.962667,48.047250,0.74,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J081019.52+221258.0,122.581333,22.216111,0.74,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J124906.97+465848.2,192.279042,46.980056,0.74,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J015632.14+251607.2,29.133917,25.268667,0.74,spec,SDSS,1,ground,,local red1; V-shaped (V-LoRD)
+SDSS J020832.99-063155.1,32.137458,-6.531972,0.74,spec,SDSS,,ground,det,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J125950.09+555358.6,194.958708,55.899611,0.74,spec,SDSS,,ground,,local red1; not V-shaped
+SDSS J104100.08+461334.2,160.250333,46.226167,0.74,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J004308.77+000557.1,10.786542,0.099194,0.74,spec,SDSS,,ground,det,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J222410.98+284117.4,336.045750,28.688167,0.74,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J102235.57+454105.4,155.648208,45.684833,0.74,spec,SDSS,1,ground,,local red1; V-shaped (V-LoRD)
+SDSS J003604.37+251357.1,9.018208,25.232528,0.74,spec,SDSS,,ground,,local red1; not V-shaped
+SDSS J143021.14+261607.0,217.588083,26.268611,0.74,spec,SDSS,,ground,,local red1; not V-shaped
+SDSS J221029.67+010843.8,332.623625,1.145500,0.74,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J011943.89-002502.1,19.932875,-0.417250,0.74,spec,SDSS,,ground,nondet,local red1; not V-shaped
+SDSS J104848.37+455813.8,162.201542,45.970500,0.74,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J122142.62+592840.6,185.427583,59.477944,0.74,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J013406.58+250618.9,23.527417,25.105250,0.74,spec,SDSS,,ground,,local red1; not V-shaped
+SDSS J001400.72-001250.9,3.503000,-0.214139,0.74,spec,SDSS,1,ground,,local red1; V-shaped (V-LoRD)
+SDSS J223717.98+001937.6,339.324917,0.327111,0.74,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J074020.02+451942.0,115.083417,45.328333,0.74,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J131800.86+423451.1,199.503583,42.580861,0.74,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J233306.51+344237.9,353.277125,34.710528,0.74,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J082257.84+481404.5,125.741000,48.234583,0.74,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J084857.88+534709.2,132.241167,53.785889,0.74,spec,SDSS,,ground,,local red1; not V-shaped
+SDSS J223122.02+005212.1,337.841750,0.870028,0.74,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J084624.55+035203.3,131.602292,3.867583,0.74,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J214738.59-001644.0,326.910792,-0.278889,0.74,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J213509.43-003720.9,323.789292,-0.622472,0.74,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J115318.04+474655.4,178.325167,47.782056,0.74,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J092127.30+310509.9,140.363750,31.086083,0.74,spec,SDSS,,ground,,local red1; not V-shaped
+SDSS J125013.89+451833.6,192.557875,45.309333,0.74,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J232601.11+005130.3,351.504625,0.858417,0.74,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J162758.00+525213.4,246.991667,52.870389,0.74,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J011825.68+212010.6,19.607000,21.336278,0.74,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J225028.50+001433.6,342.618750,0.242667,0.74,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J001813.48+284641.3,4.556167,28.778139,0.74,spec,SDSS,1,ground,,local red1; V-shaped (V-LoRD)
+SDSS J142113.36+490748.1,215.305667,49.130028,0.74,spec,SDSS,1,ground,,local red1; V-shaped (V-LoRD)
+SDSS J081518.42+555728.9,123.826750,55.958028,0.74,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J112625.24+394836.8,171.605167,39.810222,0.74,spec,SDSS,,ground,,local red1; not V-shaped
+SDSS J073009.35+244229.9,112.538958,24.708306,0.74,spec,SDSS,,ground,,local red1; not V-shaped
+SDSS J163447.14+244017.8,248.696417,24.671611,0.74,spec,SDSS,1,ground,,local red1; V-shaped (V-LoRD)
+SDSS J214956.26+010815.3,327.484417,1.137583,0.74,spec,SDSS,,ground,,local red1; not V-shaped
+SDSS J023223.26+002755.7,38.096917,0.465472,0.74,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J080731.41+494847.2,121.880875,49.813111,0.74,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J120842.78+483401.8,182.178250,48.567167,0.74,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J021256.17-040304.1,33.234042,-4.051139,0.74,spec,SDSS,1,ground,det,local red1; V-shaped (V-LoRD)
+SDSS J214806.52+280926.9,327.027167,28.157472,0.74,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J155702.15+435548.5,239.258958,43.930139,0.75,spec,SDSS,1,ground,,local red1; V-shaped (V-LoRD)
+SDSS J094539.06+463650.2,146.412750,46.613944,0.75,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J131425.42+534727.7,198.605917,53.791028,0.75,spec,SDSS,,ground,,local red1; not V-shaped
+SDSS J222335.55+004332.2,335.898125,0.725611,0.75,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J020854.31+031555.7,32.226292,3.265472,0.75,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J015030.25+063255.5,27.626042,6.548750,0.75,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J023803.35-005342.5,39.513958,-0.895139,0.75,spec,SDSS,,ground,,local red1; not V-shaped
+SDSS J231536.68-001005.6,348.902833,-0.168222,0.75,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J120936.19+472832.7,182.400792,47.475750,0.75,spec,SDSS,,ground,,local red1; not V-shaped
+SDSS J224348.11+042709.6,340.950458,4.452667,0.75,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J105234.41+464506.0,163.143375,46.751667,0.75,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J013558.66+132940.8,23.994417,13.494667,0.75,spec,SDSS,1,ground,,local red1; V-shaped (V-LoRD)
+SDSS J222220.22-011334.5,335.584250,-1.226250,0.75,spec,SDSS,1,ground,,local red1; V-shaped (V-LoRD)
+SDSS J161944.86+300139.1,244.936917,30.027528,0.75,spec,SDSS,,ground,,local red1; not V-shaped
+SDSS J234743.18+010602.5,356.929917,1.100694,0.75,spec,SDSS,,ground,det,local red1; not V-shaped
+SDSS J100148.35+460846.0,150.451458,46.146111,0.75,spec,SDSS,1,ground,,local red1; V-shaped (V-LoRD)
+SDSS J101126.19+050303.8,152.859125,5.051056,0.75,spec,SDSS,,ground,,local red1; not V-shaped
+SDSS J124250.28+130416.7,190.709500,13.071306,0.75,spec,SDSS,,ground,det,local red1; not V-shaped
+SDSS J082923.64+451418.7,127.348500,45.238528,0.75,spec,SDSS,,ground,,local red1; not V-shaped
+SDSS J003113.88-010150.0,7.807833,-1.030556,0.75,spec,SDSS,,ground,,local red1; not V-shaped
+SDSS J220801.89+295621.7,332.007875,29.939361,0.75,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J013518.00+153113.2,23.825000,15.520333,0.75,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J235233.17+274427.4,358.138208,27.740944,0.75,spec,SDSS,,ground,,local red1; not V-shaped
+SDSS J170558.15+390122.1,256.492292,39.022806,0.75,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J033355.48-000601.7,53.481167,-0.100472,0.75,spec,SDSS,1,ground,,local red1; V-shaped (V-LoRD)
+SDSS J151635.33+350935.2,229.147208,35.159778,0.75,spec,SDSS,,ground,,local red1; not V-shaped
+SDSS J225512.60+042656.6,343.802500,4.449056,0.75,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J220949.10+311844.3,332.454583,31.312306,0.75,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J231140.85+202521.9,347.920208,20.422750,0.75,spec,SDSS,1,ground,,local red1; V-shaped (V-LoRD)
+SDSS J021329.49-033021.4,33.372875,-3.505944,0.75,spec,SDSS,,ground,det,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J013027.61+001114.2,22.615042,0.187278,0.75,spec,SDSS,,ground,nondet,local red1; not V-shaped
+SDSS J093305.61+130841.2,143.273375,13.144778,0.75,spec,SDSS,,ground,,local red1; not V-shaped
+SDSS J011804.57+053848.2,19.519042,5.646722,0.75,spec,SDSS,1,ground,,local red1; V-shaped (V-LoRD)
+SDSS J092946.56+551226.9,142.444000,55.207472,0.75,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J124115.36+444157.1,190.314000,44.699194,0.75,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J002513.60+043748.3,6.306667,4.630083,0.75,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J092229.00+162645.1,140.620833,16.445861,0.75,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J112517.04+294711.3,171.321000,29.786472,0.75,spec,SDSS,,ground,,local red1; not V-shaped
+SDSS J130605.59+634336.0,196.523292,63.726667,0.75,spec,SDSS,1,ground,,local red1; V-shaped (V-LoRD)
+SDSS J120817.48+401228.3,182.072833,40.207861,0.75,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J142015.20+521636.7,215.063333,52.276861,0.75,spec,SDSS,,ground,det,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J084217.97+594621.8,130.574875,59.772722,0.76,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J143234.46+540157.3,218.143583,54.032583,0.76,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J080450.65+400645.8,121.211042,40.112722,0.76,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J014934.57-004752.3,27.394042,-0.797861,0.76,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J085421.49+174100.9,133.589542,17.683583,0.76,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J152845.04+581632.3,232.187667,58.275639,0.76,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J161359.04+245811.4,243.496000,24.969833,0.76,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J112257.06+095758.1,170.737750,9.966139,0.76,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J232214.74+050743.2,350.561417,5.128667,0.76,spec,SDSS,,ground,,local red1; not V-shaped
+SDSS J230729.79+213529.1,346.874125,21.591417,0.76,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J221302.57+003015.9,333.260708,0.504417,0.76,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J103353.28+480502.0,158.472000,48.083889,0.76,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J101552.30+490217.7,153.967917,49.038250,0.76,spec,SDSS,,ground,,local red1; not V-shaped
+SDSS J170003.29+433811.2,255.013708,43.636444,0.76,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J014956.44-004806.8,27.485167,-0.801889,0.76,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J115219.91+584156.6,178.082958,58.699056,0.76,spec,SDSS,,ground,,local red1; not V-shaped
+SDSS J084611.70+504639.4,131.548750,50.777611,0.76,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J093237.14+460529.8,143.154750,46.091611,0.76,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J222023.43+310731.8,335.097625,31.125500,0.76,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J095228.25+463426.6,148.117708,46.574056,0.76,spec,SDSS,,ground,,local red1; not V-shaped
+SDSS J010322.96+004050.4,15.845667,0.680667,0.76,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J012833.43-024944.9,22.139292,-2.829139,0.76,spec,SDSS,,ground,,local red1; not V-shaped
+SDSS J113111.80+464051.5,172.799167,46.680972,0.76,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J113425.63+480118.1,173.606792,48.021694,0.76,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J025139.32-005807.9,42.913833,-0.968861,0.76,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J230223.86+000848.6,345.599417,0.146833,0.76,spec,SDSS,,ground,det,local red1; not V-shaped
+SDSS J130647.27+581203.4,196.696958,58.200944,0.76,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J092455.70+525017.6,141.232083,52.838222,0.76,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J001048.73+010415.3,2.703042,1.070917,0.76,spec,SDSS,,ground,nondet,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J141858.80+523209.9,214.745000,52.536083,0.76,spec,SDSS,,ground,det,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J005903.08+210514.5,14.762833,21.087361,0.76,spec,SDSS,,ground,,local red1; not V-shaped
+SDSS J012149.12+080925.5,20.454667,8.157083,0.76,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J141342.97+634752.2,213.429042,63.797833,0.76,spec,SDSS,,ground,,local red1; not V-shaped
+SDSS J092309.89+493925.5,140.791208,49.657083,0.76,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J113158.67+482109.1,172.994458,48.352528,0.76,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J020256.62+204332.4,30.735917,20.725667,0.76,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J091928.82+471520.2,139.870083,47.255611,0.76,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J075259.58+384738.3,118.248250,38.793972,0.76,spec,SDSS,,ground,,local red1; not V-shaped
+SDSS J155213.55+065733.6,238.056458,6.959333,0.76,spec,SDSS,1,ground,,local red1; V-shaped (V-LoRD)
+SDSS J104121.90+514744.8,160.341250,51.795778,0.76,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J153452.79+443028.3,233.719958,44.507861,0.76,spec,SDSS,1,ground,,local red1; V-shaped (V-LoRD)
+SDSS J230507.35-004754.1,346.280625,-0.798361,0.76,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J015823.70-010612.1,29.598750,-1.103361,0.76,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J233126.69+253703.4,352.861208,25.617611,0.76,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J092538.41+612119.8,141.410042,61.355500,0.76,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J091222.82+464946.0,138.095083,46.829444,0.76,spec,SDSS,1,ground,,local red1; V-shaped (V-LoRD)
+SDSS J012002.74+264331.8,20.011417,26.725500,0.77,spec,SDSS,,ground,,local red1; not V-shaped
+SDSS J102809.26+543237.8,157.038583,54.543833,0.77,spec,SDSS,1,ground,,local red1; V-shaped (V-LoRD)
+SDSS J024710.01+001049.1,41.791708,0.180306,0.77,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J005105.87+331852.7,12.774458,33.314639,0.77,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J015410.71+311519.0,28.544625,31.255278,0.77,spec,SDSS,,ground,,local red1; not V-shaped
+SDSS J091950.78+413200.2,139.961583,41.533389,0.77,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J083948.64+225734.3,129.952667,22.959528,0.77,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J080941.10+310414.4,122.421250,31.070667,0.77,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J132653.28+521118.9,201.722000,52.188583,0.77,spec,SDSS,,ground,,local red1; not V-shaped
+SDSS J132440.17+450133.8,201.167375,45.026056,0.77,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J011831.76-010706.7,19.632333,-1.118528,0.77,spec,SDSS,,ground,nondet,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J074444.19+255410.2,116.184125,25.902833,0.77,spec,SDSS,,ground,,local red1; not V-shaped
+SDSS J105609.87+361611.0,164.041125,36.269722,0.77,spec,SDSS,1,ground,,local red1; V-shaped (V-LoRD)
+SDSS J122558.71+512726.1,186.494625,51.457250,0.77,spec,SDSS,,ground,,local red1; not V-shaped
+SDSS J022950.40-055912.0,37.460000,-5.986667,0.77,spec,SDSS,,ground,nondet,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J093117.16+472245.9,142.821500,47.379417,0.77,spec,SDSS,1,ground,,local red1; V-shaped (V-LoRD)
+SDSS J022700.54-003328.0,36.752250,-0.557778,0.77,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J121809.57+452009.6,184.539875,45.336000,0.77,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J093102.55+302839.5,142.760625,30.477639,0.77,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J021946.18-050041.2,34.942417,-5.011444,0.77,spec,SDSS,,ground,det,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J144643.33+275700.6,221.680542,27.950167,0.77,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J235931.18+335033.0,359.879917,33.842500,0.77,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J022438.66-051146.6,36.161083,-5.196278,0.77,spec,SDSS,,ground,det,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J104514.56+483140.3,161.310667,48.527861,0.77,spec,SDSS,,ground,,local red1; not V-shaped
+SDSS J215320.81-010442.8,328.336708,-1.078556,0.77,spec,SDSS,,ground,det,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J112442.91+562756.1,171.178792,56.465583,0.77,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J090003.26+533715.7,135.013583,53.621028,0.77,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J034139.65-005550.1,55.415208,-0.930583,0.77,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J155007.97+563132.2,237.533208,56.525611,0.77,spec,SDSS,,ground,,local red1; not V-shaped
+SDSS J232050.51+001425.4,350.210458,0.240389,0.77,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J123010.63+560624.7,187.544292,56.106861,0.77,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J084524.50+554050.0,131.352083,55.680556,0.77,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J092120.52+425647.5,140.335500,42.946528,0.77,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J091053.14+483613.9,137.721417,48.603861,0.77,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J235603.47+005814.8,359.014458,0.970778,0.77,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J014154.11+210508.0,25.475458,21.085556,0.77,spec,SDSS,,ground,,local red1; not V-shaped
+SDSS J014441.09+210200.8,26.171208,21.033556,0.77,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J230954.48+345558.9,347.477000,34.933028,0.77,spec,SDSS,1,ground,,local red1; V-shaped (V-LoRD)
+SDSS J102608.22+263705.0,156.534250,26.618056,0.77,spec,SDSS,1,ground,,local red1; V-shaped (V-LoRD)
+SDSS J022530.86-051050.3,36.378583,-5.180639,0.77,spec,SDSS,,ground,det,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J210833.43+080502.7,317.139292,8.084083,0.77,spec,SDSS,,ground,,local red1; not V-shaped
+SDSS J114508.59+595110.7,176.285792,59.852972,0.77,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J223619.97+001117.3,339.083208,0.188139,0.78,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J093603.14+465127.3,144.013083,46.857583,0.78,spec,SDSS,1,ground,,local red1; V-shaped (V-LoRD)
+SDSS J143109.03+403750.4,217.787625,40.630667,0.78,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J162000.27+471234.7,245.001125,47.209639,0.78,spec,SDSS,,ground,,local red1; not V-shaped
+SDSS J150601.71+372159.7,226.507125,37.366583,0.78,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J084046.22+090229.3,130.192583,9.041472,0.78,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J235724.35+103223.2,359.351458,10.539778,0.78,spec,SDSS,1,ground,,local red1; V-shaped (V-LoRD)
+SDSS J003811.08+282438.4,9.546167,28.410667,0.78,spec,SDSS,,ground,,local red1; not V-shaped
+SDSS J083623.02+555751.4,129.095917,55.964278,0.78,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J132533.59+324415.0,201.389958,32.737500,0.78,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J074811.31+213805.0,117.047125,21.634722,0.78,spec,SDSS,,ground,,local red1; not V-shaped
+SDSS J023436.15+000449.2,38.650625,0.080333,0.78,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J015053.64-000904.8,27.723500,-0.151333,0.78,spec,SDSS,,ground,det,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J115649.95+475629.6,179.208125,47.941556,0.78,spec,SDSS,,ground,,local red1; not V-shaped
+SDSS J105847.34+390736.2,164.697250,39.126722,0.78,spec,SDSS,1,ground,,local red1; V-shaped (V-LoRD)
+SDSS J115546.13+473805.0,178.942208,47.634722,0.78,spec,SDSS,1,ground,,local red1; V-shaped (V-LoRD)
+SDSS J142321.81+372348.9,215.840875,37.396917,0.78,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J224107.47+330649.3,340.281125,33.113694,0.78,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J075022.12+210856.3,117.592167,21.148972,0.78,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J112410.84+404543.8,171.045167,40.762167,0.78,spec,SDSS,,ground,,local red1; not V-shaped
+SDSS J223214.12+003254.1,338.058833,0.548361,0.78,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J074043.76+422146.4,115.182333,42.362889,0.78,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J014453.42+002821.5,26.222583,0.472639,0.78,spec,SDSS,,ground,,local red1; not V-shaped
+SDSS J085654.82+375513.4,134.228417,37.920389,0.78,spec,SDSS,,ground,det,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J120801.04+551416.9,182.004333,55.238028,0.78,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J021227.63-040635.8,33.115125,-4.109944,0.78,spec,SDSS,,ground,det,local red1; not V-shaped
+SDSS J002948.67+293559.7,7.452792,29.599917,0.78,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J110720.53+572141.1,166.835542,57.361417,0.78,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J152219.39+101703.2,230.580792,10.284222,0.78,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J001238.17+251037.6,3.159042,25.177111,0.78,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J132114.48+362804.9,200.310333,36.468028,0.78,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J134231.80+350710.3,205.632500,35.119528,0.78,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J233202.17+135515.5,353.009042,13.920972,0.78,spec,SDSS,,ground,,local red1; not V-shaped
+SDSS J234743.66+020815.6,356.931917,2.137667,0.78,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J112131.81+495551.9,170.382542,49.931083,0.78,spec,SDSS,,ground,,local red1; not V-shaped
+SDSS J123816.88+513232.7,189.570333,51.542417,0.78,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J161818.03+341645.6,244.575125,34.279333,0.78,spec,SDSS,,ground,,local red1; not V-shaped
+SDSS J020636.12-060831.5,31.650500,-6.142083,0.78,spec,SDSS,1,ground,det,local red1; V-shaped (V-LoRD)
+SDSS J134333.56+362732.0,205.889833,36.458889,0.78,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J151616.84+355532.2,229.070167,35.925611,0.78,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J004043.85+261416.2,10.182708,26.237833,0.78,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J121222.07+500335.7,183.091958,50.059917,0.78,spec,SDSS,,ground,,local red1; not V-shaped
+SDSS J105612.12+504324.2,164.050500,50.723389,0.78,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J154540.88+441709.9,236.420333,44.286083,0.78,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J112900.92+473335.4,172.253833,47.559833,0.78,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J002634.31+241216.5,6.642958,24.204583,0.78,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J003857.46+072511.8,9.739417,7.419944,0.78,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J110113.13+382802.4,165.304708,38.467333,0.78,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J082900.37+473341.4,127.251542,47.561500,0.78,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J074101.54+200324.2,115.256417,20.056722,0.78,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J014550.42-024652.3,26.460083,-2.781194,0.78,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J022607.45-053210.2,36.531042,-5.536167,0.78,spec,SDSS,,ground,det,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J084049.48+234922.9,130.206167,23.823028,0.78,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J155952.81+485350.9,239.970042,48.897472,0.78,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J215506.98+233230.1,328.779083,23.541694,0.78,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J150314.02+531226.5,225.808417,53.207361,0.78,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J001512.00+230930.2,3.800000,23.158389,0.78,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J001144.86+213835.0,2.936917,21.643056,0.78,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J233248.17+205827.4,353.200708,20.974278,0.78,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J005745.92+003919.6,14.441333,0.655444,0.79,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J012537.17+005145.7,21.404875,0.862694,0.79,spec,SDSS,,ground,,local red1; not V-shaped
+SDSS J164232.61+355538.3,250.635875,35.927306,0.79,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J093847.00+290747.5,144.695833,29.129861,0.79,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J234403.95+211932.5,356.016458,21.325694,0.79,spec,SDSS,,ground,,local red1; not V-shaped
+SDSS J081924.37+432206.4,124.851542,43.368444,0.79,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J022202.53-001205.4,35.510542,-0.201500,0.79,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J005909.64+002441.9,14.790167,0.411639,0.79,spec,SDSS,,ground,det,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J014901.48+113149.7,27.256167,11.530472,0.79,spec,SDSS,,ground,,local red1; not V-shaped
+SDSS J154314.89+155909.4,235.812042,15.985944,0.79,spec,SDSS,,ground,,local red1; not V-shaped
+SDSS J152618.85+394549.3,231.578542,39.763694,0.79,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J133954.29+565841.4,204.976208,56.978167,0.79,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J102107.39+441449.1,155.280792,44.246972,0.79,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J232152.07+193406.8,350.466958,19.568556,0.79,spec,SDSS,,ground,det,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J162524.79+402607.7,246.353292,40.435472,0.79,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J222921.19+291159.8,337.338292,29.199944,0.79,spec,SDSS,,ground,,local red1; not V-shaped
+SDSS J141209.04+503628.5,213.037667,50.607917,0.79,spec,SDSS,,ground,,local red1; not V-shaped
+SDSS J083540.47+274144.2,128.918625,27.695611,0.79,spec,SDSS,,ground,,local red1; not V-shaped
+SDSS J010227.54+003623.7,15.614750,0.606583,0.79,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J221328.84-000759.4,333.370167,-0.133167,0.79,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J011413.43-005839.5,18.555958,-0.977639,0.79,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J112837.54+530407.0,172.156417,53.068611,0.79,spec,SDSS,,ground,,local red1; not V-shaped
+SDSS J022058.08-001509.9,35.242000,-0.252750,0.79,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J120011.08+375157.4,180.046167,37.865944,0.79,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J170446.03+372148.3,256.191792,37.363417,0.79,spec,SDSS,1,ground,,local red1; V-shaped (V-LoRD)
+SDSS J023243.27-043053.6,38.180292,-4.514889,0.79,spec,SDSS,,ground,nondet,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J155857.02+335505.8,239.737583,33.918278,0.79,spec,SDSS,,ground,,local red1; not V-shaped
+SDSS J222216.64+005451.1,335.569333,0.914194,0.79,spec,SDSS,1,ground,,local red1; V-shaped (V-LoRD)
+SDSS J092314.06+374036.9,140.808583,37.676917,0.79,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J232708.97+233219.6,351.787375,23.538778,0.79,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J011746.78+004157.6,19.444917,0.699333,0.79,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J233445.83+034139.2,353.690958,3.694222,0.79,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J231707.33+132406.5,349.280542,13.401806,0.79,spec,SDSS,,ground,,local red1; not V-shaped
+SDSS J111841.23+491609.3,169.671792,49.269250,0.79,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J161249.19+453952.6,243.204958,45.664611,0.79,spec,SDSS,,ground,,local red1; not V-shaped
+SDSS J225506.42+213702.6,343.776750,21.617389,0.79,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J230543.65+333008.1,346.431875,33.502250,0.79,spec,SDSS,,ground,,local red1; not V-shaped
+SDSS J075620.19+444233.6,119.084125,44.709333,0.79,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J012550.21+034551.3,21.459208,3.764250,0.79,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J014238.59-000844.2,25.660792,-0.145611,0.79,spec,SDSS,,ground,det,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J081956.93+463655.8,124.987208,46.615500,0.79,spec,SDSS,1,ground,,local red1; V-shaped (V-LoRD)
+SDSS J102811.06+461322.2,157.046083,46.222833,0.79,spec,SDSS,,ground,,local red1; not V-shaped
+SDSS J125149.02+450209.7,192.954250,45.036028,0.79,spec,SDSS,1,ground,,local red1; V-shaped (V-LoRD)
+SDSS J082048.08+571439.7,125.200333,57.244361,0.79,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J114501.16+593730.2,176.254833,59.625056,0.79,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J013801.63+005241.3,24.506792,0.878139,0.79,spec,SDSS,1,ground,,local red1; V-shaped (V-LoRD)
+SDSS J014828.38-093612.4,27.118250,-9.603444,0.79,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J161643.67+410420.2,244.181958,41.072278,0.79,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J112603.86+073332.3,171.516083,7.558972,0.79,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J013056.74+041012.0,22.736417,4.170000,0.80,spec,SDSS,,ground,,local red1; not V-shaped
+SDSS J125120.68+541143.3,192.836167,54.195361,0.80,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J152949.38+404632.7,232.455750,40.775750,0.80,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J081411.92+523615.1,123.549667,52.604194,0.80,spec,SDSS,1,ground,,local red1; V-shaped (V-LoRD)
+SDSS J113742.66+560743.3,174.427750,56.128694,0.80,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J124648.19+313619.2,191.700792,31.605333,0.80,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J155531.07+360447.0,238.879458,36.079722,0.80,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J002255.06+002055.1,5.729417,0.348639,0.80,spec,SDSS,1,ground,nondet,local red1; V-shaped (V-LoRD)
+SDSS J083359.99+121241.1,128.499958,12.211417,0.80,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J021549.67-010533.0,33.956958,-1.092500,0.80,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J103646.54+533636.3,159.193917,53.610083,0.80,spec,SDSS,1,ground,,local red1; V-shaped (V-LoRD)
+SDSS J142823.85+533854.7,217.099375,53.648528,0.80,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J020317.99-062900.4,30.824958,-6.483444,0.80,spec,SDSS,,ground,det,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J020045.80+071025.4,30.190833,7.173722,0.80,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J094320.75+585611.3,145.836458,58.936472,0.80,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J145532.97+262219.3,223.887375,26.372028,0.80,spec,SDSS,1,ground,,local red1; V-shaped (V-LoRD)
+SDSS J101540.38+420430.6,153.918250,42.075167,0.80,spec,SDSS,1,ground,,local red1; V-shaped (V-LoRD)
+SDSS J020114.75+004755.0,30.311458,0.798611,0.80,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J132021.27+325020.8,200.088625,32.839111,0.80,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J223023.41+292649.9,337.597542,29.447194,0.80,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J082205.60+492533.2,125.523333,49.425889,0.80,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J095857.25+424103.9,149.738542,42.684417,0.80,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J130203.61+372810.7,195.515042,37.469639,0.80,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J150749.92+533915.2,226.958000,53.654222,0.80,spec,SDSS,1,ground,,local red1; V-shaped (V-LoRD)
+SDSS J135514.27+415435.1,208.809458,41.909750,0.80,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J224241.27+082103.8,340.671958,8.351056,0.80,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J023701.26+003731.0,39.255250,0.625278,0.80,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J232023.85+234535.4,350.099375,23.759833,0.80,spec,SDSS,,ground,nondet,local red1; not V-shaped
+SDSS J125129.69+075516.7,192.873708,7.921306,0.80,spec,SDSS,1,ground,,local red1; V-shaped (V-LoRD)
+SDSS J093910.92+492354.9,144.795500,49.398583,0.80,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J231622.12-000202.8,349.092167,-0.034111,0.80,spec,SDSS,1,ground,,local red1; V-shaped (V-LoRD)
+SDSS J124313.98+501059.7,190.808250,50.183250,0.80,spec,SDSS,,ground,,local red1; not V-shaped
+SDSS J135835.35+354802.5,209.647292,35.800694,0.80,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J013756.07+273702.0,24.483625,27.617222,0.80,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J160104.47+163415.8,240.268625,16.571056,0.80,spec,SDSS,,ground,,local red1; not V-shaped
+SDSS J153903.12+540345.1,234.763000,54.062528,0.80,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J000654.37+310356.0,1.726542,31.065556,0.80,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J220020.13+260050.9,330.083875,26.014139,0.80,spec,SDSS,1,ground,,local red1; V-shaped (V-LoRD)
+SDSS J213335.13-010131.1,323.396375,-1.025306,0.80,spec,SDSS,,ground,det,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J222249.63+011225.7,335.706792,1.207139,0.80,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J172008.44+382204.9,260.035167,38.368028,0.80,spec,SDSS,,ground,,local red1; not V-shaped
+SDSS J122616.04+454411.7,186.566833,45.736583,0.80,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J115946.48+003721.2,179.943667,0.622556,0.80,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J104455.37+493459.2,161.230708,49.583111,0.80,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J010636.72+283231.1,16.653000,28.541972,0.80,spec,SDSS,,ground,,local red1; not V-shaped
+SDSS J123833.55+355547.2,189.639792,35.929778,0.80,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J103920.99+463658.3,159.837458,46.616194,0.80,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J005823.55+005912.1,14.598125,0.986694,0.80,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J092141.39+592112.9,140.422458,59.353583,0.80,spec,SDSS,1,ground,,local red1; V-shaped (V-LoRD)
+SDSS J221548.65+043347.1,333.952708,4.563083,0.80,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J000229.49-042119.3,0.622875,-4.355361,0.80,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J123713.88+372703.7,189.307833,37.451028,0.80,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J221529.35+210229.0,333.872292,21.041389,0.80,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J111445.98+533019.1,168.691583,53.505306,0.80,spec,SDSS,,ground,,local red1; not V-shaped
+SDSS J082041.64+260544.7,125.173500,26.095750,0.80,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J235448.29+002733.5,358.701208,0.459306,0.80,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J224521.97+005346.4,341.341542,0.896222,0.80,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J225010.66+230414.4,342.544417,23.070667,0.80,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J100320.93+480821.0,150.837208,48.139167,0.80,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J132146.76+331344.2,200.444833,33.228944,0.80,spec,SDSS,,ground,,local red1; not V-shaped
+SDSS J080941.47+521023.3,122.422792,52.173139,0.80,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J133237.69+250106.5,203.157042,25.018472,0.80,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J081543.50+531837.2,123.931250,53.310333,0.81,spec,SDSS,,ground,nondet,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J001859.26-004010.4,4.746917,-0.669556,0.81,spec,SDSS,,ground,det,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J111912.01+402729.2,169.800042,40.458111,0.81,spec,SDSS,1,ground,det,local red1; V-shaped (V-LoRD)
+SDSS J000133.92+332423.6,0.391333,33.406556,0.81,spec,SDSS,,ground,,local red1; not V-shaped
+SDSS J105945.78+470735.7,164.940750,47.126583,0.81,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J110541.12+333123.4,166.421333,33.523167,0.81,spec,SDSS,,ground,,local red1; not V-shaped
+SDSS J111225.41+334347.9,168.105875,33.729972,0.81,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J004249.01+081432.9,10.704208,8.242472,0.81,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J103745.92+061302.3,159.441333,6.217306,0.81,spec,SDSS,1,ground,,local red1; V-shaped (V-LoRD)
+SDSS J162314.46+344752.7,245.810250,34.797972,0.81,spec,SDSS,,ground,,local red1; not V-shaped
+SDSS J231027.26+003016.4,347.613583,0.504556,0.81,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J111759.06+491042.2,169.496083,49.178389,0.81,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J214619.79-012137.8,326.582458,-1.360500,0.81,spec,SDSS,,ground,,local red1; not V-shaped
+SDSS J145615.09+570126.3,224.062875,57.023972,0.81,spec,SDSS,,ground,,local red1; not V-shaped
+SDSS J012614.70+010406.8,21.561250,1.068556,0.81,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J011146.19+003942.6,17.942458,0.661833,0.81,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J012735.23+002447.8,21.896792,0.413278,0.81,spec,SDSS,1,ground,nondet,local red1; V-shaped (V-LoRD)
+SDSS J094010.41+591039.8,145.043375,59.177722,0.81,spec,SDSS,,ground,,local red1; not V-shaped
+SDSS J023744.13+000118.5,39.433875,0.021806,0.81,spec,SDSS,1,ground,,local red1; V-shaped (V-LoRD)
+SDSS J170811.61+244313.3,257.048375,24.720361,0.81,spec,SDSS,1,ground,,local red1; V-shaped (V-LoRD)
+SDSS J132702.76+550402.8,201.761500,55.067444,0.81,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J215750.91-003503.2,329.462125,-0.584222,0.81,spec,SDSS,,ground,,local red1; not V-shaped
+SDSS J024037.11+004424.6,40.154625,0.740167,0.81,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J013706.93-000154.3,24.278875,-0.031750,0.81,spec,SDSS,1,ground,det,local red1; V-shaped (V-LoRD)
+SDSS J164458.01+361224.4,251.241708,36.206778,0.81,spec,SDSS,1,ground,,local red1; V-shaped (V-LoRD)
+SDSS J024143.79+000145.2,40.432458,0.029222,0.81,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J094111.20+541828.9,145.296667,54.308028,0.81,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J163820.30+313613.0,249.584583,31.603611,0.81,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J014520.55-002440.3,26.335625,-0.411194,0.81,spec,SDSS,,ground,nondet,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J104303.14+503737.1,160.763083,50.626972,0.81,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J014632.76+185204.4,26.636500,18.867889,0.81,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J081540.04+570023.9,123.916833,57.006639,0.81,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J103432.68+582415.0,158.636167,58.404167,0.81,spec,SDSS,,ground,nondet,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J083348.53+560049.0,128.452208,56.013611,0.81,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J002744.22+232321.4,6.934250,23.389278,0.81,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J224347.80+024551.5,340.949167,2.764306,0.81,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J133059.76+511906.6,202.749000,51.318500,0.81,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J082644.71+253043.0,126.686292,25.511944,0.81,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J110746.21+522138.7,166.942542,52.360750,0.81,spec,SDSS,,ground,det,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J014438.26-004814.7,26.159417,-0.804083,0.81,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J125253.49+623728.5,193.222875,62.624583,0.82,spec,SDSS,,ground,,local red1; not V-shaped
+SDSS J014226.13+152529.8,25.608875,15.424944,0.82,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J001242.28-010229.5,3.176167,-1.041528,0.82,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J104538.85+460853.1,161.411875,46.148083,0.82,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J170948.05+402400.7,257.450208,40.400194,0.82,spec,SDSS,,ground,,local red1; not V-shaped
+SDSS J010044.27+050851.5,15.184458,5.147639,0.82,spec,SDSS,1,ground,,local red1; V-shaped (V-LoRD)
+SDSS J021912.44+004726.9,34.801833,0.790806,0.82,spec,SDSS,,ground,,local red1; not V-shaped
+SDSS J110516.73+470328.1,166.319708,47.057806,0.82,spec,SDSS,1,ground,,local red1; V-shaped (V-LoRD)
+SDSS J004926.43+215718.9,12.360125,21.955250,0.82,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J114148.67+135644.8,175.452792,13.945778,0.82,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J090307.06+280741.4,135.779417,28.128167,0.82,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J122920.60+501632.9,187.335833,50.275806,0.82,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J153040.32+020216.8,232.668000,2.038000,0.82,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J094509.40+475934.9,146.289167,47.993028,0.82,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J012603.60-082839.9,21.515000,-8.477750,0.82,spec,SDSS,,ground,,local red1; not V-shaped
+SDSS J094703.41+440355.5,146.764208,44.065417,0.82,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J140446.09+475010.0,211.192042,47.836111,0.82,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J144401.55+322239.1,221.006458,32.377528,0.82,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J221323.70+041604.7,333.348750,4.267972,0.82,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J100753.13+312948.9,151.971375,31.496917,0.82,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J165343.05+410204.4,253.429375,41.034556,0.82,spec,SDSS,,ground,,local red1; not V-shaped
+SDSS J234908.09+195322.3,357.283708,19.889528,0.82,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J230618.60+251148.5,346.577500,25.196806,0.82,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J081000.66+260232.7,122.502750,26.042417,0.82,spec,SDSS,,ground,,local red1; not V-shaped
+SDSS J094317.93+523445.2,145.824708,52.579222,0.82,spec,SDSS,1,ground,,local red1; V-shaped (V-LoRD)
+SDSS J020407.68-062359.0,31.032000,-6.399722,0.82,spec,SDSS,1,ground,det,local red1; V-shaped (V-LoRD)
+SDSS J001359.50+234045.8,3.497917,23.679389,0.82,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J160837.46+395458.2,242.156083,39.916167,0.82,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J001139.59+102444.1,2.914958,10.412250,0.82,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J004114.59+132557.6,10.310792,13.432667,0.82,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J085113.08+292803.8,132.804500,29.467722,0.82,spec,SDSS,1,ground,,local red1; V-shaped (V-LoRD)
+SDSS J082023.37+454958.3,125.097375,45.832861,0.82,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J083134.27+490649.9,127.892792,49.113861,0.82,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J013436.31+004327.9,23.651292,0.724417,0.82,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J234847.97+083427.8,357.199875,8.574389,0.82,spec,SDSS,,ground,,local red1; not V-shaped
+SDSS J073951.23+204508.5,114.963458,20.752361,0.82,spec,SDSS,,ground,,local red1; not V-shaped
+SDSS J004425.52+011027.5,11.106333,1.174306,0.82,spec,SDSS,,ground,det,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J004052.06+072753.6,10.216917,7.464889,0.82,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J021428.21+001025.4,33.617542,0.173722,0.82,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J082440.49+504734.1,126.168708,50.792806,0.82,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J222947.83+321034.0,337.449292,32.176111,0.82,spec,SDSS,,ground,,local red1; not V-shaped
+SDSS J012210.18+130353.3,20.542417,13.064806,0.82,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J154945.69+451607.0,237.440375,45.268611,0.82,spec,SDSS,,ground,,local red1; not V-shaped
+SDSS J211014.84-013443.4,317.561833,-1.578722,0.82,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J114251.92+431950.7,175.716333,43.330750,0.82,spec,SDSS,,ground,,local red1; not V-shaped
+SDSS J000733.50+225356.0,1.889583,22.898889,0.82,spec,SDSS,1,ground,,local red1; V-shaped (V-LoRD)
+SDSS J235619.12+062650.0,359.079667,6.447222,0.82,spec,SDSS,,ground,,local red1; not V-shaped
+SDSS J222534.04+151105.3,336.391833,15.184806,0.82,spec,SDSS,1,ground,,local red1; V-shaped (V-LoRD)
+SDSS J103604.87+490533.5,159.020292,49.092639,0.82,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J135049.36+445830.5,207.705667,44.975139,0.82,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J085531.17+242314.7,133.879875,24.387417,0.82,spec,SDSS,,ground,,local red1; not V-shaped
+SDSS J102327.09+481015.3,155.862875,48.170917,0.82,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J135405.80+575319.1,208.524167,57.888639,0.82,spec,SDSS,,ground,,local red1; not V-shaped
+SDSS J230024.09+004420.3,345.100375,0.738972,0.82,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J112218.30+430213.3,170.576250,43.037028,0.82,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J142526.47+414019.8,216.360292,41.672167,0.82,spec,SDSS,,ground,,local red1; not V-shaped
+SDSS J021316.20+002647.5,33.317500,0.446528,0.82,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J022305.26-042800.7,35.771917,-4.466861,0.82,spec,SDSS,,ground,det,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J115631.21+561148.9,179.130042,56.196917,0.83,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J230613.57+004137.3,346.556542,0.693694,0.83,spec,SDSS,,ground,,local red1; not V-shaped
+SDSS J005918.71-003410.4,14.827958,-0.569556,0.83,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J135105.61+523820.3,207.773375,52.638972,0.83,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J145230.84+344457.3,223.128500,34.749250,0.83,spec,SDSS,1,ground,,local red1; V-shaped (V-LoRD)
+SDSS J020631.49-063603.0,31.631208,-6.600833,0.83,spec,SDSS,1,ground,det,local red1; V-shaped (V-LoRD)
+SDSS J104434.59+421750.4,161.144125,42.297333,0.83,spec,SDSS,,ground,,local red1; not V-shaped
+SDSS J103848.71+460108.1,159.702958,46.018917,0.83,spec,SDSS,,ground,,local red1; not V-shaped
+SDSS J095510.00+394420.3,148.791667,39.738972,0.83,spec,SDSS,,ground,,local red1; not V-shaped
+SDSS J150453.63+362447.8,226.223458,36.413278,0.83,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J214051.68-010134.5,325.215333,-1.026250,0.83,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J001300.40+003637.8,3.251667,0.610500,0.83,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J233554.44+271514.5,353.976833,27.254028,0.83,spec,SDSS,,ground,det,local red1; not V-shaped
+SDSS J020511.71+001232.7,31.298792,0.209083,0.83,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J094426.91+482822.2,146.112125,48.472833,0.83,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J024632.75-002927.8,41.636458,-0.491056,0.83,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J225350.31+033129.5,343.459625,3.524861,0.83,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J225156.30-013728.7,342.984583,-1.624639,0.83,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J150157.12+552530.0,225.488000,55.425000,0.83,spec,SDSS,1,ground,,local red1; V-shaped (V-LoRD)
+SDSS J022231.25-031743.7,35.630208,-3.295472,0.83,spec,SDSS,,ground,det,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J235755.46+263818.6,359.481083,26.638500,0.83,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J142254.08+591608.1,215.725333,59.268917,0.83,spec,SDSS,1,ground,,local red1; V-shaped (V-LoRD)
+SDSS J210921.52+074357.0,317.339667,7.732500,0.83,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J002547.52+264148.0,6.448000,26.696667,0.83,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J082104.88+500848.8,125.270333,50.146889,0.83,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J140337.33+495538.0,210.905542,49.927222,0.83,spec,SDSS,,ground,,local red1; not V-shaped
+SDSS J001940.53+032138.6,4.918875,3.360722,0.83,spec,SDSS,,ground,,local red1; not V-shaped
+SDSS J091853.08+552524.4,139.721167,55.423444,0.83,spec,SDSS,,ground,nondet,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J015028.59+295101.7,27.619125,29.850472,0.83,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J224213.27+005328.0,340.555292,0.891111,0.83,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J012046.86+002055.6,20.195250,0.348778,0.83,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J145638.50+470650.7,224.160417,47.114083,0.83,spec,SDSS,,ground,,local red1; not V-shaped
+SDSS J115532.51+531551.4,178.885458,53.264278,0.83,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J221958.69+011045.1,334.994542,1.179194,0.83,spec,SDSS,1,ground,,local red1; V-shaped (V-LoRD)
+SDSS J134722.02+502121.3,206.841750,50.355917,0.83,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J083512.73+535715.1,128.803042,53.954194,0.83,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J225344.90-004732.4,343.437083,-0.792333,0.83,spec,SDSS,,ground,,local red1; not V-shaped
+SDSS J015036.91+290516.7,27.653792,29.087972,0.83,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J143748.07+363259.4,219.450292,36.549833,0.83,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J110555.75+581048.7,166.482292,58.180194,0.83,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J102423.09+015452.4,156.096208,1.914556,0.83,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J023421.31-002925.3,38.588792,-0.490361,0.83,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J092543.27+554518.7,141.430292,55.755194,0.84,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J141231.73+525837.9,213.132208,52.977194,0.84,spec,SDSS,1,ground,nondet,local red1; V-shaped (V-LoRD)
+SDSS J015350.78+144914.4,28.461583,14.820667,0.84,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J111126.81+501355.1,167.861708,50.231972,0.84,spec,SDSS,,ground,,local red1; not V-shaped
+SDSS J152444.66+422425.5,231.186083,42.407083,0.84,spec,SDSS,,ground,,local red1; not V-shaped
+SDSS J233644.48+002504.3,354.185333,0.417861,0.84,spec,SDSS,,ground,nondet,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J133427.89+362536.7,203.616208,36.426861,0.84,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J084400.43+554402.2,131.001792,55.733944,0.84,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J220956.54+215647.2,332.485583,21.946444,0.84,spec,SDSS,,ground,,local red1; not V-shaped
+SDSS J101710.33+461719.3,154.293042,46.288694,0.84,spec,SDSS,1,ground,,local red1; V-shaped (V-LoRD)
+SDSS J233035.93+080751.0,352.649708,8.130833,0.84,spec,SDSS,,ground,,local red1; not V-shaped
+SDSS J164322.56+353800.4,250.844000,35.633444,0.84,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J091501.71+241812.1,138.757125,24.303361,0.84,spec,SDSS,,ground,,local red1; not V-shaped
+SDSS J225151.48+261820.6,342.964500,26.305722,0.84,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J082725.72+372710.3,126.857167,37.452861,0.84,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J090228.88+570425.2,135.620333,57.073667,0.84,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J124008.36+464140.0,190.034833,46.694444,0.84,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J141901.47+524509.5,214.756125,52.752639,0.84,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J004309.61-002046.0,10.790042,-0.346111,0.84,spec,SDSS,,ground,,local red1; not V-shaped
+SDSS J123933.02+513208.8,189.887583,51.535778,0.84,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J131114.81+411245.1,197.811708,41.212528,0.84,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J021010.73-043540.4,32.544708,-4.594556,0.84,spec,SDSS,,ground,det,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J014514.62+123037.6,26.310917,12.510444,0.84,spec,SDSS,,ground,,local red1; not V-shaped
+SDSS J080656.10+301639.1,121.733750,30.277528,0.84,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J112835.34+450929.0,172.147250,45.158056,0.84,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J015959.63-003815.9,29.998458,-0.637750,0.84,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J005726.99-011041.6,14.362458,-1.178222,0.84,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J101008.12+325728.1,152.533833,32.957806,0.84,spec,SDSS,,ground,nondet,local red1; not V-shaped
+SDSS J110609.33+454713.4,166.538875,45.787056,0.84,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J025342.33+022656.9,43.426375,2.449139,0.84,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J102945.84+465032.6,157.441000,46.842389,0.84,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J020641.01+312710.3,31.670875,31.452861,0.84,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J134156.22+113329.7,205.484250,11.558250,0.84,spec,SDSS,1,ground,,local red1; V-shaped (V-LoRD)
+SDSS J225637.06+002038.2,344.154417,0.343944,0.84,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J120524.16+402148.0,181.350667,40.363333,0.84,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J162415.20+420030.8,246.063333,42.008556,0.84,spec,SDSS,,ground,,local red1; not V-shaped
+SDSS J132902.66+540935.9,202.261083,54.159972,0.84,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J011535.50+002655.3,18.897917,0.448694,0.84,spec,SDSS,,ground,det,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J153203.01+394603.0,233.012542,39.767500,0.84,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J122440.28+013029.6,186.167833,1.508222,0.84,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J235553.92-011425.9,358.974667,-1.240528,0.84,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J231505.61+320725.9,348.773375,32.123861,0.84,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J004911.76+093206.4,12.299000,9.535111,0.84,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J011605.33+051544.6,19.022208,5.262389,0.84,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J081747.67+232114.9,124.448625,23.354139,0.84,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J014336.42+001841.0,25.901750,0.311389,0.84,spec,SDSS,,ground,det,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J084258.86+203129.6,130.745250,20.524889,0.84,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J162535.65+373702.9,246.398542,37.617472,0.84,spec,SDSS,1,ground,,local red1; V-shaped (V-LoRD)
+SDSS J005747.93+225550.9,14.449708,22.930806,0.84,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J024703.47-051012.3,41.764458,-5.170083,0.84,spec,SDSS,,ground,,local red1; not V-shaped
+SDSS J130746.40+413614.6,196.943333,41.604056,0.84,spec,SDSS,,ground,,local red1; not V-shaped
+SDSS J143734.53+274304.2,219.393875,27.717833,0.84,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J084012.05+470724.1,130.050208,47.123361,0.85,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J221724.33+010841.3,334.351375,1.144806,0.85,spec,SDSS,,ground,nondet,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J140733.70+514248.0,211.890417,51.713333,0.85,spec,SDSS,,ground,,local red1; not V-shaped
+SDSS J165346.74+495751.1,253.444750,49.964194,0.85,spec,SDSS,,ground,,local red1; not V-shaped
+SDSS J093330.89+485558.8,143.378708,48.933000,0.85,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J234842.40+041635.9,357.176667,4.276639,0.85,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J102153.69+462731.6,155.473708,46.458778,0.85,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J222107.95+120057.0,335.283125,12.015833,0.85,spec,SDSS,,ground,,local red1; not V-shaped
+SDSS J124347.34+315853.9,190.947250,31.981639,0.85,spec,SDSS,,ground,det,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J015116.39+005222.5,27.818292,0.872917,0.85,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J131802.54+490559.4,199.510583,49.099833,0.85,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J142726.55+573459.8,216.860625,57.583278,0.85,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J011426.80-002623.4,18.611667,-0.439833,0.85,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J224603.14+040838.0,341.513083,4.143889,0.85,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J152504.74+123401.7,231.269750,12.567139,0.85,spec,SDSS,,ground,,local red1; not V-shaped
+SDSS J144748.95+425506.0,221.953958,42.918333,0.85,spec,SDSS,,ground,,local red1; not V-shaped
+SDSS J142246.38+632212.0,215.693250,63.370000,0.85,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J131641.39+520006.8,199.172458,52.001889,0.85,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J014228.76+233339.4,25.619833,23.560944,0.85,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J230924.77+064335.2,347.353208,6.726444,0.85,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J132015.37+455127.6,200.064042,45.857667,0.85,spec,SDSS,,ground,,local red1; not V-shaped
+SDSS J004602.12-004316.4,11.508833,-0.721222,0.85,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J224344.83+240605.8,340.936792,24.101611,0.85,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J142855.33+131401.6,217.230542,13.233778,0.85,spec,SDSS,,ground,,local red1; not V-shaped
+SDSS J083829.51+465455.7,129.622958,46.915472,0.85,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J024450.98-001722.0,41.212417,-0.289444,0.85,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J082416.66+580411.3,126.069417,58.069806,0.85,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J020634.59-060242.0,31.644125,-6.045000,0.85,spec,SDSS,1,ground,det,local red1; V-shaped (V-LoRD)
+SDSS J113228.27+504809.5,173.117792,50.802639,0.85,spec,SDSS,1,ground,,local red1; V-shaped (V-LoRD)
+SDSS J111121.37+482332.8,167.839042,48.392444,0.85,spec,SDSS,,ground,det,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J113904.25+460010.9,174.767708,46.003028,0.85,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J111554.89+393107.0,168.978708,39.518611,0.85,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J085603.45+372610.0,134.014375,37.436111,0.85,spec,SDSS,,ground,,local red1; not V-shaped
+SDSS J094821.48+190409.1,147.089500,19.069194,0.85,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J114536.28+492800.6,176.401167,49.466833,0.85,spec,SDSS,,ground,,local red1; not V-shaped
+SDSS J113622.58+392451.2,174.094083,39.414222,0.85,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J231225.27-003529.8,348.105292,-0.591611,0.86,spec,SDSS,,ground,,local red1; not V-shaped
+SDSS J125849.62+525531.7,194.706750,52.925472,0.86,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J235918.49-031025.8,359.827042,-3.173833,0.86,spec,SDSS,,ground,,local red1; not V-shaped
+SDSS J011551.36+103237.5,18.964000,10.543750,0.86,spec,SDSS,,ground,,local red1; not V-shaped
+SDSS J015643.41+264307.7,29.180875,26.718806,0.86,spec,SDSS,,ground,,local red1; not V-shaped
+SDSS J003012.71-035510.0,7.552958,-3.919444,0.86,spec,SDSS,,ground,,local red1; not V-shaped
+SDSS J003257.83+033921.2,8.240958,3.655889,0.86,spec,SDSS,1,ground,,local red1; V-shaped (V-LoRD)
+SDSS J111224.79+204947.8,168.103292,20.829944,0.86,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J015518.33+194535.9,28.826375,19.759972,0.86,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J144147.83+541627.0,220.449292,54.274167,0.86,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J114143.40+481535.7,175.430833,48.259917,0.86,spec,SDSS,,ground,,local red1; not V-shaped
+SDSS J084804.52+175353.8,132.018833,17.898278,0.86,spec,SDSS,1,ground,,local red1; V-shaped (V-LoRD)
+SDSS J224334.05+313419.4,340.891875,31.572056,0.86,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J025254.38-050306.9,43.226583,-5.051917,0.86,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J010107.55+321732.4,15.281458,32.292333,0.86,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J230759.69+220104.2,346.998708,22.017833,0.86,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J160010.53+203453.3,240.043875,20.581472,0.86,spec,SDSS,1,ground,,local red1; V-shaped (V-LoRD)
+SDSS J235940.58-002803.5,359.919083,-0.467639,0.86,spec,SDSS,,ground,,local red1; not V-shaped
+SDSS J022553.79-054310.3,36.474125,-5.719528,0.86,spec,SDSS,,ground,det,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J124050.32+493420.4,190.209667,49.572333,0.86,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J082908.73+314805.3,127.286375,31.801472,0.86,spec,SDSS,,ground,,local red1; not V-shaped
+SDSS J233614.80+344057.2,354.061667,34.682556,0.86,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J084311.66+464722.0,130.798583,46.789444,0.86,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J114816.95+361705.3,177.070625,36.284806,0.86,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J014128.94-002208.5,25.370583,-0.369028,0.86,spec,SDSS,,ground,det,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J082856.20+515428.8,127.234167,51.908000,0.86,spec,SDSS,,ground,,local red1; not V-shaped
+SDSS J004421.37-005310.1,11.089042,-0.886139,0.86,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J124048.35+421334.8,190.201458,42.226333,0.86,spec,SDSS,1,ground,,local red1; V-shaped (V-LoRD)
+SDSS J233211.20+211100.5,353.046667,21.183472,0.86,spec,SDSS,,ground,,local red1; not V-shaped
+SDSS J025454.21-003615.4,43.725875,-0.604278,0.86,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J153239.99+023339.6,233.166625,2.561000,0.86,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J234843.64+304638.5,357.181833,30.777361,0.87,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J230818.09+054333.9,347.075375,5.726083,0.87,spec,SDSS,,ground,,local red1; not V-shaped
+SDSS J095715.45+110503.0,149.314375,11.084167,0.87,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J164630.09+403814.3,251.625375,40.637306,0.87,spec,SDSS,,ground,,local red1; not V-shaped
+SDSS J021414.06+002227.0,33.558583,0.374167,0.87,spec,SDSS,,ground,,local red1; not V-shaped
+SDSS J214426.70-010823.5,326.111250,-1.139861,0.87,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J112436.16+470220.5,171.150667,47.039028,0.87,spec,SDSS,,ground,nondet,local red1; not V-shaped
+SDSS J140908.93+411445.7,212.287208,41.246028,0.87,spec,SDSS,,ground,,local red1; not V-shaped
+SDSS J132700.87+485040.5,201.753625,48.844583,0.87,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J150348.70+372658.9,225.952917,37.449694,0.87,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J004719.27-010141.9,11.830292,-1.028306,0.87,spec,SDSS,,ground,,local red1; not V-shaped
+SDSS J081403.56+461212.9,123.514833,46.203583,0.87,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J232959.81+085222.9,352.499208,8.873028,0.87,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J224759.02+002821.8,341.995917,0.472722,0.87,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J111425.52+335725.8,168.606333,33.957167,0.87,spec,SDSS,,ground,,local red1; not V-shaped
+SDSS J155904.71+453834.3,239.769625,45.642861,0.87,spec,SDSS,1,ground,,local red1; V-shaped (V-LoRD)
+SDSS J022517.25-051323.0,36.321875,-5.223056,0.87,spec,SDSS,,ground,det,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J013230.12+202513.4,23.125500,20.420389,0.87,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J233829.08+035849.3,354.621167,3.980361,0.87,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J124940.76+314416.6,192.419833,31.737944,0.87,spec,SDSS,,ground,,local red1; not V-shaped
+SDSS J014318.76+215840.8,25.828167,21.978000,0.87,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J014701.32+094748.6,26.755500,9.796833,0.87,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J010112.14+001933.1,15.300583,0.325861,0.87,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J084021.95+264827.1,130.091458,26.807528,0.87,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J235645.81+002253.7,359.190875,0.381583,0.87,spec,SDSS,,ground,,local red1; not V-shaped
+SDSS J022732.53-005812.1,36.885542,-0.970028,0.87,spec,SDSS,,ground,,local red1; not V-shaped
+SDSS J220036.24-013037.5,330.151000,-1.510417,0.87,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J075124.05+405838.0,117.850208,40.977222,0.87,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J014416.66-002322.2,26.069417,-0.389500,0.87,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J091905.55+561659.9,139.773125,56.283306,0.87,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J095401.04+481628.4,148.504333,48.274556,0.87,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J130024.84+404343.6,195.103500,40.728778,0.87,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J001317.77+000325.3,3.324042,0.057028,0.87,spec,SDSS,,ground,,local red1; not V-shaped
+SDSS J082511.94+354434.6,126.299750,35.742944,0.87,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J223236.40+012239.6,338.151667,1.377667,0.87,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J024636.86+010439.0,41.653583,1.077500,0.87,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J124444.65+465045.9,191.186042,46.846083,0.88,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J125535.96+362546.3,193.899833,36.429528,0.88,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J021134.84-011149.6,32.895167,-1.197111,0.88,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J220019.19+185430.6,330.079958,18.908500,0.88,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J213028.53+005658.2,322.618875,0.949500,0.88,spec,SDSS,,ground,det,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J004949.76-004126.6,12.457333,-0.690722,0.88,spec,SDSS,,ground,,local red1; SDSS spectrum too noisy for V-shape fit
+SDSS J015140.37+274200.8,27.918208,27.700222,0.88,spec,SDSS,,ground,,local red1; not V-shaped
+SDSS J224101.98+271207.4,340.258250,27.202056,0.88,spec,SDSS,,ground,,local red1; not V-shaped

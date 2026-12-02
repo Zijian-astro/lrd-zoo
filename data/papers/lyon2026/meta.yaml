@@ -1,0 +1,28 @@
+key: lyon2026
+first_author: Lyon
+facility: ground   # HSC-SSP Deep/UltraDeep photometric selection, Keck/VLT/Magellan spectroscopy
+authors: "Lyon, D. J., Ma, Y., Labbe, I., Torralba, A., Greene, J. E., Matthee, J., Glazebrook, K., et al."
+year: 2026
+title: "Little Red Dots at Cosmic Noon: Spectroscopic Identification and Broad-Line Properties"
+arxiv: "2611.26710"
+selection: photometric
+sample_is_lrd: false
+tags: [ground-spec, photometry, xray]
+fields: [XMMLSS, ECOSMOS, DEEP23]
+n_objects: 24
+source_url: "https://arxiv.org/e-print/2611.26710"
+source_note: >-
+  Table "Observed target details" (Table: Targets, Sections/4_data.tex; 24 spectroscopically observed
+  LRD candidates) and the combined rows of Table "Chandra X-ray fluxes" (Table: X-ray) parsed from the
+  arXiv v1 LaTeX source. Sexagesimal positions converted with astropy. z = ground-based z_spec (Halpha
+  or Lyalpha) where given (z_type=spec), else the EAZY z_phot (z_type=phot). lrd, broad_line and xray
+  from Sect. 5.1, 5.4, 6 and the Appendix (see ingest.py docstring). Cross-checked (positions, z_phot,
+  z_spec, broad-line flag) against Table tab:obs of the companion paper Ma et al. 2026
+  (arXiv:2611.26685), which lists the same 24 targets. Converted with ingest.py.
+notes: >-
+  Ground-based (HSC-SSP D/UD + VISTA/UKIRT + IRAC) LRD candidates at 2<z<3, 24 of 266 observed with
+  Keck/NIRES, VLT/X-shooter and Magellan/FIRE. Six have broad Halpha; the paper calls four of them LRDs
+  (lrd=1) and the other two broad-line AGN that are not LRDs (lrd=0). The remaining 18 are unconfirmed
+  candidates (lrd empty); 14 of them have only photometric redshifts. Field = the paper's ID prefix
+  (XMMLSS = XMM-LSS, ECOSMOS = E-COSMOS, DEEP23 = DEEP2-F3). The full 266-candidate table is in the
+  companion paper Ma et al. 2026 (arXiv:2611.26685), not yet available in full. Submitted.

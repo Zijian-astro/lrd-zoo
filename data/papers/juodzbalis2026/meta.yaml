@@ -1,0 +1,17 @@
+key: juodzbalis2026
+first_author: Juodžbalis
+label: "Juodžbalis+26"
+authors: "Juodžbalis, I., Maiolino, R., Baker, W. M., Curtis-Lake, E., Scholtz, J., et al."
+year: 2026
+title: "JADES: comprehensive census of broad-line AGN from Reionization to Cosmic Noon revealed by JWST"
+journal: "MNRAS"   # 2026, volume not yet known
+arxiv: "2504.03551"
+doi: "10.1093/mnras/stag086"
+selection: spectroscopic
+sample_is_lrd: false      # Type 1 AGN; the paper gives no per-object LRD classification
+tags: [nirspec]
+fields: [GOODS-N, GOODS-S]
+n_objects: 34
+source_url: "https://arxiv.org/e-print/2504.03551"
+source_note: "arXiv v2 LaTeX source, mnras_template.tex table tab:all_objecs 'Summary of the key derived AGN properties for all objects in our catalog' (ID, RA, Dec, z, M_BH, L_bol, Eddington ratio, A_V, reference). All 34 rows: 28 robust, 2 tentative and 4 tentative broad-Hbeta-only AGN (block and literature reference in the row notes). Converted with ingest.py. Not on VizieR."
+notes: "Broad-line (Type 1) AGN at 1.7<z<9 from JADES NIRSpec medium-resolution grating spectra in GOODS-N/S; 14 are previously published (Maiolino+23, Matthee+24, Juodzbalis+24a,b). Positions printed to 5 decimals. lrd is left empty (the paper notes the tentative broad-Hbeta emitters look LRD-like, but gives no per-object classification). The Dec of GS-210600 is wrong in the table (it repeats the Dec of GS-30148179) and is corrected in corrections.yaml."

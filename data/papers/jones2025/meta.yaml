@@ -1,0 +1,14 @@
+key: jones2025
+first_author: Jones
+authors: "Jones, B. L., Kocevski, D. D., Pacucci, F., Taylor, A. J., Finkelstein, S. L., Buchner, J., et al."
+year: 2025
+title: "The M_BH-M* Relationship at 3<z<7: Big Black Holes in Little Red Dots"
+arxiv: "2510.07376"
+selection: compilation
+sample_is_lrd: false      # broad-line AGN; the 29 the paper classifies as LRDs (Kocevski+25 criteria) have lrd=1
+tags: [nirspec, photometry]
+fields: [EGS, UDS, GOODS-N, GOODS-S]
+n_objects: 69
+source_url: "https://arxiv.org/e-print/2510.07376"
+source_note: "arXiv v1 LaTeX source, main.tex Table 1 'Properties of Our Sample of Broad-line AGN' and its continuation (ID, RA, Dec, z_spec, broad Halpha, M_BH, M*, LRD flag). All rows; the paper each AGN came from is in the row notes. Converted with ingest.py. Not on VizieR."
+notes: "Re-analysis (NIRSpec G395M line fits, GRAHSP SED fits) of broad-line AGN from Kocevski+23, Harikane+23, Maiolino+23, Kocevski+25 and Taylor+25. The text says 70 AGN but Table 1 lists 69, and one object appears twice: CEERS 2782 (Kocevski+23) and RUBIES-EGS 50052 (Taylor+25) are the same source (0.01\" apart, z=5.241/5.240). Two positions in Table 1 are wrong and are corrected in corrections.yaml (RUBIES-EGS 920 RA, RUBIES-UDS 150323 Dec). JADES-GN 77652 has Dec to 3 decimals only (as in Maiolino+23). RUBIES-UDS 150323 is flagged LRD here but not in Taylor+25 or Hviding+25."

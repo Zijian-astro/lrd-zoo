@@ -1,0 +1,16 @@
+key: leung2025
+first_author: Leung
+authors: "Leung, G. C. K., Finkelstein, S. L., Pérez-González, P. G., Morales, A. M., Taylor, A. J., Barro, G., Kocevski, D. D., Akins, H. B., et al."
+year: 2025
+title: "Exploring the Nature of Little Red Dots: Constraints on Active Galactic Nucleus and Stellar Contributions from PRIMER MIRI Imaging"
+journal: "ApJ, 992, 26"
+arxiv: "2411.12005"
+doi: "10.3847/1538-4357/adfcce"
+selection: infrared
+sample_is_lrd: true
+tags: [photometry, miri]
+fields: [COSMOS, UDS]
+n_objects: 88
+source_url: "https://content.cld.iop.org/journals/0004-637X/992/1/26/revision1/apjadfccet2_mrt.txt"
+source_note: "ApJ machine-readable Table 2 'SED results' (apjadfccet2_mrt.txt): all 88 LRDs (ID, RA, Dec, z_phot, z_spec, F770W, F1800W, SED-fit results); z = z_spec when given (8 objects), else z_phot. The authors' GitHub table (github.com/geneckleung/lrd_primer_miri, commit 5bd21110c5, Nov 2024) is an earlier 100-row version matching arXiv v1 (95 LRDs in the text) and is not used. Converted with ingest.py."
+notes: "NIRCam+MIRI (F770W, F1800W) SED fits of Kocevski+25 LRDs in PRIMER-COSMOS and PRIMER-UDS; no new objects (all 88 match Kocevski+25 entries within 0.1 arcsec). The 6 F1800W-detected LRDs are noted per row. IDs are the PRIMER catalogue IDs used in the paper, prefixed 'PRIMER-'."

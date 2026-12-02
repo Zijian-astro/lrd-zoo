@@ -1,0 +1,16 @@
+key: jiang2026
+first_author: Jiang
+authors: "Jiang, D., Jiang, L., Fu, S., Zhang, Z., Chen, J., Pan, Z., Sun, S., Sun, F., Ho, L. C., et al."
+year: 2026
+title: "COSMOS-3D: Black Hole Mass Estimators and Luminosity Functions of Paschen-line AGNs"
+journal: "ApJ, 1004, 92"
+arxiv: "2603.19548"
+doi: "10.3847/1538-4357/ae6cd7"
+selection: grism
+sample_is_lrd: false      # broad Paschen-line (Type 1) AGN; the paper gives no per-object LRD classification
+tags: [grism, xray]
+fields: [COSMOS]
+n_objects: 62
+source_url: "https://content.cld.iop.org/journals/0004-637X/1004/1/92/revision1/apjae6cd7t5_mrt.txt"
+source_note: "ApJ machine-readable Table 5 'Measured Properties of the Paschen-line AGNs' (apjae6cd7t5_mrt.txt): COSMOS2025 ID, RA, Dec (5 decimals), z, Paschen line, F444W, FWHM, luminosities, E(B-V), alpha_OX. All 62 rows (44 Paalpha, 18 Pabeta). xray=det for the 52 rows with alpha_OX (computed from the Chandra COSMOS Legacy flux; the paper reports 52 X-ray detections), empty otherwise. The arXiv v1 source prints only the column description. Not on VizieR. Converted with ingest.py."
+notes: "Broad Paalpha (z=1.1-1.7) and Pabeta (z=2.1-2.8) AGN found in the COSMOS-3D NIRCam F444W grism among compact sources with F444W<23 (all are brighter than 21 mag). Most are known quasars: 36 have consistent DESI redshifts and 18 more are in the COSMOS spectroscopic compilation. They are luminous Type 1 AGN at cosmic noon, not LRD-like faint AGN; none was in the zoo before. IDs are the paper's COSMOS2025 catalogue IDs, prefixed here with COSMOS2025-."

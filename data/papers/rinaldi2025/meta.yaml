@@ -1,0 +1,16 @@
+key: rinaldi2025
+first_author: Rinaldi
+authors: "Rinaldi, P., Bonaventura, N., Rieke, G. H., Alberts, S., Caputi, K. I., Baker, W. M., Baum, S., Bhatawdekar, R., et al."
+year: 2025
+title: "Not Just a Dot: The Complex UV Morphology and Underlying Properties of Little Red Dots"
+journal: "ApJ, 992, 71"
+arxiv: "2411.14383"
+doi: "10.3847/1538-4357/adfa10"
+selection: photometric
+sample_is_lrd: true
+tags: [photometry, nirspec]
+fields: [GOODS-N, GOODS-S]
+n_objects: 99
+source_url: "https://arxiv.org/e-print/2411.14383"
+source_note: "arXiv v2 LaTeX source (accepted version), manuscript.tex deluxetable tab:sources 'List of the photometrically selected LRDs in the GOODS fields' (JADES ID, NIRCam ID, redshift, RA, Dec; '*' = spectroscopic z). All 99 rows (52 GOODS-N, 47 GOODS-S). No journal MRT was found. Converted with ingest.py."
+notes: "Colour + compactness selection (Greene+24-style, relaxed and visually inspected) in the JADES GOODS-N/S imaging at z~4-8. Positions are printed to 4 decimals (up to ~0.2 arcsec rounding). Three close pairs in the table: GN 1004685/1113205 (0.4\", z=7.41/7.40) and GN 1069100/1119051 (0.5\", both z=5.44) are probably the same source listed twice; GN 1010767/1010816 (0.9\") may be two components of one system. Not to be confused with Rinaldi+26 (412 JADES LRDs, no public table)."
