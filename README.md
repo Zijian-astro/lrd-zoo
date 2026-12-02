@@ -98,7 +98,10 @@ reviews. Nothing reaches `main` without the maintainer merging it.
 
 **Sources the monitor checks**
 
-- **arXiv**: title or abstract mentions "little red dot(s)" or "LRDs" (astro-ph.GA/CO/HE/SR).
+- **arXiv**: title or abstract mentions "little red dot(s)" or "LRDs" (astro-ph.GA/CO/HE/SR). The
+  search API sometimes refuses requests (HTTP 403); the monitor then retries and runs the same search
+  on arXiv's OAI-PMH interface. If both fail, the inbox keeps its last arXiv check, the run shows a
+  warning, and the site is still rebuilt and deployed.
 - **VizieR** (no account needed): a keyword search for LRD catalogues, plus a lookup of every
   published inbox paper by the VizieR name implied by its journal reference (`A&A 702, A57` ->
   `J/A+A/702/A57`) or ADS bibcode. A paper with a table there gets `"vizier": [...]` in the inbox and

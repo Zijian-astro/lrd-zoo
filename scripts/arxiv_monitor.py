@@ -19,6 +19,11 @@ Two more sources feed the inbox:
             dots only in the body ("fulltext_only": true), and every inbox paper gets its
             journal bibcode and DOI, which make the VizieR lookup exact.
 
+If the arXiv search API fails (it has answered 403 Forbidden for days at a time), each request is retried a
+few times and then the same search is run on arXiv's OAI-PMH interface. If that fails too, the arXiv part
+of the inbox is left as it was (and "updated" keeps the date of the last successful check); VizieR and ADS
+still run. A failing source prints a warning and never makes the script exit with an error.
+
 Usage:
   python scripts/arxiv_monitor.py                 # last 30 days
   python scripts/arxiv_monitor.py --days 365      # backfill
@@ -27,11 +32,13 @@ Usage:
 """
 import argparse
 import datetime as dt
+import email.utils
 import json
 import os
 import re
 import time
 import unicodedata
+import urllib.error
 import urllib.parse
 import urllib.request
 import xml.etree.ElementTree as ET
@@ -46,6 +53,14 @@ API = "https://export.arxiv.org/api/query"
 QUERY = ('(ti:"little red dot" OR ti:"little red dots" OR abs:"little red dot" OR abs:"little red dots" OR abs:LRDs)'
          ' AND (cat:astro-ph.GA OR cat:astro-ph.CO OR cat:astro-ph.HE OR cat:astro-ph.SR)')
 ATOM = {"a": "http://www.w3.org/2005/Atom", "arxiv": "http://arxiv.org/schemas/atom"}
+# Fallback: the same search on arXiv's OAI-PMH interface (arXivRaw records carry the v1 date)
+OAI = "https://oaipmh.arxiv.org/oai"
+OAI_NS = {"o": "http://www.openarchives.org/OAI/2.0/", "r": "http://arxiv.org/OAI/arXivRaw/"}
+QUERY_CATS = {"astro-ph.GA", "astro-ph.CO", "astro-ph.HE", "astro-ph.SR"}
+QUERY_TI_ABS = re.compile(r"\blittle[\s-]+red[\s-]+dots?\b", re.I)  # ti:/abs:"little red dot(s)"
+QUERY_ABS = re.compile(r"\bLRDs?\b", re.I)  # abs:LRDs (arXiv's search also matches "LRD")
+RETRY_CODES = {403, 429, 500, 502, 503, 504}
+RETRY_DELAYS = (10, 30, 90)  # seconds before each retry of a failed arXiv request
 SAMPLE_HINT = re.compile(
     r"\b(\d{2,5}|dozens|hundreds)\s+(?:\w+\s+){0,3}(LRDs?|little red dots?|sources|objects|candidates|AGNs?|galaxies)\b"
     r"|\bcatalog(?:ue)?s?\b|\bsample of\b|\bcensus\b",
@@ -78,6 +93,30 @@ def http(url, data=None, headers=None, method=None, timeout=60):
     req = urllib.request.Request(url, data=data, headers={**UA, **(headers or {})}, method=method)
     with urllib.request.urlopen(req, timeout=timeout) as r:
         return r.read()
+
+
+def warn(msg):
+    """A warning that GitHub Actions shows as an annotation on the run."""
+    print(f"::warning::{msg}" if os.environ.get("GITHUB_ACTIONS") else f"warning: {msg}", flush=True)
+
+
+def arxiv_http(url, timeout=120):
+    """GET from arXiv, retrying refusals (403/429), server errors and network errors after a pause."""
+    for delay in RETRY_DELAYS + (None,):
+        try:
+            return http(url, timeout=timeout)
+        except urllib.error.HTTPError as e:
+            if e.code not in RETRY_CODES or delay is None:
+                raise
+            retry_after = str((e.headers or {}).get("Retry-After", ""))
+            wait = max(delay, min(int(retry_after), 300)) if retry_after.isdigit() else delay
+            print(f"  arXiv answered {e.code}; retrying in {wait} s", flush=True)
+            time.sleep(wait)
+        except (urllib.error.URLError, TimeoutError, ConnectionError) as e:
+            if delay is None:
+                raise
+            print(f"  arXiv request failed ({e}); retrying in {delay} s", flush=True)
+            time.sleep(delay)
 
 
 def known_papers():
@@ -120,12 +159,13 @@ def parse_entry(e):
 
 
 def fetch(days):
+    """Papers matching QUERY whose first version is from the last `days` days (arXiv search API)."""
     since = dt.datetime.now(dt.timezone.utc) - dt.timedelta(days=days)
     out, start, page = [], 0, 100
     while True:
         params = urllib.parse.urlencode({"search_query": QUERY, "sortBy": "submittedDate",
                                          "sortOrder": "descending", "start": start, "max_results": page})
-        entries = ET.fromstring(http(f"{API}?{params}")).findall("a:entry", ATOM)
+        entries = ET.fromstring(arxiv_http(f"{API}?{params}")).findall("a:entry", ATOM)
         if not entries:
             break
         for e in entries:
@@ -138,13 +178,100 @@ def fetch(days):
     return out
 
 
-def fetch_ids(ids):
-    """arXiv metadata for specific IDs (papers found by ADS)."""
+def fetch_ids(ids, use_api=True):
+    """arXiv metadata for specific IDs (papers found by ADS); from OAI-PMH when the API is down."""
+    if not use_api:
+        return fetch_ids_oai(ids)
     out = []
     for i in range(0, len(ids), 50):
         params = urllib.parse.urlencode({"id_list": ",".join(ids[i:i + 50]), "max_results": 50})
-        out += [parse_entry(e)[0] for e in ET.fromstring(http(f"{API}?{params}")).findall("a:entry", ATOM)
+        out += [parse_entry(e)[0] for e in ET.fromstring(arxiv_http(f"{API}?{params}")).findall("a:entry", ATOM)
                 if e.find("a:title", ATOM) is not None and e.find("arxiv:primary_category", ATOM) is not None]
+        time.sleep(3)
+    return out
+
+
+# ---------- arXiv OAI-PMH (fallback when the search API refuses) ----------
+
+LATEX_ACCENTS = {"'": "\u0301", "`": "\u0300", '"': "\u0308", "^": "\u0302", "~": "\u0303", "=": "\u0304",
+                 ".": "\u0307", "u": "\u0306", "v": "\u030c", "H": "\u030b", "c": "\u0327", "r": "\u030a"}
+LATEX_ACCENT = re.compile(r"\\([`'\"^~=.])\s*\{?\\?([A-Za-z])\}?|\\([uvHcr])\s*\{\\?([A-Za-z])\}")
+
+
+def latex_name(s):
+    """An author name as the search API gives it: TeX accents (St\\'ephane, \\"Ubler) as Unicode, no braces."""
+    s = LATEX_ACCENT.sub(lambda m: (m.group(2) or m.group(4)) + LATEX_ACCENTS[m.group(1) or m.group(3)], s)
+    return unicodedata.normalize("NFC", s.replace("{", "").replace("}", "")).strip()
+
+
+def raw_authors(s):
+    """'A. One, B. Two (1) and C. Three' -> ['A. One', 'B. Two', 'C. Three']."""
+    s = re.sub(r"\s*\([^()]*\)", "", " ".join(s.split()))
+    return [latex_name(a) for a in re.split(r",\s*(?:and\s+)?|\s+and\s+", s) if a.strip()]
+
+
+def parse_raw(m):
+    """Inbox entry from an OAI-PMH arXivRaw record, with the same fields as parse_entry."""
+    text = lambda k: " ".join((m.findtext(f"r:{k}", namespaces=OAI_NS) or "").split())
+    v1 = m.find("r:version[@version='v1']/r:date", OAI_NS)
+    if v1 is None:  # (an Element without children is falsy, so no `or` here)
+        v1 = m.find("r:version/r:date", OAI_NS)
+    published = email.utils.parsedate_to_datetime(v1.text.strip())
+    abstract = text("abstract")[:1500]
+    p = {
+        "arxiv": text("id"),
+        "title": text("title"),
+        "authors": raw_authors(m.findtext("r:authors", namespaces=OAI_NS) or ""),
+        "published": published.date().isoformat(),
+        "primary": (text("categories").split() or [""])[0],
+        "journal_ref": text("journal-ref") or None,
+        "sample_hint": bool(SAMPLE_HINT.search(abstract)),
+        "abstract": abstract,
+    }
+    if text("doi"):
+        p["doi"] = text("doi")
+    return p, published
+
+
+def oai_records(params):
+    """arXivRaw metadata elements of an OAI-PMH request, following resumption tokens."""
+    while True:
+        root = ET.fromstring(arxiv_http(f"{OAI}?{urllib.parse.urlencode(params)}", timeout=300))
+        err = root.find("o:error", OAI_NS)
+        if err is not None:
+            if err.get("code") in ("noRecordsMatch", "idDoesNotExist"):
+                return
+            raise RuntimeError(f"OAI-PMH error {err.get('code')}: {(err.text or '').strip()}")
+        for m in root.iterfind(".//o:record/o:metadata/r:arXivRaw", OAI_NS):  # deleted records have no metadata
+            yield m
+        token = (root.findtext(".//o:resumptionToken", namespaces=OAI_NS) or "").strip()
+        if not token:
+            return
+        params = {"verb": params["verb"], "resumptionToken": token}
+        time.sleep(3)  # arXiv API etiquette
+
+
+def fetch_oai(days):
+    """The QUERY search done on OAI-PMH: astro-ph records changed in the last `days` days whose first
+    version is that recent, in one of the QUERY categories, matching QUERY's title/abstract words."""
+    since = dt.datetime.now(dt.timezone.utc) - dt.timedelta(days=days)
+    out = []
+    for m in oai_records({"verb": "ListRecords", "metadataPrefix": "arXivRaw", "set": "physics:astro-ph",
+                          "from": since.date().isoformat()}):
+        p, published = parse_raw(m)
+        full_abstract = " ".join((m.findtext("r:abstract", namespaces=OAI_NS) or "").split())
+        cats = set((m.findtext("r:categories", namespaces=OAI_NS) or "").split())
+        if published >= since and cats & QUERY_CATS and (QUERY_TI_ABS.search(f"{p['title']} {full_abstract}")
+                                                         or QUERY_ABS.search(full_abstract)):
+            out.append(p)
+    return out
+
+
+def fetch_ids_oai(ids):
+    out = []
+    for i in ids:
+        out += [parse_raw(m)[0] for m in oai_records({"verb": "GetRecord", "metadataPrefix": "arXivRaw",
+                                                      "identifier": f"oai:arXiv.org:{i}"})]
         time.sleep(3)
     return out
 
@@ -419,19 +546,34 @@ def main():
     today = dt.date.today().isoformat()
     token = os.environ.get("ADS_API_TOKEN")
 
+    try:
+        found, source = fetch(args.days), "api"
+    except Exception as e:
+        warn(f"arXiv search API failed ({e}); running the same search on arXiv OAI-PMH")
+        try:
+            found, source = fetch_oai(args.days), "oai-pmh"
+        except Exception as e2:
+            warn(f"arXiv OAI-PMH failed too ({e2}); the arXiv part of the inbox is not updated today")
+            found, source = [], None
+    if source:
+        print(f"arXiv ({source}): {len(found)} matching paper(s) from the last {args.days} days")
+    # OAI-PMH gives TeX where the API gives Unicode (\sigma vs σ, parsed author strings): for papers already
+    # in the inbox take only the journal reference and DOI from it, so the inbox does not flip between the two
+    refresh = ("title", "authors", "journal_ref", "sample_hint", "abstract", "doi") if source == "api" else \
+              ("journal_ref", "doi")
+
     new = []
-    for p in fetch(args.days):
+    for p in found:
         if p["arxiv"] not in by_id:
             p["first_seen"] = today
             by_id[p["arxiv"]] = p
             new.append(p)
         else:
-            by_id[p["arxiv"]].update({k: p[k] for k in ("title", "authors", "journal_ref", "sample_hint", "abstract", "doi")
-                                      if k in p})
+            by_id[p["arxiv"]].update({k: p[k] for k in refresh if k in p})
             by_id[p["arxiv"]].pop("fulltext_only", None)
     if token:
         try:
-            for p in fetch_ids([i for i in ads_fulltext(token, args.days) if i not in by_id]):
+            for p in fetch_ids([i for i in ads_fulltext(token, args.days) if i not in by_id], use_api=source == "api"):
                 p["first_seen"], p["fulltext_only"] = today, True
                 by_id[p["arxiv"]] = p
                 new.append(p)
@@ -460,7 +602,9 @@ def main():
     for p in papers:
         p.pop("ads_cds", None)
 
-    INBOX.write_text(json.dumps({"updated": today, "query": QUERY, "ads": bool(token), "papers": papers,
+    # "updated" is the last day arXiv was actually checked (the page shows it as "last check")
+    INBOX.write_text(json.dumps({"updated": today if source else inbox.get("updated", today), "query": QUERY,
+                                 "ads": bool(token), "papers": papers,
                                  "vizier": dict(sorted(registry.items()))}, indent=1, ensure_ascii=False) + "\n")
 
     todo = [p for p in new if p["status"] == "todo"]
