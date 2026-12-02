@@ -10,6 +10,7 @@ on:
 permissions:
   contents: write
   issues: write
+  pull-requests: read   # the monitor marks inbox papers that are in an open PR ("PR pending")
   pages: write
   id-token: write
 
@@ -33,7 +34,8 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
           ADS_API_TOKEN: ${{ secrets.ADS_API_TOKEN }}   # optional repository secret; empty = skip ADS
-        run: python scripts/arxiv_monitor.py --days 7 --open-issues
+        # --backfill-issues 5: also open issues, oldest first, for up to 5 older "todo" papers that never had one
+        run: python scripts/arxiv_monitor.py --days 7 --open-issues --backfill-issues 5
 
       - name: Commit the updated inbox
         if: github.event_name != 'push'

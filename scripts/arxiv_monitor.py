@@ -21,6 +21,11 @@ Two more sources feed the inbox:
             dots only in the body ("fulltext_only": true), and every inbox paper gets its
             journal bibcode and DOI, which make the VizieR lookup exact.
 
+With GH_TOKEN and GITHUB_REPOSITORY set (as in GitHub Actions), the open pull requests of the repository
+are checked too: a paper named by one (arXiv ID in the PR title, in its branch name, or in a
+"<!-- lrdzoo-papers: ... -->" line of its body, which the weekly routine's batch PRs carry) gets
+"pr": {number, url, title}, and the page shows it as "PR pending" instead of "To review".
+
 If the arXiv search API fails (it has answered 403 Forbidden for days at a time), each request is retried a
 few times and then the same search is run on arXiv's OAI-PMH interface. If that fails too, the arXiv part
 of the inbox is left as it was (and "updated" keeps the date of the last successful check); VizieR and ADS
@@ -29,8 +34,11 @@ still run. A failing source prints a warning and never makes the script exit wit
 Usage:
   python scripts/arxiv_monitor.py                 # last 30 days
   python scripts/arxiv_monitor.py --days 365      # backfill
-  python scripts/arxiv_monitor.py --open-issues   # also open/label GitHub issues (see open_issues)
+  python scripts/arxiv_monitor.py --open-issues   # also open/label GitHub issues for new papers (see open_issues)
                                                   # (needs GH_TOKEN and GITHUB_REPOSITORY, as in GitHub Actions)
+  python scripts/arxiv_monitor.py --backfill-issues 5
+                                                  # also open issues for the 5 oldest "todo" papers that never
+                                                  # had one (papers from before the monitor opened issues)
 """
 import argparse
 import datetime as dt
@@ -68,7 +76,9 @@ SAMPLE_HINT = re.compile(
     r"|\bcatalog(?:ue)?s?\b|\bsample of\b|\bcensus\b",
     re.I,
 )
-MAX_ISSUES_PER_RUN = 10
+MAX_ISSUES_PER_RUN = 10  # issues for new papers / tables / catalogues; --backfill-issues has its own limit
+ARXIV_ID = re.compile(r"(?<![\d.])(\d{4}\.\d{4,5})(?:v\d+)?(?![\d.])")  # new-style arXiv IDs (all LRD papers)
+PAPERS_MARKER = re.compile(r"<!--\s*lrdzoo-papers:(.*?)-->", re.S)  # the papers a batch PR adds or ignores
 UA = {"User-Agent": "lrd-zoo-monitor/1.1 (https://github.com/Zijian-astro/lrd-zoo)"}
 
 # VizieR at CDS, then official mirrors (CfA mirrors all of VizieR; IDIA can lag behind).
@@ -500,38 +510,91 @@ def existing_issues():
         page += 1
 
 
+def open_prs():
+    """arXiv ID -> {number, url, title} of the open pull request that names it: in its title ("Add Smith+26
+    (arXiv:2611.01234): ..."), its branch name (claude/ingest-ignore-2611.01234) or the
+    "<!-- lrdzoo-papers: 2611.01234 2611.05678 -->" line of its body (the weekly routine's batch PRs). Other
+    arXiv IDs in a body (cross-checks, skipped papers) do not count."""
+    out, page = {}, 1
+    while True:
+        batch = gh("GET", f"pulls?state=open&per_page=100&page={page}")
+        for pr in sorted(batch, key=lambda pr: pr["number"]):  # a paper named by two PRs gets the older one
+            marker = PAPERS_MARKER.search(pr.get("body") or "")
+            text = " ".join([pr["title"], pr["head"]["ref"], marker.group(1) if marker else ""])
+            for arxiv in ARXIV_ID.findall(text):
+                out.setdefault(arxiv, {"number": pr["number"], "url": pr["html_url"], "title": pr["title"]})
+        if len(batch) < 100:
+            return out
+        page += 1
+
+
+def mark_pending_prs(papers):
+    """Set or clear each paper's "pr" from the open pull requests; keep last run's marks if GitHub fails."""
+    if not (os.environ.get("GITHUB_REPOSITORY") and os.environ.get("GH_TOKEN")):
+        print("GitHub: no GH_TOKEN / GITHUB_REPOSITORY; 'PR pending' marks are kept from the last run")
+        return
+    try:
+        prs = open_prs()
+    except Exception as e:
+        warn(f"GitHub pull request check failed ({e}); 'PR pending' marks are kept from the last run")
+        return
+    for p in papers:
+        if p["arxiv"] in prs:
+            p["pr"] = prs[p["arxiv"]]
+        else:
+            p.pop("pr", None)
+    pending = [p for p in papers if p.get("pr")]
+    print(f"GitHub: {len(pending)} inbox paper(s) in an open pull request "
+          f"({sum(p['status'] == 'todo' for p in pending)} still to review)")
+    for p in pending:
+        print(f"  {p['arxiv']}  PR #{p['pr']['number']}  {p['title'][:70]}")
+
+
 def vizier_lines(names, registry):
     return "".join(f"- VizieR **{n}**: {registry[n].get('title', '')} "
                    f"https://vizier.cds.unistra.fr/viz-bin/VizieR?-source={n}\n" for n in names)
 
 
-def issue_body(paper, registry):
+def issue_body(paper, registry, backlog=False):
     authors = ", ".join(paper["authors"][:6]) + (" et al." if len(paper["authors"]) > 6 else "")
     found = ("\n_Found by the ADS full-text search: the abstract does not mention little red dots._\n"
              if paper.get("fulltext_only") else "")
+    old = (f"\n_From the backlog: in the inbox since {paper.get('first_seen', '?')}, opened by "
+           f"`arxiv_monitor.py --backfill-issues`._\n" if backlog else "")
     tables = f"\nMachine-readable table(s):\n{vizier_lines(paper['vizier'], registry)}" if paper.get("vizier") else ""
     return (f"**{paper['title']}**\n{authors}\n\nhttps://arxiv.org/abs/{paper['arxiv']} "
-            f"(submitted {paper['published']})\n{found}{tables}\n> {paper['abstract'][:1200]}\n\n"
+            f"(submitted {paper['published']})\n{found}{old}{tables}\n> {paper['abstract'][:1200]}\n\n"
             f"- [ ] Does it list objects with coordinates? If yes, add `data/papers/<key>/` (see data/SCHEMA.md)\n"
             f"- [ ] Otherwise add `\"{paper['arxiv']}\": <reason>` to data/arxiv_ignore.yaml\n")
 
 
-def open_issues(new, with_table, unmatched, registry):
+def issue_labels(paper):
+    table = bool(paper.get("vizier"))
+    return ["new-paper"] + (["has-sample"] if paper["sample_hint"] or table else []) + (["vizier"] if table else [])
+
+
+def open_issues(new, with_table, unmatched, registry, backlog=(), backfill=0):
     """Open an issue for each new 'todo' paper (abstract match, or any paper with a VizieR table). A 'todo'
     paper with a VizieR table gets labels 'has-sample' + 'vizier' and a comment on its open issue, or a new
     issue if it never had one; an LRD catalogue on VizieR that matches no paper gets its own issue.
-    Every step checks the existing issues first, so a run that hits MAX_ISSUES_PER_RUN catches up later."""
+    Then, if backfill > 0, open issues for up to `backfill` papers of `backlog` (in its order) that never had
+    one, with the same labels: papers from before the monitor opened issues, and new papers left over when a
+    run hit MAX_ISSUES_PER_RUN. Each kind has its own limit, and every step checks the existing issues
+    first, so nothing is opened twice and a run that hits a limit catches up later."""
     if not (os.environ.get("GITHUB_REPOSITORY") and os.environ.get("GH_TOKEN")):
         print("  (no GH_TOKEN / GITHUB_REPOSITORY; not opening issues)")
         return
-    issues, opened = existing_issues(), 0
+    issues = existing_issues()
+    limit, opened = {"new": MAX_ISSUES_PER_RUN, "backfill": backfill}, {"new": 0, "backfill": 0}
 
-    def create(key, title, body, labels):
-        nonlocal opened
-        if key in issues or opened >= MAX_ISSUES_PER_RUN:
+    def create(key, title, body, labels, kind="new"):
+        if key in issues or opened[kind] >= limit[kind]:
             return
-        issues[key], opened = gh("POST", "issues", {"title": title, "body": body, "labels": labels}), opened + 1
-        print(f"  opened issue {issues[key]['html_url']}")
+        if any(opened.values()):
+            time.sleep(1)  # GitHub asks clients to pause between requests that create content
+        issues[key] = gh("POST", "issues", {"title": title, "body": body, "labels": labels})
+        opened[kind] += 1
+        print(f"  opened issue {issues[key]['html_url']}{' (backlog)' if kind == 'backfill' else ''}")
 
     for p in with_table:
         issue = issues.get(p["arxiv"])
@@ -543,8 +606,7 @@ def open_issues(new, with_table, unmatched, registry):
         create(p["arxiv"], f"[arXiv {p['arxiv']}] {p['title']}", issue_body(p, registry), ["new-paper", "has-sample", "vizier"])
     for p in new:
         if not p.get("fulltext_only"):
-            labels = ["new-paper"] + (["has-sample"] if p["sample_hint"] else [])
-            create(p["arxiv"], f"[arXiv {p['arxiv']}] {p['title']}", issue_body(p, registry), labels)
+            create(p["arxiv"], f"[arXiv {p['arxiv']}] {p['title']}", issue_body(p, registry), issue_labels(p))
     for name in unmatched:
         c = registry[name]
         create(name, f"[VizieR {name}] {c.get('title', '')}",
@@ -553,12 +615,22 @@ def open_issues(new, with_table, unmatched, registry):
                f"{urllib.parse.quote(c.get('bibcode', ''))}\n\n"
                f"- [ ] Find the paper; if it lists objects with coordinates, add `data/papers/<key>/` (see data/SCHEMA.md)\n",
                ["new-paper", "has-sample", "vizier"])
+    for p in backlog:
+        if opened["backfill"] >= backfill:
+            break
+        create(p["arxiv"], f"[arXiv {p['arxiv']}] {p['title']}", issue_body(p, registry, backlog=True),
+               issue_labels(p), "backfill")
+    if backfill:
+        print(f"  backlog: opened {opened['backfill']} issue(s); "
+              f"{sum(p['arxiv'] not in issues for p in backlog)} 'todo' paper(s) still without an issue")
 
 
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--days", type=int, default=30, help="look back this many days (default 30)")
     ap.add_argument("--open-issues", action="store_true", help="open/label GitHub issues for new papers and tables")
+    ap.add_argument("--backfill-issues", type=int, default=0, metavar="N",
+                    help="also open issues for the N oldest 'todo' papers that never had one (default 0)")
     args = ap.parse_args()
 
     inbox = json.loads(INBOX.read_text()) if INBOX.exists() else {"papers": []}
@@ -624,6 +696,7 @@ def main():
         warn(f"VizieR check failed ({e}); VizieR links in the inbox are kept from the last run")
     for p in papers:
         p.pop("ads_cds", None)
+    mark_pending_prs(papers)
 
     # "updated" is the last day arXiv was actually checked (the page shows it as "last check")
     INBOX.write_text(json.dumps({"updated": today if source else inbox.get("updated", today), "query": QUERY,
@@ -645,8 +718,15 @@ def main():
         print(f"  new table for {p['arxiv']}: {', '.join(p['vizier'])}  {p['title'][:70]}")
     for n in unmatched:
         print(f"  LRD catalogue matching no paper: {n}  {registry[n].get('title', '')}")
+    # backlog for --backfill-issues: 'todo' papers that would get an issue if they were new, oldest first;
+    # a paper already in an open pull request needs no issue
+    backlog = sorted((p for p in papers if p["status"] == "todo" and not p.get("fulltext_only") and not p.get("pr")),
+                     key=lambda p: (p["published"], p["arxiv"]))
     if args.open_issues:
-        open_issues(todo, [p for p in with_table if p["status"] == "todo"], unmatched, registry)
+        open_issues(todo, [p for p in with_table if p["status"] == "todo"], unmatched, registry,
+                    backlog, args.backfill_issues)
+    elif args.backfill_issues:
+        open_issues([], [], [], registry, backlog, args.backfill_issues)
 
 
 if __name__ == "__main__":
