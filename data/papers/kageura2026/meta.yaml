@@ -1,0 +1,14 @@
+key: kageura2026
+first_author: Kageura
+authors: "Kageura, Y., Ouchi, M., Yanagisawa, H., Ando, M., et al."
+year: 2026
+title: "ATLAS. IV. A JWST+MUSE Demographic Study of Lya Profiles in Little Red Dots"
+arxiv: "2608.14534"
+selection: spectroscopic
+sample_is_lrd: false
+tags: [nirspec, ground-spec]
+fields: [GOODS-S, GOODS-N, EGS, Abell 2744, MACS 0416, MACS 1149]
+n_objects: 34
+source_url: "https://arxiv.org/e-print/2608.14534"
+source_note: "arXiv LaTeX source (Kageura26b.tex): the LRD spectroscopic sample table (27 LRDs: 8 MUSE-DEEP/WIDE and 23 JWST/NIRSpec entries, 4 objects in both) and the type 1 AGN table (7 rows, lrd=0, broad_line=1). Multi-line rows (IDs split over two lines, extra program lines) are joined. The type 2 AGN table (narrow-line AGN) is not ingested. spec=ground for MUSE-only objects. Converted with ingest.py."
+notes: "Lya profiles of LRDs at z=3-9 with MUSE and NIRSpec gratings; most LRDs are from earlier papers (references in the row notes). Lya results are not stored."

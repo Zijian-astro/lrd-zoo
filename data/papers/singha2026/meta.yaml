@@ -1,0 +1,14 @@
+key: singha2026
+first_author: Singha
+authors: "Singha, M., Nakazato, Y., Tee, W. L."
+year: 2026
+title: "Black holes in little red and blue dots drive no superwinds in the first 1.5 billion years"
+arxiv: "2611.34743"
+selection: spectroscopic
+sample_is_lrd: false
+tags: [nirspec]
+fields: [UDS, EGS, GOODS-S, GOODS-N, Abell2744, NEP, COSMOS, MACS, J0910, RXJ2129]
+n_objects: 113
+source_url: "https://doi.org/10.5281/zenodo.24533555"
+source_note: "Zenodo BH_wind_paper_data_code.zip, data/sources.csv: every LRD and LBD identifier used in the paper (157 rows: 139 LRDs, 18 LBDs) with RA, Dec, z and DJA spectrum file. 44 sources are listed twice under two names with the same DJA spectrum (LRDG/LBDG name plus an LRDZ or NEW name; 38 at identical positions, 6 differing by <0.15\"); they are merged into one row per object (113 rows: 95 LRDs, 18 LBDs), keeping the LRDG/LBDG name and position and putting the other name in the notes. lrd=1 for class LRD, 0 for LBD; spec from the DJA file name; the tables each source appears in are kept in the row notes. Converted with ingest.py (no code from the record was run)."
+notes: "[O III] wind search in LRDs and little blue dots selected from 80,367 DAWN JWST Archive NIRSpec spectra (67 usable sources in the main search; the other rows appear in supplementary tables, e.g. Balmer absorbers). Many rows already carry LRDZ names from this zoo. Submitted to Nature Astronomy."

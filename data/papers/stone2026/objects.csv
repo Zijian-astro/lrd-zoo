@@ -1,0 +1,33 @@
+id,ra,dec,z,z_type,field,lrd,spec,broad_line,notes
+NX15499,268.486879,65.187836,2.345,spec,NEP,1,NIRSpec,1,NEXUS DR1 ID 93986; in the Halpha variability analysis; max|dF_Ha| = 10.42; N_reliable 4/4; cool LRD in Pan+26; z corrected from Zhuang+25
+NX35791,268.440149,65.197540,2.878,spec,NEP,1,NIRSpec,1,NEXUS DR1 ID 92199; in the Halpha variability analysis; max|dF_Ha| = 9.31; N_reliable 2/2; cool LRD in Pan+26
+NX7607,268.432888,65.147653,3.208,spec,NEP,1,NIRSpec,1,NEXUS DR1 ID 31215; in the Halpha variability analysis; max|dF_Ha| = 27.04; N_reliable 2/2; cool LRD in Pan+26
+NX28630,268.505631,65.233142,3.472,spec,NEP,1,NIRSpec,1,NEXUS DR1 ID 101522; in the Halpha variability analysis; max|dF_Ha| = 5.13; N_reliable 2/2; cool LRD in Pan+26
+NX34350,268.484841,65.207206,3.568,spec,NEP,1,NIRSpec,1,NEXUS DR1 ID 90371; in the Halpha variability analysis; max|dF_Ha| = 9.27; N_reliable 4/4
+NX27049,268.392363,65.243382,3.835,spec,NEP,1,NIRSpec,1,NEXUS DR1 ID 86363; in the Halpha variability analysis; max|dF_Ha| = 3.55; N_reliable 2/2
+NX16624,268.432919,65.191916,3.871,spec,NEP,1,NIRSpec,1,NEXUS DR1 ID 93206; N_reliable 0/2
+NX25108,268.394589,65.254180,3.880,spec,NEP,1,NIRSpec,1,NEXUS DR1 ID 153244; in the Halpha variability analysis; max|dF_Ha| = 10.07; N_reliable 3/3; cool LRD in Pan+26
+NX8515,268.416011,65.152857,3.966,spec,NEP,1,NIRSpec,1,NEXUS DR1 ID 30608; N_reliable 0/2
+NX33289,268.404027,65.212111,4.055,spec,NEP,1,NIRSpec,1,NEXUS DR1 ID 89443; in the Halpha variability analysis; max|dF_Ha| = 12.32; N_reliable 2/2
+NX10868,268.441027,65.167628,4.395,spec,NEP,1,NIRSpec,1,NEXUS DR1 ID 98249; N_reliable 0/3
+NX5732,268.541892,65.138807,4.423,spec,NEP,1,NIRSpec,1,NEXUS DR1 ID 44927; in the Halpha variability analysis; max|dF_Ha| = 8.19; N_reliable 3/3
+NX10835,268.437673,65.167487,4.649,spec,NEP,1,NIRSpec,1,NEXUS DR1 ID 98270; in the Halpha variability analysis; max|dF_Ha| = 5.38; N_reliable 2/2
+NX27135,268.381841,65.242666,5.006,spec,NEP,1,NIRSpec,1,NEXUS DR1 ID 86487; N_reliable 0/2
+NX12300,268.472997,65.174102,5.066,spec,NEP,1,NIRSpec,1,NEXUS DR1 ID 96854; N_reliable 0/3
+NX27270,268.408439,65.242195,5.104,spec,NEP,1,NIRSpec,1,NEXUS DR1 ID 86558; in the Halpha variability analysis; max|dF_Ha| = 3.32; N_reliable 2/2
+NX12349,268.568555,65.174341,5.871,spec,NEP,1,NIRSpec,1,NEXUS DR1 ID 96784; in the Halpha variability analysis; max|dF_Ha| = 3.19; N_reliable 2/2
+NX29467,268.454907,65.228638,1.419,spec,NEP,0,NIRSpec,1,NEXUS DR1 ID 102382; in the Halpha variability analysis; max|dF_Ha| = 35.29; N_reliable 3/3
+NX33414,268.327197,65.211474,1.805,spec,NEP,0,NIRSpec,1,NEXUS DR1 ID 106038; in the Halpha variability analysis; max|dF_Ha| = 14.99; N_reliable 4/4
+%NX29975,268.445925,65.226521,1.811,spec,NEP,0,NIRSpec,1,NEXUS DR1 ID 102708; N_reliable \nodata
+NX6456,268.372523,65.148987,1.815,spec,NEP,0,NIRSpec,1,NEXUS DR1 ID 31036; in the Halpha variability analysis; max|dF_Ha| = 14.28; N_reliable 2/2
+NX10749,268.584760,65.169367,1.964,spec,NEP,0,NIRSpec,1,NEXUS DR1 ID 80824; in the Halpha variability analysis; max|dF_Ha| = 12.05; N_reliable 2/2
+NX27038,268.461037,65.216262,2.473,spec,NEP,0,NIRSpec,1,NEXUS DR1 ID 88600; in the Halpha variability analysis; max|dF_Ha| = 43.70; N_reliable 5/5
+NX30350,268.441897,65.222079,2.657,spec,NEP,0,NIRSpec,1,NEXUS DR1 ID 103173; in the Halpha variability analysis; max|dF_Ha| = 28.05; N_reliable 5/5
+NX34911,268.428706,65.203777,2.874,spec,NEP,0,NIRSpec,1,NEXUS DR1 ID 90949; in the Halpha variability analysis; max|dF_Ha| = 48.38; N_reliable 4/4
+NX7168,268.483153,65.147721,3.568,spec,NEP,0,NIRSpec,1,NEXUS DR1 ID 43317; in the Halpha variability analysis; max|dF_Ha| = 47.51; N_reliable 3/5
+NX6877,268.442547,65.144322,3.932,spec,NEP,0,NIRSpec,1,"NEXUS DR1 ID 44006; N_reliable 1/1; LRD candidate in Zhuang+25, confirmed BLAGN by Pan+26"
+NX23770,268.542056,65.260274,4.516,spec,NEP,0,NIRSpec,1,NEXUS DR1 ID 151906; in the Halpha variability analysis; max|dF_Ha| = 26.04; N_reliable 3/3
+NX26545,268.520316,65.246468,4.823,spec,NEP,0,NIRSpec,1,NEXUS DR1 ID 154588; in the Halpha variability analysis; max|dF_Ha| = 8.21; N_reliable 3/3
+NX10347,268.520051,65.164873,5.753,spec,NEP,0,NIRSpec,1,NEXUS DR1 ID 98798; in the Halpha variability analysis; max|dF_Ha| = 7.72; N_reliable 3/3
+NX8409,268.353201,65.152326,6.026,spec,NEP,0,NIRSpec,1,NEXUS DR1 ID 30689; N_reliable 1/2
+NX7680,268.393567,65.147946,7.006,spec,NEP,0,NIRSpec,1,"NEXUS DR1 ID 43433; N_reliable 0/2; LRD candidate in Zhuang+25, confirmed BLAGN by Pan+26"

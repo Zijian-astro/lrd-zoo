@@ -1,0 +1,15 @@
+key: baggen2026
+first_author: Baggen
+authors: "Baggen, J. F. W., Scoggins, M. T., van Dokkum, P., Haiman, Z., et al."
+year: 2026
+title: "Connecting the Dots: UV-Bright Companions of Little Red Dots as Lyman-Werner Sources Enabling Direct Collapse Black Hole Formation"
+journal: "ApJL, 1002, L4"
+arxiv: "2602.02702"
+selection: compilation
+sample_is_lrd: true
+tags: [photometry, nirspec]
+fields: [Abell2744, EGS, GOODS-N, GOODS-S, Abell68, Abell383, J0100, J0148, J1120, J1148]
+n_objects: 85
+source_url: "https://arxiv.org/e-print/2602.02702"
+source_note: "arXiv LaTeX source (sample701_V2.tex): Table 1 (36 LRD systems with candidate companions: ID, R.A., Decl., z, mu, N_comp) and the appendix table of sources with no identified companion (49 rows: ID, RA, DEC, z). Positions as printed (5 decimals in Table 1, 4 in the appendix). The three images of the triply lensed A2744 LRD are separate rows, as published. Converted with ingest.py."
+notes: "Compiled sample of spectroscopically confirmed LRDs (Kocevski+25 candidates with DJA redshifts, Matthee+24, Greene+24, EIGER/ASPIRE quasar fields, lensing clusters) searched for UV-bright companions. A68-LRD1 and A383-LRD1 are lensed LRDs not in earlier zoo papers. mu and N_comp in the row notes."

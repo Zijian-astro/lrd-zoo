@@ -1,0 +1,14 @@
+key: barger2026
+first_author: Barger
+authors: "Barger, A. J., Cowie, L. L."
+year: 2026
+title: "Double Dots: Compact Pairs Mark Little Red Dots and High-Redshift Broad-line AGNs"
+arxiv: "2605.27903"
+selection: photometric
+sample_is_lrd: false
+tags: [photometry]
+fields: [Abell2744]
+n_objects: 62
+source_url: "https://arxiv.org/e-print/2605.27903"
+source_note: "arXiv LaTeX source (ms.tex), Table 1 (Compact Pairs Sample): 31 close pairs (0.1-0.2 arcsec) found in the A2744 NIRCam imaging, one row per member (DD0-DD61; even = primary). z = z_spec if listed, else z_phot (given for primaries only). lrd=1 for members that meet the Kocevski+25 v-shape criterion or were previously classified as LRDs; other rows leave lrd empty. Previously identified BLAGN are noted in the row notes (broad_line left empty: not measured in this paper). Converted with ingest.py."
+notes: "Search for compact pairs in A2744; the paper finds that at least 16 of the 24 published LRDs in the field are pairs. The two members of each pair are closer than the zoo's 0.5 arcsec merge radius, so each pair becomes one zoo object."

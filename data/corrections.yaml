@@ -54,3 +54,15 @@
 # taken from Juodzbalis+25) prints -27.7720397.
 - {paper: juodzbalis2026, id: JADES-GS-210600, dec: -27.77204,
    reason: "Juodzbalis+26 table repeats the Dec of GS-30148179 (-27.77985, 28\" off) for GS-210600; Dec of JADES 210600 from Perez-Gonzalez+24 (JADES-GS-53.16611-27.77204), matching Kocevski+25 and Barro+25"}
+
+# Yanagisawa et al. 2026, sample_table_lrd.tex: GN-12839 (GO 5664, z=5.2411) is printed at 12:37:22.75 +62:15:47.2,
+# 1.24" from GOODS-N-12839 (z=5.241) in Matthee+24, Maiolino+25 (via Comastri+26), Zhang, Z.+25, Zhang, C.+26 and Lin+26,
+# which agree to 0.01". The paper's other 56 matched rows are within 0.25" of earlier positions.
+- {paper: yanagisawa2026, id: GN-12839, ra: 189.344292, dec: 62.263364,
+   reason: "Yanagisawa+26 prints 12:37:22.75 +62:15:47.2 for GN-12839, 1.24\" from GOODS-N-12839 at the same z (5.241) in Matthee+24 and five later papers; position from Matthee+24"}
+
+# Sneppen et al. 2026, tab:msaid_targets row 33: DJA spectrum jades-gds-w09_1212_2993 (z=4.82) is printed at RA 53.0888,
+# 0.56" from the position of the same DJA spectrum (jades-gds-w09-v4_prism-clear_1212_2993) in Singha+26 (53.088975),
+# beyond the table's 4-decimal precision; de Graaff+26 (53.0889749) and Williams+24 (53.089004) agree with Singha+26.
+- {paper: sneppen2026, id: jades-gds-w09_1212_2993, ra: 53.088975,
+   reason: "Sneppen+26 prints RA 53.0888 for DJA jades-gds-w09_1212_2993, 0.56\" from the same DJA spectrum in Singha+26 (Zenodo sources.csv, 53.088975, z=4.81) and de Graaff+26; RA from Singha+26"}

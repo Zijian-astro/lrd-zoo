@@ -1,0 +1,14 @@
+key: sneppen2026
+first_author: Sneppen
+authors: "Sneppen, A., Watson, D., Matthews, J. H., Nikopoulos, G., et al."
+year: 2026
+title: "Inside the cocoon: a comprehensive explanation of the spectra of Little Red Dots"
+arxiv: "2601.18864"
+selection: spectroscopic
+sample_is_lrd: true
+tags: [nirspec]
+fields: [UDS, EGS, GOODS-N, GOODS-S, Abell2744, AS1063, MACS]
+n_objects: 53
+source_url: "https://arxiv.org/e-print/2601.18864"
+source_note: "arXiv LaTeX source (aa62819-26corr.tex), table 'NIRSpec target sample' (tab:msaid_targets): ID, z, DJA MSAID, alpha, delta for 53 LRD-like objects with NIRSpec grating spectra. Positions are printed to 4 decimals (~0.4 arcsec). id = MSAID; the asterisk marking G395H/G235H spectra is moved to the notes. Converted with ingest.py."
+notes: "Grating spectra of 53 LRD-like objects from the DAWN JWST Archive, modelled as electron-scattering cocoons. GLIMPSE-17775 (AS1063) is not in earlier zoo papers."
