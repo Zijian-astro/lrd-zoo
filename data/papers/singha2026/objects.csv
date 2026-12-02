@@ -1,0 +1,114 @@
+id,ra,dec,z,z_type,field,lrd,spec,notes
+LBDG-0012,137.727212,-4.235207,6.6342,spec,J0910,0,NIRSpec/grating,DJA j0910-wang-v4_g395m-f290lp_2028_12910.spec.fits; tables S2;S3
+LBDG-0050,53.121759,-27.797633,5.9376,spec,GOODS-S,0,NIRSpec/PRISM,DJA gds-deep-v4_prism-clear_1210_13176.spec.fits; tables S2;S3
+LBDG-0071,53.142082,-27.779852,5.9213,spec,GOODS-S,1,NIRSpec/grating,"DJA jades-gds08-v4_g395m-f290lp_1286_30148179.spec.fits; tables S2;S3; published LRD (marginal broad line), LBDG catalogue name"
+LBDG-0089,214.868784,52.912189,4.6608,spec,EGS,0,NIRSpec/grating,DJA egs-nelsonx-v4_g395m-f290lp_4106_83525.spec.fits; tables S2
+LBDG-0106,64.052479,-24.081456,5.3336,spec,MACS,0,NIRSpec/grating,DJA macs0416-nakajima-v4_g395m-f290lp_4750_60003.spec.fits; tables S2;S3
+LBDG-0141,34.422312,-5.250709,5.9697,spec,UDS,0,NIRSpec/PRISM,DJA gto-wide-uds12-v4_prism-clear_1215_1259.spec.fits; tables S2;S3
+LBDG-0150,215.132933,52.970705,5.2609,spec,EGS,1,NIRSpec/grating,"DJA rubies-egs51-v4_g395m-f290lp_4233_13872.spec.fits; tables S2;S3; published LRD (marginal broad line), LBDG catalogue name"
+LBDG-0187,215.184796,53.085118,5.268,spec,EGS,0,NIRSpec/grating,DJA gto-wide-egs1-v4_g395h-f290lp_1213_2819.spec.fits; tables S2;S3
+LBDG-0205,53.111589,-27.791270,4.036,spec,GOODS-S,0,NIRSpec/grating,DJA jades-gds-wide-v4_g235m-f170lp_1180_58639.spec.fits; tables S2;S3
+LBDG-0216,53.087730,-27.871242,4.7418,spec,GOODS-S,1,NIRSpec/grating,"DJA jades-gds03-v4_g395m-f290lp_1286_172975.spec.fits; tables S2;S3; published LRD (marginal broad line), LBDG catalogue name"
+LBDG-0220,53.201828,-27.820880,4.0393,spec,GOODS-S,0,NIRSpec/grating,DJA jades-gds-wide3-v4_g395m-f290lp_1180_10013268.spec.fits; tables S2;S3
+LBDG-0230,53.167078,-27.762585,4.7772,spec,GOODS-S,0,NIRSpec/grating,DJA jades-gds-wide2-v4_g235m-f170lp_1180_3574.spec.fits; tables S2;S3
+LBDG-0235,3.580275,-30.424404,4.0156,spec,Abell2744,1,NIRSpec/grating,"DJA abell2744-glass-v4_g395h-f290lp_1324_160133.spec.fits; tables S2;S3; published LRD (marginal broad line), LBDG catalogue name"
+LBDG-0243,177.394550,22.394321,4.4943,spec,MACS,0,NIRSpec/grating,DJA macs1149-stiavelli-v4_g235m-f170lp_1199_80002.spec.fits; tables S2;S3
+LBDG-0248,189.203773,62.268427,7.0901,spec,GOODS-N,0,NIRSpec/grating,DJA jades-gdn11-v4_g395m-f290lp_1181_13041.spec.fits; tables S2;S3
+LBDG-0267,53.208000,-27.790050,6.1739,spec,GOODS-S,0,NIRSpec/PRISM,DJA jades-gds-wide-v4_prism-clear_1180_9547.spec.fits; tables S2;S3
+LBDG-0280,34.466748,-5.100875,6.166,spec,UDS,1,NIRSpec/PRISM,"DJA rubies-uds32-v4_prism-clear_4233_966096.spec.fits; tables S2; published LRD (marginal broad line), LBDG catalogue name"
+LBDG-0285,189.143014,62.166758,4.9209,spec,GOODS-N,0,NIRSpec/grating,DJA goodsn-wide2-v4_g395h-f290lp_1211_2109.spec.fits; tables S2;S3
+LBDG-0287,34.353256,-5.112267,5.0778,spec,UDS,0,NIRSpec/PRISM,DJA rubies-uds23-v4_prism-clear_4233_166271.spec.fits; tables S2;S3
+LBDG-0290,189.242848,62.136757,5.2733,spec,GOODS-N,0,NIRSpec/grating,DJA goodsn-wide2-v4_g395h-f290lp_1211_365.spec.fits; tables S2
+LBDG-0298,53.204009,-27.772115,7.2628,spec,GOODS-S,1,NIRSpec/PRISM,"DJA jades-gds-wide2-v4_prism-clear_1180_b197.spec.fits; tables S2; published LRD (marginal broad line), LBDG catalogue name"
+LBDG-0301,34.478257,-5.286832,7.2094,spec,UDS,1,NIRSpec/grating,"DJA rubies-uds33-v4_g395m-f290lp_4233_822719.spec.fits; tables S2;S3; published LRD (marginal broad line), LBDG catalogue name"
+LBDG-0309,214.921607,52.867713,5.7367,spec,EGS,0,NIRSpec/PRISM,DJA ceers-v4_prism-clear_1345_80671.spec.fits; tables S2;S3
+LBDG-0315,53.171032,-27.824792,5.2517,spec,GOODS-S,0,NIRSpec/grating,DJA jades-gds05-v4_g395h-f290lp_1286_195134.spec.fits; tables S2
+LBDG-0328,53.172933,-27.797670,7.4798,spec,GOODS-S,0,NIRSpec/grating,DJA jades-gds-wide2-v4_g395m-f290lp_1180_b56.spec.fits; tables S2
+LRDG-0003,189.151966,62.259635,6.7612,spec,GOODS-N,1,NIRSpec/grating,DJA jades-gdn2-v4_g395m-f290lp_1181_954.spec.fits; tables S1;S14;S3;S9; also listed as LRDZ J123636.47+621534.7 (z=6.7606)
+LRDG-0010,214.892248,52.877410,6.6885,spec,EGS,1,NIRSpec/grating,DJA rubies-egs63-v4_g395m-f290lp_4233_49140.spec.fits; tables S1;S14;S3;S8;S8b;S9; also listed as LRDZ J141934.13+525238.6 (z=6.6904)
+LRDG-0014,101.933406,70.198268,4.5253,spec,MACS,1,NIRSpec/PRISM,DJA macsj0647-v4_prism-clear_1433_1045.spec.fits; tables S14
+LRDG-0016,3.584759,-30.343628,4.4673,spec,Abell2744,1,NIRSpec/PRISM,DJA uncover-62-v4_prism-clear_2561_58453.spec.fits; tables S14
+LRDG-0017,3.550838,-30.406598,5.0579,spec,Abell2744,1,NIRSpec/PRISM,DJA uncover-61-v4_prism-clear_2561_21547.spec.fits; tables S14
+LRDG-0020,215.022071,52.920786,4.5434,spec,EGS,1,NIRSpec/grating,DJA rubies-egs52-v4_g395m-f290lp_4233_29489.spec.fits; tables S1;S14;S9; also listed as LRDZ J142005.29+525514.8 (z=4.5436)
+LRDG-0024,34.471129,-5.190433,5.5084,spec,UDS,1,NIRSpec/PRISM,DJA capers-udsp1-v4_prism-clear_6368_23419.spec.fits; tables S1;S14;S3; also listed as LRDZ J021753.06-051125.6 (z=5.516)
+LRDG-0025,268.541896,65.138809,4.4221,spec,NEP,1,NIRSpec/PRISM,DJA nexus-obs5-v4_prism-clear_5105_2314.spec.fits; tables S14
+LRDG-0029,53.088975,-27.738197,4.8116,spec,GOODS-S,1,NIRSpec/PRISM,DJA jades-gds-w09-v4_prism-clear_1212_2993.spec.fits; tables S14
+LRDG-0039,3.530009,-30.358013,4.9685,spec,Abell2744,1,NIRSpec/PRISM,DJA uncover-v4_prism-clear_2561_38108.spec.fits; tables S14
+LRDG-0042,3.619201,-30.423270,5.8352,spec,Abell2744,1,NIRSpec/PRISM,DJA uncover-v4_prism-clear_2561_4286.spec.fits; tables S14
+LRDG-0043,268.522548,65.262645,4.521,spec,NEP,1,NIRSpec/PRISM,DJA nexus-obs3-v4_prism-clear_5105_23192.spec.fits; tables S14
+LRDG-0048,189.197396,62.177233,4.1327,spec,GOODS-N,1,NIRSpec/grating,DJA jades-gdn09-v4_g395m-f290lp_1181_73488.spec.fits; tables S1;S14;S3;S9; also listed as LRDZ J123647.37+621038.0 (z=4.1327)
+LRDG-0052,214.924147,52.849049,4.2246,spec,EGS,1,NIRSpec/grating,DJA rubies-egs63-v4_g395m-f290lp_4233_28812.spec.fits; tables S14;S8b;S9; also listed as LRDZ J141941.79+525056.5 (z=4.2247)
+LRDG-0054,214.795368,52.788847,5.2772,spec,EGS,1,NIRSpec/grating,DJA rubies-egs53-v4_g395m-f290lp_4233_42046.spec.fits; tables S1;S14;S3;S8;S8b;S9; also listed as LRDZ J141910.88+524719.8 (z=5.2782)
+LRDG-0057,34.270712,-5.217671,4.6867,spec,UDS,1,NIRSpec/grating,DJA gto-wide-uds14-v4_g395h-f290lp_1215_4446.spec.fits; tables S14;S9
+LRDG-0064,214.886792,52.855381,4.9522,spec,EGS,1,NIRSpec/grating,DJA egs-nelsonx-v4_g395m-f290lp_4106_51623.spec.fits; tables S1;S14;S3;S9; also listed as LRDZ J141932.83+525119.3 (z=4.952)
+LRDG-0068,214.983027,52.955968,6.9843,spec,EGS,1,NIRSpec/grating,DJA rubies-egs61-v4_g395m-f290lp_4233_55604.spec.fits; tables S1;S3;S8;S8b;S9; also listed as LRDZ J141955.92+525721.6 (z=6.9856)
+LRDG-0073,214.892479,52.856891,6.7279,spec,EGS,1,NIRSpec/grating,DJA egs-nelsonx-v4_g395m-f290lp_4106_47962.spec.fits; tables S1;S14;S3;S8b;S9; also listed as LRDZ J141934.19+525124.8 (z=6.7276)
+LRDG-0075,34.223757,-5.260245,4.1291,spec,UDS,1,NIRSpec/grating,DJA rubies-uds1-v4_g395m-f290lp_4233_31747.spec.fits; tables S14;S9
+LRDG-0077,34.213813,-5.087050,4.7145,spec,UDS,1,NIRSpec/grating,DJA rubies-uds21-v4_g395m-f290lp_4233_182791.spec.fits; tables S1;S14;S3;S8;S8b;S9; also listed as LRDZ J021651.31-050513.3 (z=4.7144)
+LRDG-0081,3.620607,-30.399951,6.3468,spec,Abell2744,1,NIRSpec/PRISM,DJA uncover-61-v4_prism-clear_2561_24968.spec.fits; tables S14
+LRDG-0084,34.555008,-5.209438,4.6131,spec,UDS,1,NIRSpec/PRISM,DJA gto-wide-uds10-v4_prism-clear_1215_4470.spec.fits; tables S14
+LRDG-0087,214.797537,52.818746,6.6216,spec,EGS,1,NIRSpec/PRISM,DJA capers-egs53-v4_prism-clear_6368_10108.spec.fits; tables S1;S14;S3; also listed as LRDZ J141911.40+524907.5 (z=6.6231)
+LRDG-0090,214.899699,52.812840,5.0019,spec,EGS,1,NIRSpec/PRISM,DJA capers-egs61-v4_prism-clear_6368_23961.spec.fits; tables S14
+LRDG-0091,214.880185,52.812566,5.2832,spec,EGS,1,NIRSpec/PRISM,DJA capers-egs61-v4_prism-clear_6368_20952.spec.fits; tables S14
+LRDG-0099,189.269778,62.194208,4.4486,spec,GOODS-N,1,NIRSpec/grating,DJA jades-gdn09-v4_g395m-f290lp_1181_53757.spec.fits; tables S14;S9
+LRDG-0102,214.929524,52.887919,7.1522,spec,EGS,1,NIRSpec/grating,DJA rubies-egs63-v4_g395m-f290lp_4233_42803.spec.fits; tables S1;S3;S9; also listed as LRDZ J141943.08+525316.4 (z=7.1498)
+LRDG-0104,268.568557,65.174343,5.8694,spec,NEP,1,NIRSpec/PRISM,DJA nexus-obs5-v4_prism-clear_5105_7712.spec.fits; tables S14
+LRDG-0106,34.268908,-5.176722,4.1489,spec,UDS,1,NIRSpec/grating,DJA rubies-uds22-v4_g395m-f290lp_4233_119957.spec.fits; tables S14;S9
+LRDG-0110,34.264602,-5.232586,5.6718,spec,UDS,1,NIRSpec/grating,DJA rubies-uds3-v4_g395m-f290lp_4233_47509.spec.fits; tables S1;S14;S3;S9; also listed as LRDZ J021703.50-051357.2 (z=5.6724)
+LRDG-0113,214.925759,52.945662,5.0884,spec,EGS,1,NIRSpec/PRISM,DJA ceers-ddt-v4_prism-clear_2750_1768.spec.fits; tables S14
+LRDG-0115,34.368951,-5.103941,5.581,spec,UDS,1,NIRSpec/grating,DJA rubies-uds23-v4_g395m-f290lp_4233_172350.spec.fits; tables S1;S14;S3;S9; also listed as LRDZ J021728.54-050614.2 (z=5.5783)
+LRDG-0116,268.520327,65.246479,4.8274,spec,NEP,1,NIRSpec/PRISM,DJA nexus-obs5-v4_prism-clear_5105_17341.spec.fits; tables S14
+LRDG-0117,215.961216,24.058024,5.7747,spec,MACS,1,NIRSpec/PRISM,DJA macs1423-v4_prism-clear_1208_4103248.spec.fits; tables S14
+LRDG-0129,64.056234,-24.113539,5.0008,spec,MACS,1,NIRSpec/grating,DJA macs0416-nakajima-v4_g395m-f290lp_4750_60009.spec.fits; tables S1;S14;S3;S8b;S9; also listed as LRDZ J041613.49-240648.7 (z=4.9987)
+LRDG-0131,215.137081,52.988554,5.2858,spec,EGS,1,NIRSpec/grating,DJA rubies-egs51-v4_g395m-f290lp_4233_926125.spec.fits; tables S1;S14;S3;S9; also listed as LRDZ J142032.89+525918.8 (z=5.285)
+LRDG-0133,53.048455,-27.815141,5.2363,spec,GOODS-S,1,NIRSpec/PRISM,DJA gds-barrufet-s67-v4_prism-clear_2198_12577.spec.fits; tables S14
+LRDG-0141,268.404044,65.212115,4.0545,spec,NEP,1,NIRSpec/PRISM,DJA nexus-obs3-v4_prism-clear_5105_33289.spec.fits; tables S14
+LRDG-0142,34.228881,-5.154073,6.6317,spec,UDS,1,NIRSpec/PRISM,DJA mom-uds02-v4_prism-clear_5224_136569.spec.fits; tables S14
+LRDG-0158,268.428339,65.173502,5.8674,spec,NEP,1,NIRSpec/PRISM,DJA nexus-obs3-v4_prism-clear_5105_12143.spec.fits; tables S14
+LRDG-0165,34.261900,-5.105205,5.2822,spec,UDS,1,NIRSpec/PRISM,DJA rubies-uds21-v4_prism-clear_4233_970351.spec.fits; tables S1;S14;S3; also listed as LRDZ J021702.85-050618.7 (z=5.291)
+LRDG-0179,34.453355,-5.270717,5.4399,spec,UDS,1,NIRSpec/grating,DJA rubies-uds33-v4_g395m-f290lp_4233_29813.spec.fits; tables S1;S14;S3;S9; also listed as LRDZ J021748.80-051614.5 (z=5.4402)
+LRDG-0184,214.809142,52.868484,5.6225,spec,EGS,1,NIRSpec/grating,DJA ceers-v4_g395m-f290lp_1345_746.spec.fits; tables S1;S14;S3;S9; also listed as LRDZ J141914.19+525206.5 (z=5.6237)
+LRDG-0214,189.179742,62.224629,5.5948,spec,GOODS-N,1,NIRSpec/grating,DJA jades-gdn11-v4_g395m-f290lp_1181_1093.spec.fits; tables S1;S14;S3;S9; also listed as LRDZ J123643.13+621328.6 (z=5.5946)
+LRDG-0227,34.228526,-5.101526,6.5908,spec,UDS,1,NIRSpec/PRISM,DJA rubies-uds21-v4_prism-clear_4233_967770.spec.fits; tables S1;S14; also listed as LRDZ J021654.84-050605.4 (z=6.5872)
+LRDG-0552,34.334603,-5.110269,4.1159,spec,UDS,1,NIRSpec/PRISM,DJA rubies-uds23-v4_prism-clear_4233_167741.spec.fits; tables S14
+LRDG-0555,322.416334,0.098129,4.2949,spec,RXJ2129,1,NIRSpec/PRISM,DJA rxj2129-ddt-v4_prism-clear_2767_11024.spec.fits; tables S14
+LRDG-0557,34.331644,-5.260593,4.3682,spec,UDS,1,NIRSpec/grating,DJA rubies-uds43-v4_g395m-f290lp_4233_35974.spec.fits; tables S9
+LRDG-0562,189.220588,62.263675,4.4097,spec,GOODS-N,1,NIRSpec/grating,DJA jades-gdn11-v4_g235m-f170lp_1181_11836.spec.fits; tables S1;S14;S3;S9; also listed as LRDZ J123652.94+621549.2 (z=4.4095)
+LRDG-0563,150.102626,2.249597,4.4204,spec,COSMOS,1,NIRSpec/PRISM,DJA capers-cos07-v4_prism-clear_6368_43711.spec.fits; tables S14
+LRDG-0569,215.240652,53.036041,4.4774,spec,EGS,1,NIRSpec/grating,DJA ceers-v4_g395m-f290lp_1345_1244.spec.fits; tables S14;S9
+LRDG-0581,53.113922,-27.806202,4.5487,spec,GOODS-S,1,NIRSpec/grating,DJA gds-udeep-v4_g395m-f290lp_3215_200679.spec.fits; tables S1;S14;S3;S8b;S9; also listed as NEW-0011 (z=4.5463)
+LRDG-0591,53.132843,-27.801854,4.6479,spec,GOODS-S,1,NIRSpec/grating,DJA gds-deep-v4_g395m-f290lp_1210_9515.spec.fits; tables S1;S14;S3;S8;S8b;S9; also listed as LRDZ J033231.88-274806.6 (z=4.6475)
+LRDG-0593,268.437675,65.167488,4.6501,spec,NEP,1,NIRSpec/PRISM,DJA nexus-obs5-v4_prism-clear_5105_6281.spec.fits; tables S14
+LRDG-0594,34.401816,-5.250166,4.71,spec,UDS,1,NIRSpec/grating,DJA rubies-uds41-v4_g395m-f290lp_4233_42658.spec.fits; tables S1;S3;S8;S8b;S9; also listed as LRDZ J021736.43-051500.6 (z=4.7098)
+LRDG-0608,53.135864,-27.871645,4.8214,spec,GOODS-S,1,NIRSpec/grating,DJA jades-gds02-v4_g395m-f290lp_1286_38562.spec.fits; tables S1;S3;S8;S8b;S9; also listed as LRDZ J033232.60-275217.9 (z=4.821)
+LRDG-0615,137.714327,-4.221305,4.9093,spec,J0910,1,NIRSpec/grating,DJA j0910-wang-v4_g395m-f290lp_2028_14324.spec.fits; tables S1;S14;S3;S9; also listed as LRDZ J091051.43-041316.6 (z=4.9099)
+LRDG-0632,189.229137,62.146190,5.0398,spec,GOODS-N,1,NIRSpec/grating,DJA jades-gdn198-v4_g395h-f290lp_1181_68797.spec.fits; tables S1;S14;S3;S8;S8b;S9; also listed as LRDZ J123654.99+620846.2 (z=5.0409)
+LRDG-0639,53.097528,-27.901260,5.0769,spec,GOODS-S,1,NIRSpec/grating,DJA jades-gds06-v4_g395h-f290lp_1286_159717.spec.fits; tables S1;S14;S3;S8;S8b;S9; also listed as LRDZ J033223.40-275404.5 (z=5.0773)
+LRDG-0648,34.424311,-5.136491,5.1472,spec,UDS,1,NIRSpec/grating,DJA rubies-uds31-v4_g395m-f290lp_4233_149298.spec.fits; tables S1;S14;S3;S9; also listed as LRDZ J021741.83-050811.3 (z=5.1475)
+LRDG-0654,189.199812,62.161474,5.18,spec,GOODS-N,1,NIRSpec/grating,DJA gdn-pah123-v4_g395m-f290lp_2674_14.spec.fits; tables S9
+LRDG-0671,214.823452,52.830281,5.2394,spec,EGS,1,NIRSpec/grating,DJA rubies-egs53-v4_g395m-f290lp_4233_50052.spec.fits; tables S1;S3;S8;S8b;S9; also listed as LRDZ J141917.62+524949.0 (z=5.2394)
+LRDG-0673,34.389359,-5.279092,5.2571,spec,UDS,1,NIRSpec/grating,DJA rubies-uds41-v4_g395m-f290lp_4233_24447.spec.fits; tables S1;S3;S9; also listed as LRDZ J021733.44-051644.7 (z=5.2573)
+LRDG-0683,214.923373,52.925593,5.2871,spec,EGS,1,NIRSpec/grating,DJA rubies-egs61-v4_g395m-f290lp_4233_60935.spec.fits; tables S1;S14;S3;S9; also listed as LRDZ J141941.61+525532.1 (z=5.2863)
+LRDG-0690,53.138593,-27.790253,5.482,spec,GOODS-S,1,NIRSpec/grating,DJA jades-gds05-v4_g395m-f290lp_1286_204851.spec.fits; tables S1;S14;S3;S8;S8b;S9; also listed as LRDZ J033233.26-274724.9 (z=5.4821)
+LRDG-0693,34.311488,-5.290996,5.5002,spec,UDS,1,NIRSpec/grating,DJA rubies-uds43-v4_g395m-f290lp_4233_17604.spec.fits; tables S1;S3;S9; also listed as LRDZ J021714.75-051727.5 (z=5.4998)
+LRDG-0708,214.990977,52.916524,5.6814,spec,EGS,1,NIRSpec/grating,DJA rubies-egs52-v4_g395m-f290lp_4233_37124.spec.fits; tables S14;S9
+LRDG-0710,34.296002,-5.149895,5.6831,spec,UDS,1,NIRSpec/grating,DJA rubies-uds22-v4_g395m-f290lp_4233_139709.spec.fits; tables S1;S14;S3;S9; also listed as LRDZ J021711.04-050859.6 (z=5.6828)
+LRDG-0713,3.542813,-30.380646,5.7957,spec,Abell2744,1,NIRSpec/PRISM,DJA uncover-v4_prism-clear_2561_23608.spec.fits; tables S14
+LRDG-0719,189.270676,62.148418,5.8699,spec,GOODS-N,1,NIRSpec/grating,DJA jades-gdn-v4_g395m-f290lp_1181_38147.spec.fits; tables S1;S3;S8;S8b;S9; also listed as LRDZ J123704.96+620854.2 (z=5.869)
+LRDG-0729,53.126535,-27.818092,5.9192,spec,GOODS-S,1,NIRSpec/grating,DJA gds-deep-v4_g395m-f290lp_1210_13704.spec.fits; tables S1;S14;S3;S8b;S9; also listed as LRDZ J033230.36-274905.1 (z=5.919)
+LRDG-0739,150.161029,2.465804,5.9274,spec,COSMOS,1,NIRSpec/PRISM,DJA capers-cos19-v4_prism-clear_6368_4771.spec.fits; tables S14
+LRDG-0747,34.205808,-5.100500,6.0389,spec,UDS,1,NIRSpec/grating,DJA rubies-uds21-v4_g395m-f290lp_4233_174752.spec.fits; tables S1;S3;S9; also listed as LRDZ J021649.39-050601.7 (z=6.039)
+LRDG-0760,34.345003,-5.260115,6.4664,spec,UDS,1,NIRSpec/PRISM,DJA rubies-uds42-v4_prism-clear_4233_36171.spec.fits; tables S1;S14; also listed as LRDZ J021722.80-051536.4 (z=6.4496)
+LRDG-0769,189.091451,62.228104,6.6722,spec,GOODS-N,1,NIRSpec/PRISM,DJA jades-gdn2-v4_prism-clear_1181_38509.spec.fits; tables S1;S14;S3; also listed as LRDZ J123621.95+621341.1 (z=6.6791)
+LRDG-0770,3.533996,-30.353308,6.7725,spec,Abell2744,1,NIRSpec/PRISM,DJA uncover-v4_prism-clear_2561_41225.spec.fits; tables S14
+LRDG-0772,34.376139,-5.310366,6.7754,spec,UDS,1,NIRSpec/grating,DJA rubies-uds42-v4_g395m-f290lp_4233_807469.spec.fits; tables S1;S14;S3;S9; also listed as LRDZ J021730.27-051837.3 (z=6.7776)
+LRDG-0783,215.075054,52.943828,6.9448,spec,EGS,1,NIRSpec/grating,DJA rubies-egs51-v4_g395m-f290lp_4233_925921.spec.fits; tables S1;S14;S3;S9; also listed as LRDZ J142018.01+525637.7 (z=6.9455)
+LRDZ J021659.47-050907.1,34.247828,-5.151996,7.098,spec,UDS,1,NIRSpec/PRISM,DJA mom-uds02-v4_prism-clear_5224_920396.spec.fits; tables S1;S3
+LRDZ J021724.60-051719.3,34.352530,-5.288720,7.0755,spec,UDS,1,NIRSpec/PRISM,DJA rubies-uds42-v4_prism-clear_4233_19112.spec.fits; tables S1;S3
+LRDZ J021729.36-050657.2,34.372371,-5.115913,7.2115,spec,UDS,1,NIRSpec/PRISM,DJA rubies-uds31-v4_prism-clear_4233_981721.spec.fits; tables S1;S3
+LRDZ J021735.39-050806.4,34.397484,-5.135116,7.7618,spec,UDS,1,NIRSpec/PRISM,DJA mom-uds01-v4_prism-clear_5224_150135.spec.fits; tables S1
+LRDZ J100025.65+022136.1,150.106900,2.360046,7.0018,spec,COSMOS,1,NIRSpec/PRISM,DJA cosmos-transients-v4_prism-clear_6585_61234.spec.fits; tables S1;S3
+LRDZ J123640.32+621301.2,189.168016,62.217013,5.8789,spec,GOODS-N,1,NIRSpec/PRISM,DJA jades-gdn10-v4_prism-clear_1181_61888.spec.fits; tables S1;S3
+LRDZ J141924.08+524729.4,214.850374,52.791504,5.6863,spec,EGS,1,NIRSpec/PRISM,DJA capers-egs55-v4_prism-clear_6368_53828.spec.fits; tables S1;S3
+LRDZ J141930.27+525250.9,214.876137,52.880826,8.3558,spec,EGS,1,NIRSpec/PRISM,DJA capers-egs49-v4_prism-clear_6368_8752.spec.fits; tables S1;S3
+LRDZ J141956.99+525223.1,214.987487,52.873114,5.233,spec,EGS,1,NIRSpec/PRISM,DJA capers-egs65-v4_prism-clear_6368_24425.spec.fits; tables S1;S3

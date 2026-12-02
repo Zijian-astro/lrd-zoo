@@ -1,0 +1,15 @@
+key: brooks2025
+first_author: Brooks
+authors: "Brooks, M., Simons, R. C., Trump, J. R., et al."
+year: 2025
+title: "Here There Be (Dusty) Monsters: High Redshift AGN are Dustier Than Their Hosts"
+journal: "ApJ, 986, 177"
+arxiv: "2410.07340"
+selection: compilation
+sample_is_lrd: false
+tags: [nirspec]
+fields: [EGS, GOODS-N, UDS]
+n_objects: 29
+source_url: "https://arxiv.org/e-print/2410.07340"
+source_note: "arXiv LaTeX source (main.tex), Table 'BL AGN Sample': Name, R.A., DEC (deg), z_spec for 29 broad-line AGN. The asterisk on RUBIES-EGS-50052 (same source as CEERS-02782 of Harikane+23) is moved to the notes. Converted with ingest.py."
+notes: "Broad-line AGN at z~4-7 from CEERS, JADES and RUBIES NIRSpec spectra, collected from earlier papers; narrow vs broad Balmer decrements. No LRD classification, so lrd is left empty."

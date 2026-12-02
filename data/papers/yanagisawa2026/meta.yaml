@@ -1,0 +1,14 @@
+key: yanagisawa2026
+first_author: Yanagisawa
+authors: "Yanagisawa, H., Ouchi, M., Kiyota, T., Kageura, Y., et al."
+year: 2026
+title: "ATLAS. I. A Scaling Relation of LRDs between Broad Halpha and Bolometric Luminosities: Enhanced Broad Halpha Emission Relative to Local AGNs"
+arxiv: "2606.09726"
+selection: spectroscopic
+sample_is_lrd: false
+tags: [nirspec]
+fields: [EGS, UDS, GOODS-N, GOODS-S, Abell2744, J1148]
+n_objects: 60
+source_url: "https://arxiv.org/e-print/2606.09726"
+source_note: "arXiv LaTeX source: sample_table_lrd.tex (37 LRDs, lrd=1) and sample_table_nonlrd.tex (23 broad-line non-LRDs, lrd=0); ID, program, sexagesimal RA/Dec (converted with astropy), z_spec. All rows are broad-line sources (broad_line=1). One LRD printed as a bare number (159717) is written JADES-GS-159717. Converted with ingest.py."
+notes: "Broad Halpha vs bolometric luminosity of NIRSpec broad-line sources at z=3-7 from public programs (JADES, RUBIES, CEERS, GO-4106, GO-5664, BlackTHUNDER); LRDs and non-LRDs separated by compactness and continuum shape."

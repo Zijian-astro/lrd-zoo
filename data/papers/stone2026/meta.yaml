@@ -1,0 +1,14 @@
+key: stone2026
+first_author: Stone
+authors: "Stone, Z., Shen, Y., Zhuang, M.-Y., Li, J., et al."
+year: 2026
+title: "NEXUS: Spectral Variability of Little Red Dots and Blue Active Galactic Nuclei at 2 < z < 6"
+arxiv: "2608.01647"
+selection: spectroscopic
+sample_is_lrd: false
+tags: [nirspec, variability]
+fields: [NEP]
+n_objects: 32
+source_url: "https://arxiv.org/e-print/2608.01647"
+source_note: "arXiv LaTeX source, Table1.txt ('Properties of the BLAGN/LRD Sample'): NEXUS EDR name, DR1 ID, R.A., Decl., z; 17 rows in the LRD block (lrd=1) and 15 in the BLAGN block (lrd=0), all broad-line AGN. Bold names (objects in the Halpha variability analysis), the max |dF_Ha| amplitude and the table notes are kept in the row notes; no variable flag is set. Converted with ingest.py."
+notes: "Multi-epoch NIRSpec MSA spectroscopy of NEXUS broad-line AGN in the NEP field; tests Halpha flux variability of LRDs against blue AGN. Most objects are already in the zoo through Zhuang+26 / Pan+26."

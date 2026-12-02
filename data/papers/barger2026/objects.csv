@@ -1,0 +1,63 @@
+id,ra,dec,z,z_type,field,lrd,notes
+DD0,3.6326168,-30.436611,2.686,phot,Abell2744,,primary; pair offset 0.118 arcsec; FWHM 0.079 arcsec
+DD1,3.6325788,-30.436666,,,Abell2744,,companion of DD0; FWHM 0.188 arcsec
+DD2,3.5803041,-30.424389,4.013,spec,Abell2744,,primary; pair offset 0.178 arcsec; FWHM 0.073 arcsec; previously identified BLAGN
+DD3,3.5802500,-30.424389,,,Abell2744,,companion of DD2; FWHM 0.169 arcsec
+DD4,3.5771418,-30.422527,4.583,spec,Abell2744,,primary; pair offset 0.127 arcsec; FWHM 0.083 arcsec; previously identified BLAGN
+DD5,3.5771585,-30.422556,,,Abell2744,,companion of DD4; FWHM 0.115 arcsec
+DD6,3.6081877,-30.422001,5.015,spec,Abell2744,,primary; pair offset 0.133 arcsec; FWHM 0.070 arcsec
+DD7,3.6082001,-30.421972,,,Abell2744,,companion of DD6; FWHM 0.073 arcsec
+DD8,3.5537708,-30.410110,7.235,phot,Abell2744,,primary; pair offset 0.081 arcsec; FWHM 0.075 arcsec
+DD9,3.5537875,-30.410110,,,Abell2744,,companion of DD8; FWHM 0.068 arcsec
+DD10,3.5789330,-30.408138,2.347,phot,Abell2744,,primary; pair offset 0.077 arcsec; FWHM 0.065 arcsec
+DD11,3.5789042,-30.408138,,,Abell2744,,companion of DD10; FWHM 0.103 arcsec
+DD12,3.5775459,-30.407444,3.650,phot,Abell2744,,primary; pair offset 0.068 arcsec; FWHM 0.072 arcsec
+DD13,3.5775540,-30.407473,,,Abell2744,,companion of DD12; FWHM 0.150 arcsec
+DD14,3.5567081,-30.408167,2.414,spec,Abell2744,1,primary; pair offset 0.211 arcsec; FWHM 0.068 arcsec; previously identified LRD; v-shaped
+DD15,3.5567374,-30.408138,,,Abell2744,,companion of DD14; FWHM 0.069 arcsec
+DD16,3.5677586,-30.407278,3.982,spec,Abell2744,1,primary; pair offset 0.165 arcsec; FWHM 0.076 arcsec; previously identified LRD; v-shaped
+DD17,3.5677626,-30.407251,,,Abell2744,,companion of DD16; FWHM 0.075 arcsec
+DD18,3.5508418,-30.406584,5.050,spec,Abell2744,1,primary; pair offset 0.184 arcsec; FWHM 0.070 arcsec; previously identified LRD; v-shaped
+DD19,3.5507791,-30.406610,,,Abell2744,,companion of DD18; FWHM 0.184 arcsec
+DD20,3.6125040,-30.400583,6.585,spec,Abell2744,1,primary; pair offset 0.152 arcsec; FWHM 0.083 arcsec; previously identified LRD; v-shaped
+DD21,3.6125374,-30.400555,,,Abell2744,,companion of DD20; FWHM 0.083 arcsec
+DD22,3.6206081,-30.399944,6.340,spec,Abell2744,1,primary; pair offset 0.087 arcsec; FWHM 0.076 arcsec; previously identified LRD; v-shaped
+DD23,3.6206207,-30.399971,,,Abell2744,,companion of DD22; FWHM 0.095 arcsec
+DD24,3.5330207,-30.386862,2.060,phot,Abell2744,,primary; pair offset 0.186 arcsec; FWHM 0.112 arcsec
+DD25,3.5329959,-30.386889,,,Abell2744,,companion of DD24; FWHM 0.177 arcsec
+DD26,3.6236458,-30.384249,5.651,spec,Abell2744,,primary; pair offset 0.263 arcsec; FWHM 0.091 arcsec
+DD27,3.6236210,-30.384306,,,Abell2744,,companion of DD26; FWHM 0.077 arcsec
+DD28,3.6138084,-30.382999,5.148,phot,Abell2744,,primary; pair offset 0.251 arcsec; FWHM 0.082 arcsec
+DD29,3.6138418,-30.382917,,,Abell2744,,companion of DD28; FWHM 0.115 arcsec
+DD30,3.5967584,-30.382557,3.208,phot,Abell2744,1,primary; pair offset 0.181 arcsec; FWHM 0.082 arcsec; v-shaped
+DD31,3.5967040,-30.382557,,,Abell2744,,companion of DD30; FWHM 0.125 arcsec
+DD32,3.6179543,-30.381834,1.318,phot,Abell2744,,primary; pair offset 0.065 arcsec; FWHM 0.069 arcsec
+DD33,3.6179709,-30.381805,,,Abell2744,,companion of DD32; FWHM 0.125 arcsec
+DD34,3.5428374,-30.380638,5.800,spec,Abell2744,1,primary; pair offset 0.149 arcsec; FWHM 0.065 arcsec; previously identified LRD; v-shaped
+DD35,3.5427957,-30.380638,,,Abell2744,,companion of DD34; FWHM 0.161 arcsec
+DD36,3.6045001,-30.380445,7.877,spec,Abell2744,1,primary; pair offset 0.242 arcsec; FWHM 0.096 arcsec; v-shaped
+DD37,3.6045625,-30.380388,,,Abell2744,,companion of DD36; FWHM 0.137 arcsec
+DD38,3.5328708,-30.379862,6.203,spec,Abell2744,,primary; pair offset 0.226 arcsec; FWHM 0.097 arcsec
+DD39,3.5328500,-30.379917,,,Abell2744,,companion of DD38; FWHM 0.070 arcsec
+DD40,3.6291165,-30.378445,3.209,phot,Abell2744,,primary; pair offset 0.122 arcsec; FWHM 0.070 arcsec
+DD41,3.6291039,-30.378416,,,Abell2744,,companion of DD40; FWHM 0.146 arcsec
+DD42,3.5143626,-30.377140,1.759,phot,Abell2744,,primary; pair offset 0.228 arcsec; FWHM 0.149 arcsec
+DD43,3.5142877,-30.377167,,,Abell2744,,companion of DD42; FWHM 0.139 arcsec
+DD44,3.5337749,-30.376446,1.566,phot,Abell2744,,primary; pair offset 0.100 arcsec; FWHM 0.069 arcsec
+DD45,3.5337584,-30.376446,,,Abell2744,,companion of DD44; FWHM 0.139 arcsec
+DD46,3.5838125,-30.374500,5.164,phot,Abell2744,,primary; pair offset 0.149 arcsec; FWHM 0.112 arcsec
+DD47,3.5838542,-30.374527,,,Abell2744,,companion of DD46; FWHM 0.091 arcsec
+DD48,3.5194333,-30.375139,3.018,phot,Abell2744,1,primary; pair offset 0.080 arcsec; FWHM 0.071 arcsec; v-shaped
+DD49,3.5194249,-30.375168,,,Abell2744,,companion of DD48; FWHM 0.080 arcsec
+DD50,3.5696080,-30.373247,7.040,spec,Abell2744,1,primary; pair offset 0.110 arcsec; FWHM 0.086 arcsec; previously identified LRD; v-shaped
+DD51,3.5695920,-30.373220,,,Abell2744,,companion of DD50; FWHM 0.127 arcsec
+DD52,3.5190916,-30.371307,3.142,phot,Abell2744,,primary; pair offset 0.082 arcsec; FWHM 0.103 arcsec
+DD53,3.5190876,-30.371279,,,Abell2744,,companion of DD52; FWHM 0.092 arcsec
+DD54,3.5790000,-30.362583,6.260,spec,Abell2744,1,primary; pair offset 0.091 arcsec; FWHM 0.108 arcsec; previously identified LRD; v-shaped
+DD55,3.5789750,-30.362583,,,Abell2744,,companion of DD54; FWHM 0.093 arcsec
+DD56,3.5299833,-30.358112,4.963,spec,Abell2744,1,primary; pair offset 0.057 arcsec; FWHM 0.071 arcsec; previously identified LRD; v-shaped
+DD57,3.5299666,-30.358112,,,Abell2744,,companion of DD56; FWHM 0.108 arcsec
+DD58,3.5339832,-30.353306,6.760,spec,Abell2744,1,primary; pair offset 0.172 arcsec; FWHM 0.140 arcsec; previously identified LRD; v-shaped
+DD59,3.5340335,-30.353277,,,Abell2744,,companion of DD58; FWHM 0.115 arcsec
+DD60,3.6102083,-30.421000,4.144,phot,Abell2744,1,primary; pair offset 0.158 arcsec; FWHM 0.082 arcsec; previously identified LRD; v-shaped
+DD61,3.6101875,-30.421028,,,Abell2744,,companion of DD60; FWHM 0.137 arcsec

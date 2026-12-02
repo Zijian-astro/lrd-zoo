@@ -1,0 +1,14 @@
+key: gupta2026
+first_author: Gupta
+authors: "Gupta, A. R., Taylor, A. J., Curtis-Lake, E., Silcock, M., et al."
+year: 2026
+title: "A Rapid Evolution in the Observed Mbh/M* Relation at z > 3 Revealed via Spectro-photometric SED-Modeling"
+arxiv: "2605.30414"
+selection: spectroscopic
+sample_is_lrd: false
+tags: [nirspec]
+fields: [EGS, UDS, GOODS-N, GOODS-S, COSMOS]
+n_objects: 34
+source_url: "https://arxiv.org/e-print/2605.30414"
+source_note: "arXiv LaTeX source (z-overmassive-agn.tex): 'BL AGN sample information' (29 broad-line AGN from the Taylor+25 selection with PRISM spectra: Source ID, R.A., Decl., z, LRD flag) and 'Source information for the literature BL AGN sample' (5 comparison objects from Akins+25 and Arevalo-Gonzalez+26, reference in the notes). lrd from each table's LRD column. The same tables are on Zenodo (record 20419666). Converted with ingest.py."
+notes: "Spectro-photometric BEAGLE fits (with AGN components) of broad-line AGN at z>3 to measure M_BH/M*. Broad lines come from the parent selection (Taylor+25), so broad_line is left empty."
