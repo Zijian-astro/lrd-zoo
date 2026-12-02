@@ -6,7 +6,7 @@ Raw file (in the directory given as argv[1]):
         blocks: GOODS-S from J25 (14), GOODS-N from M25 (9), the two GOODS-N LRDs of Xiao+25 (bib key Meng25, 2),
         GOODS-N from Zhang, J.+25 (12) and GOODS-N from J25 (13).
 J25 = Juodzbalis+25 (arXiv:2504.03551, juodzbalis2026 here), M25 = Maiolino+25 "JWST meets Chandra" (MNRAS 538, 1921),
-Zhang25 = Zhang, J.+25 (arXiv:2505.02895, zhang2026b here), Meng25 = Xiao, M.+25 (arXiv:2503.01945).
+Zhang25 = Zhang, J.+25 (arXiv:2505.02895, zhang2026c here), Meng25 = Xiao, M.+25 (arXiv:2503.01945).
 The Type 2 (narrow-line) table Tab_phy_prop_type2 is not ingested.
 lrd=1 only for the two rows the table names LRD1 and LRD2; the paper gives no LRD classification for the others.
 All 50 are individually undetected in X-rays (detected sources were removed, Sect. 2), and their stack is undetected.

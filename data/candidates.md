@@ -20,7 +20,7 @@ Last checked 2026-10-20 (arXiv sources, VizieR, Zenodo, IOP machine-readable tab
 - Maiolino et al. 2025, arXiv:2405.00504 (MNRAS 538, 1921), "JWST meets Chandra": X-ray stacking of known broad-line AGN; no coordinate table (Comastri+26, in the zoo, prints positions for 10 of its GOODS-N objects, GN-z11 included).
 - Mazzolari et al. 2026, arXiv:2412.04224 (A&A 706, A372): radio properties of JWST AGN (compilation); no coordinate table, not on VizieR.
 - Casey et al. 2024, arXiv:2407.05094 (ApJL), "Dust in Little Red Dots"; Hainline et al. 2025, arXiv:2410.00100 (ApJ): both use earlier LRD catalogues and print no object coordinates.
-- Ma, Z. et al. 2026, arXiv:2601.15962 (v2, submitted to ApJ): AGN-host decomposition of 17 broad-Halpha AGN in GOODS-N; tables give JADES IDs only, no coordinates. All 17 are in zhang2026b / lin2026d.
+- Ma, Z. et al. 2026, arXiv:2601.15962 (v2, submitted to ApJ): AGN-host decomposition of 17 broad-Halpha AGN in GOODS-N; tables give JADES IDs only, no coordinates. All 17 are in zhang2026c / lin2026d.
 - Jiang, D. et al. 2026b, arXiv:2610.19320 (v1): environments of 70 AGN at z=1.1-1.5 in COSMOS-3D (37 broad-Paalpha AGN from jiang2026 plus X-ray AGN); no object table.
 - Fiore et al. 2026, arXiv:2606.03667: compiles 49 JWST broad-line AGN at z>3.5 by name only (no coordinates); all from earlier papers.
 - Zucchi et al. 2026 (A&A 707, A52), arXiv:2510.10772: stacks of the 34 JADES Type 1 AGN of Juodžbalis+26 (juodzbalis2026); no object table, no new objects.

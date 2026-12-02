@@ -9,7 +9,7 @@ Raw file (in the directory given as argv[1]):
           tab:vshaped_agn    "The V-shaped SED-selected AGNs in this work" (5 rows): ID, RA, Dec, z_spec, selection,
                              beta_UV, beta_opt.
 Per the captions, z_spec is from the NIRCam grism for every row; broad-line properties of the WFSS rows are from
-Zhang, J. et al. (zhang2026b) and those of the NIRSpec rows from Maiolino+23.
+Zhang, J. et al. (zhang2026c) and those of the NIRSpec rows from Maiolino+23.
 
 Usage: python ingest.py <raw dir>
 """
