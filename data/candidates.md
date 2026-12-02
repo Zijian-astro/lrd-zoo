@@ -3,9 +3,10 @@
 Sample papers found in the October 2026 sweeps that are not in the zoo yet, with what is missing.
 Remove a line when the paper is added (data/papers/<key>/) or when it turns out not to fit.
 Last checked 2026-10-20 (arXiv sources, VizieR, Zenodo, IOP machine-readable tables on content.cld.iop.org).
+The December 2026 triage of the arXiv inbox (419 papers) is in data/triage-2026-12.csv: class (a) papers there have a coordinate table and are waiting to be ingested; class (d) papers are listed below.
 
 ## Have a table, just not done yet
-- Brooks et al. 2025 (ApJ 986, 177), arXiv:2410.07340: 29 broad-line AGN in CEERS/JADES/RUBIES with RA/Dec/z in the LaTeX source. All were published earlier (no new objects) and there are no LRD flags; low priority.
+- Brooks et al. 2025 (ApJ 986, 177), arXiv:2410.07340: 29 broad-line AGN in CEERS/JADES/RUBIES with RA/Dec/z in the LaTeX source. 28 are already in the zoo; one (EGS, 214.84423 +52.78959) is not. No LRD flags; low priority.
 
 ## No public coordinates yet (ask the authors?)
 - Mérida et al. 2026 (A&A 714, A324), arXiv:2606.12355: 99 LRDs. Zenodo 22057251 holds only the appendix PDF (comparison plots, properties of 5 example LRDs); no coordinates or full ID list.
@@ -13,17 +14,23 @@ Last checked 2026-10-20 (arXiv sources, VizieR, Zenodo, IOP machine-readable tab
 - Rinaldi et al. 2026, arXiv:2604.07138: 412 photometric LRDs in JADES (v2 checked; still no table). Not the same paper as Rinaldi+25 (rinaldi2025, in the zoo).
 - Pérez-González et al. 2026, arXiv:2602.20247 (accepted, ApJ): 249 LRDs; the v3 source has no object table, Zenodo 22206191 has stacked spectra only.
 - Carranza-Escudero et al. 2025, arXiv:2506.04004 (ApJL 989, L50): 124 "lonely" LRDs; no table in the v4 source and no machine-readable table found for the journal version.
-- Ji et al. 2026, arXiv:2606.09970: 110 LRDs (Lyα); only a partial table in the source (still v1).
-- Juodžbalis et al. 2026b, arXiv:2607.19057: 47 type-1 AGN with Balmer absorption; table only partly found (still v1).
 - Lin, R. et al. 2025, arXiv:2412.08396 (ApJL 980, L34): local analogues; tables give only truncated J-names (up to 15" off); no journal machine-readable table found.
 - Durodola et al. 2025, arXiv:2406.10329 (ApJ 985, 169): LRD AGN-fraction study; no coordinate table in the source and no machine-readable table found.
 - Maiolino et al. 2025, arXiv:2405.00504 (MNRAS 538, 1921), "JWST meets Chandra": X-ray stacking of known broad-line AGN; no coordinate table (Comastri+26, in the zoo, prints positions for 10 of its GOODS-N objects, GN-z11 included).
 - Mazzolari et al. 2026, arXiv:2412.04224 (A&A 706, A372): radio properties of JWST AGN (compilation); no coordinate table, not on VizieR.
-- Casey et al. 2024, arXiv:2407.05094 (ApJL), "Dust in Little Red Dots"; Hainline et al. 2025, arXiv:2410.00100 (ApJ): both use earlier LRD catalogues and print no object coordinates.
+- Hainline et al. 2025, arXiv:2410.00100 (ApJ): LRD and AGN selection in JADES; prints no object coordinates.
 - Ma, Z. et al. 2026, arXiv:2601.15962 (v2, submitted to ApJ): AGN-host decomposition of 17 broad-Halpha AGN in GOODS-N; tables give JADES IDs only, no coordinates. All 17 are in zhang2026c / lin2026d.
 - Jiang, D. et al. 2026b, arXiv:2610.19320 (v1): environments of 70 AGN at z=1.1-1.5 in COSMOS-3D (37 broad-Paalpha AGN from jiang2026 plus X-ray AGN); no object table.
 - Fiore et al. 2026, arXiv:2606.03667: compiles 49 JWST broad-line AGN at z>3.5 by name only (no coordinates); all from earlier papers.
 - Zucchi et al. 2026 (A&A 707, A52), arXiv:2510.10772: stacks of the 34 JADES Type 1 AGN of Juodžbalis+26 (juodzbalis2026); no object table, no new objects.
+- Guia et al. 2026, arXiv:2611.40984: LRD fraction among Hα emitters in JADES protoclusters at 3<z<6 (grism); objects given by JADES ID only, no coordinates.
+- Zhu, Y. et al. 2026, arXiv:2611.03801: Lyα in 12 compact broad-line emitters in GOODS-N (DIVER); IDs only, no coordinates.
+- Barrufet et al. 2026, arXiv:2608.21522: 89 LRDs and 191 little blue dots from the DAWN JWST Archive; the catalogue is promised on GitHub on publication.
+- Ginolfi et al. 2026, arXiv:2607.22835: unsupervised (UMAP) selection of LRD-like objects; the ranked list is promised on GitHub upon acceptance.
+- Geris et al. 2026, arXiv:2606.21614: 36 LRDs and LBDs in GOODS; JADES IDs only. 35 of its 41 IDs are zoo objects; 6 Dark Horse IDs (GS 13064, 160128, 165902, 175773, 215262, 634042) are not.
+- Withers et al. 2026, arXiv:2606.06585: 17 red galaxies with very strong emission lines (CANUCS, Technicolor, JUMPS); IDs only.
+- Cloonan et al. 2026, arXiv:2603.24700: photometric LRDs in PANORAMIC (UV-optical morphology); no object table.
+- Wang, A. et al. 2026, arXiv:2611.34144: radio emission of 44 low-z LRDs compiled from Lin, X.+26 (lin2026, lin2026c), Ding+26, Park+26 and Lin, R.+25; positions given only as J-names to 1 s / 1 arcsec.
 
 ## Small samples (under ~15 objects)
 - Park et al. 2026 (DESI), arXiv:2605.14233: 8
@@ -37,7 +44,6 @@ Last checked 2026-10-20 (arXiv sources, VizieR, Zenodo, IOP machine-readable tab
 - Tanaka et al. 2025 (PASJ), arXiv:2412.14246: a few dual-LRD candidates in COSMOS-Web
 - Ren et al. 2025 (MNRAS), arXiv:2509.02027: 7 broad-Halpha AGN candidates in ALPINE-CRISTAL-JWST NIRSpec IFU data
 - Hoshi & Yamada 2025, arXiv:2507.01293: 9 JADES type-1 AGN at 2<z<4
-- Xiao et al. 2025, arXiv:2503.01945: 2 LRDs at z>7 in GOODS-N (both are in the zoo through comastri2026)
 - Single-object papers from 2023–2024 were not swept (e.g. Larson+23 CEERS_1019, Kokorev+23 UNCOVER 20466, Übler+23 GS_3073, Killi+23, Iani+24 "Virgil", Akins+24, Kokorev+24, Schindler+24, Tripodi+24); most of these objects probably appear in larger samples already.
 
 ## Known gaps
