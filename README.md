@@ -98,12 +98,18 @@ reviews. Nothing reaches `main` without the maintainer merging it.
 
 **Sources the monitor checks**
 
-- **arXiv**: title or abstract mentions "little red dot(s)" or "LRDs" (astro-ph.GA/CO/HE/SR).
+- **arXiv**: title or abstract mentions "little red dot(s)" or "LRDs" (astro-ph.GA/CO/HE/SR). The
+  search API sometimes refuses requests (HTTP 403); the monitor then retries and runs the same search
+  on arXiv's OAI-PMH interface. If both fail, the inbox keeps its last arXiv check, the run shows a
+  warning, and the site is still rebuilt and deployed.
 - **VizieR** (no account needed): a keyword search for LRD catalogues, plus a lookup of every
   published inbox paper by the VizieR name implied by its journal reference (`A&A 702, A57` ->
   `J/A+A/702/A57`) or ADS bibcode. A paper with a table there gets `"vizier": [...]` in the inbox and
   a "VizieR table" link on the New on arXiv tab. The top-level `"vizier"` key lists every catalogue
   found, with the day it was first seen; an LRD catalogue that matches no paper gets its own issue.
+  If VizieR at CDS (Strasbourg) does not answer, as since its 2026-11-30 security incident, the
+  monitor uses the official mirrors at CfA and IDIA; if none answers, last run's links are kept and
+  the run shows a warning.
 - **ADS full text** (optional): set a repository secret `ADS_API_TOKEN` (Settings -> Secrets and
   variables -> Actions; a token from https://ui.adsabs.harvard.edu/user/settings/token). The monitor
   then also finds papers that mention little red dots only in the body (`"fulltext_only": true`,
