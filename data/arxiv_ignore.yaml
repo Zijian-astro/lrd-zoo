@@ -2,3 +2,4 @@
 # The monitor marks them "Ignored" instead of "To review".
 # Format:  "2610.12577": "theory, no objects"
 "2611.07070": "survey-strategy paper (deep NIRSpec MSA proposal), no object table"
+"2611.18153": "theory (variability model of slim disks), no object table"
