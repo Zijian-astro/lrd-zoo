@@ -1,0 +1,29 @@
+id,ra,dec,z,z_type,field,spec,broad_line,notes
+JADES-GN-1087315,189.3336,62.2462,3.91,grism,GOODS-N,NIRCam/grism,1,"broad Halpha in the NIRCam grism (line measurements from Zhang, J.+26)"
+JADES-GN-1082263,189.2126,62.2274,3.98,grism,GOODS-N,NIRCam/grism,1,"broad Halpha in the NIRCam grism (line measurements from Zhang, J.+26)"
+JADES-GN-1089568,189.1518,62.2722,4.05,grism,GOODS-N,NIRCam/grism,1,"broad Halpha in the NIRCam grism (line measurements from Zhang, J.+26)"
+JADES-GN-1029154,189.1590,62.2602,4.17,grism,GOODS-N,NIRCam/grism,1,"broad Halpha in the NIRCam grism (line measurements from Zhang, J.+26)"
+JADES-GN-1008411,189.2111,62.2503,4.41,grism,GOODS-N,NIRCam/grism,1,"broad Halpha in the NIRCam grism (line measurements from Zhang, J.+26)"
+JADES-GN-1008671,189.1618,62.2511,4.41,grism,GOODS-N,NIRCam/grism,1,"broad Halpha in the NIRCam grism (line measurements from Zhang, J.+26)"
+JADES-GN-1086855,189.2865,62.2381,4.41,grism,GOODS-N,NIRCam/grism,1,"broad Halpha in the NIRCam grism (line measurements from Zhang, J.+26)"
+JADES-GN-1086784,189.3057,62.2369,4.41,grism,GOODS-N,NIRCam/grism,1,"broad Halpha in the NIRCam grism (line measurements from Zhang, J.+26)"
+JADES-GN-1033320,189.1258,62.2874,4.48,grism,GOODS-N,NIRCam/grism,1,"broad Halpha in the NIRCam grism (line measurements from Zhang, J.+26)"
+JADES-GN-1085355,189.0944,62.1990,4.88,grism,GOODS-N,NIRCam/grism,1,"broad Halpha in the NIRCam grism (line measurements from Zhang, J.+26)"
+JADES-GN-1090253,189.2855,62.2808,5.09,grism,GOODS-N,NIRCam/grism,1,"broad Halpha in the NIRCam grism (line measurements from Zhang, J.+26)"
+JADES-GN-1014406,189.0721,62.2734,5.15,grism,GOODS-N,NIRCam/grism,1,"broad Halpha in the NIRCam grism (line measurements from Zhang, J.+26)"
+JADES-GN-1034620,189.1598,62.2959,5.19,grism,GOODS-N,NIRCam/grism,1,"broad Halpha in the NIRCam grism (line measurements from Zhang, J.+26)"
+JADES-GN-1090549,189.2359,62.2855,5.19,grism,GOODS-N,NIRCam/grism,1,"broad Halpha in the NIRCam grism (line measurements from Zhang, J.+26)"
+JADES-GN-9994014,189.3001,62.2120,5.23,grism,GOODS-N,NIRCam/grism,1,"broad Halpha in the NIRCam grism (line measurements from Zhang, J.+26); not in JADES DR3 (diffraction-spike mask), reported in Matthee+24"
+JADES-GN-1088832,189.3443,62.2634,5.24,grism,GOODS-N,NIRCam/grism,1,"broad Halpha in the NIRCam grism (line measurements from Zhang, J.+26)"
+JADES-GN-1013188,189.0571,62.2689,5.25,grism,GOODS-N,NIRCam/grism,1,"broad Halpha in the NIRCam grism (line measurements from Zhang, J.+26)"
+JADES-GN-1020514,189.1793,62.2925,5.36,grism,GOODS-N,NIRCam/grism,1,"broad Halpha in the NIRCam grism (line measurements from Zhang, J.+26)"
+JADES-GN-1087388,189.2810,62.2473,5.54,grism,GOODS-N,NIRCam/grism,1,"broad Halpha in the NIRCam grism (line measurements from Zhang, J.+26)"
+JADES-GN-1011836,189.2206,62.2637,4.41,grism,GOODS-N,NIRCam/grism,1,broad Halpha in NIRSpec (Maiolino+23); z from the NIRCam grism
+JADES-GN-1020621,189.1225,62.2929,4.68,grism,GOODS-N,NIRCam/grism,1,broad Halpha in NIRSpec (Maiolino+23); z from the NIRCam grism
+JADES-GN-1001093,189.1797,62.2246,5.60,grism,GOODS-N,NIRCam/grism,1,broad Halpha in NIRSpec (Maiolino+23); z from the NIRCam grism
+JADES-GN-1061888,189.1680,62.2170,5.87,grism,GOODS-N,NIRCam/grism,1,broad Halpha in NIRSpec (Maiolino+23); z from the NIRCam grism
+JADES-GN-1055902,189.2348,62.2000,4.02,grism,GOODS-N,NIRCam/grism,,"selected by a V-shaped SED (blue UV, red optical slope); broad line not required"
+JADES-GN-1029892,189.0928,62.2662,4.47,grism,GOODS-N,NIRCam/grism,,"selected by a V-shaped SED (blue UV, red optical slope); broad line not required"
+JADES-GN-1066100,189.2272,62.2341,4.76,grism,GOODS-N,NIRCam/grism,,"selected by a V-shaped SED (blue UV, red optical slope); broad line not required"
+JADES-GN-1081040,189.2816,62.2161,4.76,grism,GOODS-N,NIRCam/grism,,"selected by a V-shaped SED (blue UV, red optical slope); broad line not required"
+JADES-GN-1020485,189.1131,62.2924,5.27,grism,GOODS-N,NIRCam/grism,,"selected by a V-shaped SED (blue UV, red optical slope); broad line not required"

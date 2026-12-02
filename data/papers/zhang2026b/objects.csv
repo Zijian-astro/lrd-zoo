@@ -1,0 +1,20 @@
+id,ra,dec,z,z_type,field,spec,broad_line,f444w,notes
+JADES-GN-1087315,189.333584,62.246178,3.91,grism,GOODS-N,NIRCam/grism,1,,CONGRESS grism; new in this paper
+JADES-GN-1082263,189.212584,62.227436,3.98,grism,GOODS-N,NIRCam/grism,1,,CONGRESS grism; new in this paper
+JADES-GN-1089568,189.151821,62.272229,4.05,grism,GOODS-N,NIRCam/grism,1,,CONGRESS grism; new in this paper
+JADES-GN-1029154,189.159025,62.260221,4.17,grism,GOODS-N,NIRCam/grism,1,,CONGRESS grism; new in this paper
+JADES-GN-1086784,189.305706,62.236946,4.40,grism,GOODS-N,NIRCam/grism,1,,CONGRESS grism; previously reported by Covelo-Paz+24
+JADES-GN-1008411,189.211089,62.250271,4.41,grism,GOODS-N,NIRCam/grism,1,,CONGRESS grism; new in this paper
+JADES-GN-1086855,189.286512,62.238138,4.41,grism,GOODS-N,NIRCam/grism,1,,CONGRESS grism; previously reported by Covelo-Paz+24
+JADES-GN-1008671,189.161845,62.251054,4.41,grism,GOODS-N,NIRCam/grism,1,,CONGRESS grism; previously reported by Covelo-Paz+24
+JADES-GN-1033320,189.125779,62.287404,4.48,grism,GOODS-N,NIRCam/grism,1,,CONGRESS grism; new in this paper
+JADES-GN-1085355,189.094365,62.198974,4.88,grism,GOODS-N,NIRCam/grism,1,,CONGRESS grism; new in this paper
+JADES-GN-1090253,189.285544,62.280781,5.09,grism,GOODS-N,NIRCam/grism,1,24.65,FRESCO grism; previously reported by Matthee+24
+JADES-GN-1014406,189.072090,62.273431,5.15,grism,GOODS-N,NIRCam/grism,1,25.44,FRESCO grism; previously reported by Matthee+24
+JADES-GN-1034620,189.159764,62.295924,5.19,grism,GOODS-N,NIRCam/grism,1,24.31,FRESCO grism; new in this paper
+JADES-GN-1090549,189.235941,62.285544,5.20,grism,GOODS-N,NIRCam/grism,1,25.92,FRESCO grism; new in this paper
+JADES-GN-9994014,189.300125,62.212044,5.23,grism,GOODS-N,NIRCam/grism,1,24.92,FRESCO grism; previously reported by Matthee+24
+JADES-GN-1013188,189.057100,62.268940,5.25,grism,GOODS-N,NIRCam/grism,1,25.38,FRESCO grism; previously reported by Matthee+24
+JADES-GN-1088832,189.344282,62.263368,5.25,grism,GOODS-N,NIRCam/grism,1,23.67,FRESCO grism; previously reported by Matthee+24
+JADES-GN-1020514,189.179302,62.292533,5.36,grism,GOODS-N,NIRCam/grism,1,24.79,FRESCO grism; previously reported by Matthee+24
+JADES-GN-1087388,189.281014,62.247308,5.54,grism,GOODS-N,NIRCam/grism,1,22.93,FRESCO grism; previously reported by Matthee+24

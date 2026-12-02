@@ -1,0 +1,16 @@
+key: asada2026
+first_author: Asada
+authors: "Asada, Y., Inayoshi, K., Fei, Q., Fujimoto, S., Willott, C., et al."
+year: 2026
+title: "Origins of the UV continuum and Balmer emission lines in Little Red Dots: observational validation of dense gas envelope models enshrouding the AGN"
+journal: "ApJL, 1005, L22"
+arxiv: "2601.10573"
+doi: "10.3847/2041-8213/ae7d0a"
+selection: spectroscopic
+sample_is_lrd: false      # 27 LRDs (lrd=1) plus a control sample of 7 little blue dots (lrd=0)
+tags: [nirspec]
+fields: [EGS, UDS, COSMOS, GOODS-S, GOODS-N, Abell2744, NEP, MACS1149, MACS1423, Abell370, MACS0647]
+n_objects: 34
+source_url: "https://arxiv.org/e-print/2601.10573"
+source_note: "arXiv v4 LaTeX source, sample701.tex deluxetable tab:sample_lrds 'LRDs and LBDs used in this work' (DJA root, PID, DJA ID, RA, Dec, z_spec). All 34 rows: the LRD block (27) gets lrd=1, the LBD block (7) lrd=0. IDs are '<DJA root>_<PID>_<DJA ID>'. Field assigned from the DJA root name. Converted with ingest.py."
+notes: "Broad-Halpha emitters at 5<z<7.2 selected from all public NIRSpec/PRISM spectra in DJA (v4); LRDs are compact with V-shaped continua following Hviding+25, LBDs are compact, broad-line and not V-shaped."

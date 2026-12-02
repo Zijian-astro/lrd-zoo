@@ -1,0 +1,16 @@
+key: comastri2026
+first_author: Comastri
+authors: "Comastri, A., Lanzuisi, G., Vito, F., Marchesi, S., Brusa, M., Gilli, R., Juodžbalis, I., Maiolino, R., et al."
+year: 2026
+title: "JWST-discovered AGN: evidence for heavy obscuration in the type-2 sample from the first stacked X-ray detection"
+journal: "A&A, 706, A302"
+arxiv: "2510.00112"
+doi: "10.1051/0004-6361/202557017"
+selection: compilation
+sample_is_lrd: false      # Type 1 AGN from the literature; only the two rows the table names LRD1/LRD2 have lrd=1
+tags: [xray]
+fields: [GOODS-S, GOODS-N]
+n_objects: 50
+source_url: "https://arxiv.org/e-print/2510.00112"
+source_note: "arXiv v1 LaTeX source, Draft.tex appendix table 'Type 1 AGN sample' (Tab_phy_prop_type1): ID, RA, Dec, z, reference. All 50 rows. The 38-row 'Type 2 AGN sample' table (narrow-line AGN from Scholtz+23) is not ingested. xray=nondet for all (individually X-ray-detected AGN were removed from the sample, and the stack is undetected); broad_line=1 from the paper's Type 1 classification (FWHM>1000 km/s in the discovery papers); z_type=grism for the Zhang, J.+25 rows, spec otherwise. Only v1 (the submitted version) is on arXiv; the A&A version was not checked. Not on VizieR. Converted with ingest.py."
+notes: "X-ray stacking of JWST AGN in the Chandra Deep Fields. All 50 Type 1 objects come from earlier papers (Juodzbalis+25, Maiolino+25 'JWST meets Chandra', Zhang, J.+25, Xiao+25), named in the row notes. GN-z11 (Maiolino+24) enters the zoo through this table; its position (189.106083, 62.242056) is 0.06\" from the NED position (189.106054, +62.242049). LRD1/LRD2 are the two z>7 LRDs of Xiao+25 (arXiv:2503.01945, their ID9094 and ID2756; positions checked against that paper). The table gives the correct Dec for JADES-GS-210600 (-27.77204), confirming the correction to juodzbalis2026."

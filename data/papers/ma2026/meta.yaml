@@ -1,0 +1,17 @@
+key: ma2026
+first_author: Ma
+facility: ground   # Subaru/HSC + CFHT + VISTA + Spitzer imaging; Magellan/FIRE spectrum
+authors: "Ma, Y., Greene, J. E., Setton, D. J., Goulding, A. D., Annunziatella, M., Fan, X., Kokorev, V., Labbé, I., et al."
+year: 2026
+title: "Counting Little Red Dots at z<4 with Ground-based Surveys and Spectroscopic Follow-up"
+journal: "ApJ, 1000, 59"
+arxiv: "2504.08032"
+doi: "10.3847/1538-4357/ae4596"
+selection: photometric
+sample_is_lrd: true
+tags: [photometry, ground-spec]
+fields: [COSMOS, SXDS, DEEP23]
+n_objects: 183
+source_url: "https://content.cld.iop.org/journals/0004-637X/1000/1/59/revision1/apjae4596t3_mrt.txt"
+source_note: "ApJ machine-readable table 'The sample of LRD candidates in the HSC-UltraDeep fields' (apjae4596t3_mrt.txt; the arXiv v1 source prints only 10 rows): all 182 candidates, RA/Dec as printed (4 decimals), z = maximum-likelihood z_phot. Plus the spectroscopically confirmed DEEP23-z2LRD1 (RA, Dec, z_spec from the arXiv v1 LaTeX table 'Photometric and Kinematic Measurements'), which lies in an HSC-Deep field and is not in the UltraDeep table. Converted with ingest.py."
+notes: "Ground-based colour-selected LRD candidates at 2<z<4 (not JWST). The paper finds 342 candidates in the four HSC Deep/UltraDeep fields but publishes only the 182 in the two UltraDeep fields (COSMOS, SXDS). Positions have 4 decimals (~0.36 arcsec). The published z_phot differ from the arXiv v1 10-row excerpt for several objects (e.g. 37484705032989900: 3.41 published vs 4.13 in v1); the published values are used. Only DEEP23-z2LRD1 has a spectrum (broad Halpha, z=2.26)."

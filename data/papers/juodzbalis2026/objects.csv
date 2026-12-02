@@ -1,0 +1,35 @@
+id,ra,dec,z,z_type,field,spec,broad_line,notes
+JADES-GS-30148179,53.14208,-27.77985,5.922,spec,GOODS-S,NIRSpec/grating,1,robust
+JADES-GS-10013704,53.12654,-27.81809,5.919,spec,GOODS-S,NIRSpec/grating,1,robust; previously in Maiolino+23
+JADES-GS-210600,53.16611,-27.77985,6.306,spec,GOODS-S,NIRSpec/grating,1,robust
+JADES-GS-209777,53.15847,-27.77405,3.709,spec,GOODS-S,NIRSpec/grating,1,robust
+JADES-GS-204851,53.13859,-27.79025,5.480,spec,GOODS-S,NIRSpec/grating,1,robust; previously in Matthee+24
+JADES-GS-179198,53.08898,-27.86069,3.830,spec,GOODS-S,NIRSpec/grating,1,robust
+JADES-GS-172975,53.08773,-27.87124,4.741,spec,GOODS-S,NIRSpec/grating,1,robust
+JADES-GS-159717,53.09753,-27.90126,5.077,spec,GOODS-S,NIRSpec/grating,1,robust
+JADES-GS-159438,53.05447,-27.90246,3.239,spec,GOODS-S,NIRSpec/grating,1,robust
+JADES-GN-77652,189.29323,62.19900,5.229,spec,GOODS-N,NIRSpec/grating,1,robust; previously in Maiolino+23
+JADES-GN-73488,189.19740,62.17723,4.133,spec,GOODS-N,NIRSpec/grating,1,robust; previously in Maiolino+23
+JADES-GN-62309,189.24898,62.21835,5.172,spec,GOODS-N,NIRSpec/grating,1,robust; previously in Maiolino+23
+JADES-GN-61888,189.16802,62.21701,5.874,spec,GOODS-N,NIRSpec/grating,1,robust; previously in Maiolino+23
+JADES-GN-53757,189.26978,62.19421,4.447,spec,GOODS-N,NIRSpec/grating,1,robust; previously in Maiolino+23
+JADES-GS-49729,53.17850,-27.78411,3.189,spec,GOODS-S,NIRSpec/grating,1,robust
+JADES-GS-38562,53.13586,-27.87165,4.822,spec,GOODS-S,NIRSpec/grating,1,robust
+JADES-GN-38509,189.09144,62.22811,6.678,spec,GOODS-N,NIRSpec/grating,1,robust; previously in Juodzbalis+24 (dormant BH)
+JADES-GN-29648,189.20920,62.26427,2.960,spec,GOODS-N,NIRSpec/grating,1,robust
+JADES-GN-28074,189.06457,62.27382,2.259,spec,GOODS-N,NIRSpec/grating,1,robust; previously in Juodzbalis+24b
+JADES-GN-20621,189.12252,62.29285,4.682,spec,GOODS-N,NIRSpec/grating,1,robust; previously in Maiolino+23
+JADES-GS-17341,53.08727,-27.72962,3.598,spec,GOODS-S,NIRSpec/grating,1,robust
+JADES-GS-13329,53.13904,-27.78443,3.936,spec,GOODS-S,NIRSpec/grating,1,robust
+JADES-GN-11836,189.22059,62.26368,4.409,spec,GOODS-N,NIRSpec/grating,1,robust; previously in Maiolino+23
+JADES-GS-9598,53.16181,-27.77072,3.324,spec,GOODS-S,NIRSpec/grating,1,robust
+JADES-GS-8083,53.13284,-27.80186,4.753,spec,GOODS-S,NIRSpec/grating,1,robust; previously in Maiolino+23
+JADES-GN-2916,189.10774,62.26952,3.664,spec,GOODS-N,NIRSpec/grating,1,robust
+JADES-GN-1093,189.17974,62.22463,5.594,spec,GOODS-N,NIRSpec/grating,1,robust; previously in Maiolino+23
+JADES-GN-954,189.15197,62.25964,6.759,spec,GOODS-N,NIRSpec/grating,1,robust; previously in Maiolino+23
+JADES-GS-200679,53.11392,-27.80620,4.547,spec,GOODS-S,NIRSpec/grating,1,tentative
+JADES-GN-23924,189.03205,62.25089,1.676,spec,GOODS-N,NIRSpec/grating,1,tentative
+JADES-GS-20057765,53.04080,-27.85901,8.913,spec,GOODS-S,NIRSpec/grating,1,tentative (broad Hbeta only)
+JADES-GS-20030333,53.05373,-27.87789,7.891,spec,GOODS-S,NIRSpec/grating,1,tentative (broad Hbeta only)
+JADES-GS-164055,53.08168,-27.88857,7.397,spec,GOODS-S,NIRSpec/grating,1,tentative (broad Hbeta only)
+JADES-GN-4685,189.09629,62.23914,7.415,spec,GOODS-N,NIRSpec/grating,1,tentative (broad Hbeta only)

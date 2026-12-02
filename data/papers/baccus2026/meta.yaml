@@ -1,0 +1,16 @@
+key: baccus2026
+first_author: Baccus
+label: "Baccus & Xu 26"
+authors: "Baccus, C. J., Xu, X."
+year: 2026
+title: "A Comprehensive JWST/NIRSpec Census of Broad-Line Active Galactic Nuclei: Faint, Low-Mass Accretors and a Population of Little Red Dots"
+journal: "ApJ, 1006, 165"
+arxiv: "2512.03281"
+doi: "10.3847/1538-4357/ae7de7"
+selection: spectroscopic
+sample_is_lrd: false      # 227 broad-line AGN; the 48 the table marks as known LRDs have lrd=1
+tags: [nirspec]
+n_objects: 227
+source_url: "https://content.cld.iop.org/journals/0004-637X/1006/2/165/revision1/apjae7de7t1_mrt.txt"
+source_note: "ApJ machine-readable Table 1 'Broad-line AGN Properties in Our Sample' (apjae7de7t1_mrt.txt): ObjID, RA, Dec, z, FWHM, M_BH, L_bol, Eddington ratio, grating, LRD flag, references. All 227 rows. lrd=1 where the LRD column is 'LRD', else empty. The arXiv source is PDF only. Not on VizieR at the time of ingestion. Converted with ingest.py."
+notes: "Broad Halpha/Hbeta AGN at z=0.85-7.2 found in public NIRSpec medium/high-resolution grating spectra (several programs: RUBIES, JADES, BlueJay, AURORA, EXCELS, CEERS, GLIMPSE, ...). IDs are the table's 'Survey_Program_Object' strings. The LRD column marks objects already known as LRDs in the literature, so an empty lrd means 'not flagged', not 'not an LRD'. Some broad components are slightly below 1000 km/s (table note 2). The grating used is in the row notes. Seven sources appear twice, once per observing program (e.g. CEERS_1345_2782 = RUBIES_4233_50052, RUBIES_4233_49140 = EGS_4106_57146, BLUEJAY_1810_19705 = VALENTINO_3567_54546); the build merges each pair into one object."

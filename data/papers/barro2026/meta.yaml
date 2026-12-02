@@ -1,0 +1,16 @@
+key: barro2026
+first_author: Barro
+authors: "Barro, G., Pérez-González, P. G., Kocevski, D. D., McGrath, E. J., Leung, G. C. K., Cullen, F., Dunlop, J. S., Ellis, R. S., et al."
+year: 2026
+title: "A Comprehensive Photometric Selection of 'Little Red Dots' in MIRI Fields: An IR-Bright LRD at z=3.1386 with Warm Dust Emission"
+journal: "ApJ, 997, 48"
+arxiv: "2412.01887"
+doi: "10.3847/1538-4357/ae0704"
+selection: photometric
+sample_is_lrd: true
+tags: [photometry, miri]
+fields: [COSMOS, UDS, GOODS-S]
+n_objects: 189
+source_url: "https://content.cld.iop.org/journals/0004-637X/997/1/48/revision1/apjae0704t2_mrt.txt"
+source_note: "ApJ machine-readable Table 2 (apjae0704t2_mrt.txt): 172 LRDs detected in MIRI F770W (field, ID, RA, Dec, z_phot, z_spec, F770W, colours, masses); plus Table 1 of the arXiv v1 LaTeX source (tab1.tex, https://arxiv.org/e-print/2412.01887): the 17 LRDs also detected in F1800W, which are not in the MRT (the two tables are disjoint). z = z_spec when given, else z_phot. Converted with ingest.py."
+notes: "New colour selection (F444W<27) in the MIRI-covered parts of PRIMER-COSMOS, PRIMER-UDS and JADES/GOODS-S. The paper selects 248 LRDs (published abstract), 77% detected in F770W; only the 189 MIRI-detected ones are tabulated, so ~59 LRDs without MIRI detections are missing. Table 1 is taken from arXiv v1 (the published version of that table was not checked). IDs are the paper's per-field catalogue numbers with a field prefix. JADES-191056 (z=3.1386) is the IR-bright LRD of the title."

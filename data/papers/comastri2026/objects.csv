@@ -1,0 +1,51 @@
+id,ra,dec,z,z_type,field,lrd,broad_line,xray,notes
+JADES-GS-159438,53.0544714,-27.902462,3.239,spec,GOODS-S,,1,nondet,from Juodzbalis+25
+JADES-GS-9598,53.1618083,-27.7707168,3.324,spec,GOODS-S,,1,nondet,from Juodzbalis+25
+JADES-GS-17341,53.0872694,-27.7296227,3.598,spec,GOODS-S,,1,nondet,from Juodzbalis+25
+JADES-GS-179198,53.0889771,-27.8606946,3.830,spec,GOODS-S,,1,nondet,from Juodzbalis+25
+JADES-GS-13329,53.1390379,-27.7844332,3.936,spec,GOODS-S,,1,nondet,from Juodzbalis+25
+JADES-GS-172975,53.0877297,-27.8712419,4.741,spec,GOODS-S,,1,nondet,from Juodzbalis+25
+JADES-GS-8083,53.1328431,-27.8018578,4.648,spec,GOODS-S,,1,nondet,from Juodzbalis+25
+JADES-GS-38562,53.1358639,-27.871645,4.822,spec,GOODS-S,,1,nondet,from Juodzbalis+25
+JADES-GS-159717,53.0975283,-27.9012603,5.077,spec,GOODS-S,,1,nondet,from Juodzbalis+25
+JADES-GS-13971,53.1385932,-27.7902534,5.480,spec,GOODS-S,,1,nondet,from Juodzbalis+25; 204851 in Maiolino+25
+JADES-GS-3073,53.078875,-27.884156,5.55,spec,GOODS-S,,1,nondet,from Juodzbalis+25
+JADES-GS-10013704,53.1265350,-27.8180923,5.918,spec,GOODS-S,,1,nondet,from Juodzbalis+25
+JADES-GS-30148179,53.142082,-27.779848,5.921,spec,GOODS-S,,1,nondet,from Juodzbalis+25; GS9833 in Maiolino+25
+JADES-GS-210600,53.1661147,-27.7720397,6.306,spec,GOODS-S,,1,nondet,from Juodzbalis+25
+JADES-GN-3608,189.117958,62.235528,5.269,spec,GOODS-N,,1,nondet,from Maiolino+25
+JADES-GN-4014,189.300125,62.212028,5.228,spec,GOODS-N,,1,nondet,from Maiolino+25
+JADES-GN-9771,189.281000,62.247306,5.538,spec,GOODS-N,,1,nondet,from Maiolino+25
+JADES-GN-12839,189.344292,62.263361,5.241,spec,GOODS-N,,1,nondet,from Maiolino+25
+JADES-GN-13733,189.057083,62.268917,5.236,spec,GOODS-N,,1,nondet,from Maiolino+25
+JADES-GN-14409,189.072083,62.273417,5.139,spec,GOODS-N,,1,nondet,from Maiolino+25
+JADES-GN-15498,189.285542,62.280778,5.086,spec,GOODS-N,,1,nondet,from Maiolino+25
+JADES-GN-16813,189.179292,62.292528,5.355,spec,GOODS-N,,1,nondet,from Maiolino+25
+GN-z11,189.106083,62.242056,10.604,spec,GOODS-N,,1,nondet,from Maiolino+25
+LRD1,189.019240,62.243531,7.0388,spec,GOODS-N,1,1,nondet,from Xiao+25 (their ID9094)
+LRD2,189.083488,62.202579,7.1883,spec,GOODS-N,1,1,nondet,from Xiao+25 (their ID2756)
+JADES-GN-1085355,189.094365,62.198974,4.88,grism,GOODS-N,,1,nondet,"from Zhang, J.+25"
+JADES-GN-1008671,189.161845,62.251054,4.41,grism,GOODS-N,,1,nondet,"from Zhang, J.+25"
+JADES-GN-1029154,189.159025,62.260221,4.17,grism,GOODS-N,,1,nondet,"from Zhang, J.+25"
+JADES-GN-1033320,189.125779,62.287404,4.48,grism,GOODS-N,,1,nondet,"from Zhang, J.+25"
+JADES-GN-1034620,189.159764,62.295924,5.19,grism,GOODS-N,,1,nondet,"from Zhang, J.+25"
+JADES-GN-1082263,189.212584,62.227436,3.98,grism,GOODS-N,,1,nondet,"from Zhang, J.+25"
+JADES-GN-1086784,189.305706,62.236946,4.40,grism,GOODS-N,,1,nondet,"from Zhang, J.+25"
+JADES-GN-1086855,189.286512,62.238138,4.41,grism,GOODS-N,,1,nondet,"from Zhang, J.+25"
+JADES-GN-1087315,189.333584,62.246178,3.91,grism,GOODS-N,,1,nondet,"from Zhang, J.+25"
+JADES-GN-1089568,189.151821,62.272229,4.05,grism,GOODS-N,,1,nondet,"from Zhang, J.+25"
+JADES-GN-1090549,189.235941,62.285544,5.20,grism,GOODS-N,,1,nondet,"from Zhang, J.+25"
+JADES-GN-1008411,189.211089,62.250271,4.41,grism,GOODS-N,,1,nondet,"from Zhang, J.+25"
+JADES-GN-77652,189.293228,62.199003,5.229,spec,GOODS-N,,1,nondet,from Juodzbalis+25
+JADES-GN-73488,189.197396,62.177233,4.133,spec,GOODS-N,,1,nondet,from Juodzbalis+25
+JADES-GN-62309,189.248977,62.218350,5.172,spec,GOODS-N,,1,nondet,from Juodzbalis+25
+JADES-GN-61888,189.168016,62.217013,5.874,spec,GOODS-N,,1,nondet,from Juodzbalis+25
+JADES-GN-53757,189.269778,62.194208,4.447,spec,GOODS-N,,1,nondet,from Juodzbalis+25
+JADES-GN-38509,189.09144,62.22811,6.68,spec,GOODS-N,,1,nondet,from Juodzbalis+25; 1146115 in Maiolino+25
+JADES-GN-29648,189.209198,62.264268,2.959,spec,GOODS-N,,1,nondet,from Juodzbalis+25
+JADES-GN-28074,189.064576,62.273820,2.259,spec,GOODS-N,,1,nondet,from Juodzbalis+25
+JADES-GN-20621,189.122515,62.292850,4.682,spec,GOODS-N,,1,nondet,from Juodzbalis+25
+JADES-GN-11836,189.220587,62.263675,4.409,spec,GOODS-N,,1,nondet,from Juodzbalis+25
+JADES-GN-2916,189.107739,62.269525,3.664,spec,GOODS-N,,1,nondet,from Juodzbalis+25
+JADES-GN-1093,189.179742,62.224629,5.594,spec,GOODS-N,,1,nondet,from Juodzbalis+25
+JADES-GN-954,189.151966,62.259635,6.759,spec,GOODS-N,,1,nondet,from Juodzbalis+25
