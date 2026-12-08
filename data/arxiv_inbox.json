@@ -1,8 +1,76 @@
 {
- "updated": "2026-12-07",
+ "updated": "2026-12-08",
  "query": "(ti:\"little red dot\" OR ti:\"little red dots\" OR abs:\"little red dot\" OR abs:\"little red dots\" OR abs:LRDs) AND (cat:astro-ph.GA OR cat:astro-ph.CO OR cat:astro-ph.HE OR cat:astro-ph.SR)",
  "ads": true,
  "papers": [
+  {
+   "arxiv": "2612.09829",
+   "title": "Constraining the Geometry of Little Red Dots from their Scattering-Broadened Emission Lines",
+   "authors": [
+    "Elisha Modelevsky",
+    "Re'em Sari",
+    "Eliot Quataert"
+   ],
+   "published": "2026-12-06",
+   "primary": "astro-ph.GA",
+   "journal_ref": null,
+   "sample_hint": false,
+   "abstract": "The broad Balmer emission lines (\\(\\text{FWHM} \\sim 1000\\text{--}3000\\;{\\rm km\\;s^{-1}}\\)) of JWST's ``Little Red Dots'' (LRDs) are widely attributed to thermal electron (Thomson) scattering in dense gas envelopes around accreting black holes. We systematically compare three basic scattering geometries---backlit, reflection, and intrinsic formation---and show that each exhibits distinct spectral signatures and observational challenges. \\textbf{(1)}~Backlit: a narrow line, transmitted through an external scattering screen, acquires an exponential profile \\(e^{-|v|/w}\\) with a width \\(w\\sim0.8τv_e\\) (where \\(v_e\\) is the electron thermal speed and \\(τ\\) is the scattering optical depth); matching observed LRD widths requires fine-tuning the optical depth to \\( 1 \\lesssim τ\\lesssim 3 \\). \\textbf{(2)}~Reflection off an optically thick scattering medium avoids the fine-tuning of \\(τ\\), producing FWHMs of \\(\\sim 3 v_e\\) with \\(v^{-2}\\) wings, and potentially imprinting strong, frequency-dependent linear polarization. In both extrinsic geometries (backlit and reflection), the source must be intrinsically X-ray weak, identical profiles are predicted across all hydrogen transitions (at odds with some observations), and wing symmetry is hard to reconcile with observed outflow velocities. \\textbf{(3)}~Intrinsic line formation within an optically thick photosphere produces FWHMs of a few \\(v_e\\) in a broken power-law profile rather than an exponential, naturally preserves wing symmetry in",
+   "first_seen": "2026-12-08",
+   "status": "todo"
+  },
+  {
+   "arxiv": "2612.08796",
+   "title": "Balmer Degeneracies and Paschen Diagnostics in Little Red Dots",
+   "authors": [
+    "Haoyu Wang"
+   ],
+   "published": "2026-12-05",
+   "primary": "astro-ph.GA",
+   "journal_ref": null,
+   "sample_hint": false,
+   "abstract": "Broad Balmer lines in high-redshift JWST \"little red dots\" (LRDs) imply overmassive black holes if broadened by orbital motion, or lighter black holes if broadened by thermal electron scattering. Optical spectra rarely separate these scenarios because ionized cocoons, stratified virial funnels, and detached Balmer-cascade screens all produce broad wings with outwardly flattening H$α$/H$β$ decrements. Using 3D radiative transfer, multilevel hydrogen transport, and native-pixel forward modeling of 40 JWST/NIRSpec LRDs, we test these models and derive conditional Paschen diagnostics. Clumping cannot lower $4π$-averaged core escape at fixed mean optical depth, while tested off-axis cavities trade Rayleigh polarization against excessive thermal widths. Co-spatial $n=2$ H$α$ trapping broadens H$α$ past H$β$ unless the cascade screen is decoupled from the scattering core. Population width-equivalent-width statistics reject cocoons driven solely by optical-depth and temperature scatter at fixed intrinsic line-to-continuum ratio ($p=0.0002$). Viable cocoons require an independent equivalent-width parameter and restrict conditional $τ_{\\rm es}$ scatter to $\\le 0.07$ dex for pure-$τ_{\\rm es}$ variation, or $\\le 0.12$ dex with compensating $T_e$ scatter. Once regulated, ionized cocoons and virial funnels fit Balmer wings equally well at the family level. Near-infrared Paschen lines break this degeneracy: continuum-dominated ionized H I cocoons predict narrow, attenuated Pa$α$ with Pa$α$/",
+   "first_seen": "2026-12-08",
+   "status": "todo"
+  },
+  {
+   "arxiv": "2612.08195",
+   "title": "Enhanced N/O Ratios in Little Red Dots are from Supermassive Stars",
+   "authors": [
+    "Devesh Nandal",
+    "Daniel J. Whalen",
+    "Muhammad A. Latif",
+    "Alberto Torralba",
+    "Franz E. Bauer",
+    "Igor V. Chilingarian",
+    "John Chisholm",
+    "Abraham Loeb"
+   ],
+   "published": "2026-12-04",
+   "primary": "astro-ph.GA",
+   "journal_ref": null,
+   "sample_hint": false,
+   "abstract": "One of the most surprising discoveries by the James Webb Space Telescope to date are the 'Little Red Dots' (LRDs), an abundant population of bright compact galaxies at $z >$ 4 with unusual V-shaped spectra and little or no X-ray emission. High N/O abundance ratios have now been discovered in some LRDs such as C3PO-46403, GN-2, GN-2004, and COLA1. Recent success in explaining supersolar nitrogen abundances in other high-redshift galaxies such as GN-z11, CEERS 1019 and GS 3073 with supermassive primordial stars (SMSs) raises the question if they too may be the origin of the nitrogen excesses in LRDs. Here we show with a comprehensive collation of 1083 stellar elemental yields from the literature that the high N/O ratios in C3PO-46403, GN-2, GN-2004, and COLA1 can only have come from SMSs with masses $>$ 500 \\Ms, not asymptotic giant branch (AGB) stars, Wolf-Rayet (WR) stars, or classical massive stars, regardless of IMF. This result firmly establishes at least some LRDs to be sites of SMS formation in the primordial Universe. Our extensive library of stellar abundance yields can be used as a 'Rosetta Stone' to decipher the nature of stellar populations in high-redshift galaxies from their spectra in future studies.",
+   "first_seen": "2026-12-08",
+   "status": "todo"
+  },
+  {
+   "arxiv": "2612.06906",
+   "title": "Can open EFT of inflation generate Supermassive primordial black holes?",
+   "authors": [
+    "Sayantan Choudhury",
+    "Soumen Das",
+    "Bharti Kaushik",
+    "Sudhakar Panda"
+   ],
+   "published": "2026-12-04",
+   "primary": "gr-qc",
+   "journal_ref": null,
+   "sample_hint": false,
+   "abstract": "A brief period of slow roll inflation can induce a large non-Gaussianity in the inflationary perturbations so that they can form primordial black holes (PBHs). Here we consider an open quantum system description of the inflaton perturbations within the Schwinger--Keldysh open effective field theory. In addition to the inflaton dynamics, the effect of an unobserved environment introduces an additional damping and a random noise to the mode function. The closed system is recovered, with identical sound speed, by erasing the environment. We investigate the effects of two templates, one normalised to a value of $10^{-5}$ (closed curve) and another normalised to $10^{-2}$ (open curve), each with their respective spectral peak at $k\\simeq1.7\\times10^{2}\\,\\mathrm{Mpc}^{-1}$. This is equivalent to SMBH seed masses of $10^{8}\\,M_\\odot$. We then compare these to the CMB, Lyman-$α$, COBE/FIRAS, FOSSIL, SKA and LISA data. The $μ$-distortion constraint currently represents the main probe and the mass range for the Little Red Dot most appropriately corresponds to this. Under Gaussian statistics, the power spectrum yields $\\log_{10}f_{\\rm PBH}\\simeq-62$, well beyond the detectable range. The Hawking lifetime of such black holes is of order $2\\times10^{91}$ years.",
+   "first_seen": "2026-12-08",
+   "status": "todo"
+  },
   {
    "arxiv": "2612.05800",
    "title": "Hot-dust obscuration after all: MIRI reveals the nature of the Little Red Dot A2744-20698 at Cosmic Noon",
