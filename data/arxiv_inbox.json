@@ -1,8 +1,48 @@
 {
- "updated": "2026-12-08",
+ "updated": "2026-12-09",
  "query": "(ti:\"little red dot\" OR ti:\"little red dots\" OR abs:\"little red dot\" OR abs:\"little red dots\" OR abs:LRDs) AND (cat:astro-ph.GA OR cat:astro-ph.CO OR cat:astro-ph.HE OR cat:astro-ph.SR)",
  "ads": true,
  "papers": [
+  {
+   "arxiv": "2612.13562",
+   "title": "Excluding not-quite-primordial black holes as seeds of Little Red Dots",
+   "authors": [
+    "Antonio J. Iovino",
+    "Gabriele Perna",
+    "Juan Urrutia"
+   ],
+   "published": "2026-12-08",
+   "primary": "astro-ph.CO",
+   "journal_ref": null,
+   "sample_hint": false,
+   "abstract": "It has recently been proposed that the Little Red Dots (LRDs) seen by JWST could originate from not-quite-primordial black holes (NQPBHs) formed at $z\\gtrsim200$ in the halos of an enhanced small-scale curvature spectrum. Going beyond some simplifying assumptions of the original proposal, we show that placing a black hole in most LRD hosts requires an enhancement that exceeds the bounds from early reionisation and ultrafaint-dwarf heating. Only a very narrow log-normal peak is close to the bounds, while the broader broken power laws typical of enhanced spectra are firmly excluded.",
+   "first_seen": "2026-12-09",
+   "status": "todo"
+  },
+  {
+   "arxiv": "2612.11943",
+   "title": "Little red dots and N/O rich AGN: the concomitant evolution of a surrounding Nuclear Star Cluster and its AGB stellar winds and dust",
+   "authors": [
+    "F. D'Antona",
+    "F. Dell'Agli",
+    "P. Ventura",
+    "R. Maiolino",
+    "R. Gilli",
+    "F. Calura",
+    "X. Ji",
+    "A. P. Milone",
+    "M. Tailo",
+    "E. Vesperini",
+    "A. F. Marino"
+   ],
+   "published": "2026-12-07",
+   "primary": "astro-ph.GA",
+   "journal_ref": null,
+   "sample_hint": false,
+   "abstract": "Signatures of extreme proton-capture processing in the spectra of high-z systems evoke processing sites similar to those acting during the formation of the second population stars in galactic globular clusters (GC). A high N/O traces these reactions in some galaxies at high redshift and in a fraction of little red dots (LRD), but the recent detection of an Al - Mg anti correlation in four very low metallicity LRDs at z about 7, if confirmed, provides stronger evidence of the connection with nucleosynthesis sites alike those in forming GC. We show that these anomalous abundances are consistent with the nucleosynthesis in the envelopes of massive asymptotic giant branch (AGB) stars at [Fe/H] about -2.5. The coevolution of a nuclear star cluster (NSC) with its central accreting supermassive black hole (SMBH) predicts that these systems collect N-rich gas, processed by hot bottom burning, lost in low velocity winds by the AGB stars of the NSC. This simple scenario helps to identify the source of both the neutral gas and dust necessary to reproduce the spectral shape in models in which LRDs trace a phase of accreting SMBH evolution seen through an equatorial neutral dense gas and dust structure. The evolution of the carbon abundance in the composition of the AGB ejecta in evolving NSC systems may be the key element of the end of the LRDs stage, fixing its whole timescales to about 300 Myr from the last star formation burst.",
+   "first_seen": "2026-12-09",
+   "status": "todo"
+  },
   {
    "arxiv": "2612.09829",
    "title": "Constraining the Geometry of Little Red Dots from their Scattering-Broadened Emission Lines",
