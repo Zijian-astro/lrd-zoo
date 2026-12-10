@@ -1,8 +1,44 @@
 {
- "updated": "2026-12-09",
+ "updated": "2026-12-10",
  "query": "(ti:\"little red dot\" OR ti:\"little red dots\" OR abs:\"little red dot\" OR abs:\"little red dots\" OR abs:LRDs) AND (cat:astro-ph.GA OR cat:astro-ph.CO OR cat:astro-ph.HE OR cat:astro-ph.SR)",
  "ads": true,
  "papers": [
+  {
+   "arxiv": "2612.15183",
+   "title": "The 1.4 μm Absorption Feature in X-ray-selected AGN and LRDs: Establishing a Stellar-population Baseline",
+   "authors": [
+    "Yixiao Liu",
+    "Roberto Maiolino",
+    "Y. Sophia Dai",
+    "Pierluigi Rinaldi",
+    "L. G. Dahmer-Hahn",
+    "Claudia Maraston",
+    "Qiao Duan",
+    "Jia-Sheng Huang"
+   ],
+   "published": "2026-12-09",
+   "primary": "astro-ph.GA",
+   "journal_ref": null,
+   "sample_hint": true,
+   "abstract": "We search for the broad rest-frame 1.4 μm absorption feature, ascribed to water, CN, and other molecular transitions, in a JWST/NIRSpec PRISM sample of 126 X-ray-selected Active Galactic Nucleus (AGN) at 0.3 < z < 2.3. The measured Equivalent Widths (EWs) span a broad range (-20 < W1.4 < 90Å) and correlate strongly with Dn4000, with a median EW reaching W1.4 ~ 60--70 Å among sources with the strongest optical breaks. Simple stellar-population (SSP) models are sufficient to reproduce both the characteristic absorption strength and the broad spectral profile observed in the X-ray-selected sample. We further compare the X-ray-selected sample with a set of quiescent galaxies. These stellar-dominated systems exhibit similar absorption strengths and spectral shapes, supporting a predominant stellar origin for the feature and establishing an empirical characteristic value of W1.4 ~ 60--70 Å. We apply the same measurement to five published intermediate redshift Little Red Dots (LRDs) with rest-frame coverage of the 1.4 μm feature. Three of them show no significant absorption feature. The remaining two LRDs appear affected by instrumental artifacts or systematics from data reduction. Based on the X-ray AGN, SSP, and quiescent galaxies, we conclude that the 1.4 μm absorption is a feature predominantly associated with evolved stellar populations in X-ray AGN hosts, providing insights into the evolutionary stage of these AGN. Current LRD spectra do not provide robust evidence for absorpt",
+   "first_seen": "2026-12-10",
+   "status": "todo"
+  },
+  {
+   "arxiv": "2612.15003",
+   "title": "Nuclear X-ray--Balmer coupling and parsec-scale radio decoupling in local little red dot analogs",
+   "authors": [
+    "Tao An",
+    "Shi-Jiang Chen"
+   ],
+   "published": "2026-12-09",
+   "primary": "astro-ph.HE",
+   "journal_ref": null,
+   "sample_hint": false,
+   "abstract": "Little red dots (LRDs) discovered by the James Webb Space Telescope may trace early black hole growth shrouded by dense gas, yet most remain undetected in X-rays and radio. Using 44 local analogs, nine with pointed X-ray observations, we probe nuclear gas and outflows from the $10^{-5}$ pc corona and $10^{-2}$ pc broad-line region (BLR) to $>1$ pc radio plasma. Across seven analogs with broad-line Balmer decrement constraints, rest-frame 2--10 keV output relative to expectation drops from a 0.33 dex excess to a $\\ge 2.28$ dex deficit as the decrement rises, matching the Balmer-break trend. Radio efficiency shows no monotonic trend with Balmer diagnostics or X-ray weakness. Instead, the moderately obscured, X-ray-weak J0923+4157 and J1200+3312 are the most radio-efficient of eight detections, consistent with compact free--free absorption, parsec-scale breakout, and fading. Their rest-frame 190 MHz emitters exceed 1 pc in radius, persist for decades in J0923+4157, and carry minimum leptonic energies of $(1\\text{--}7)\\times 10^{51}$ erg, comparable to or exceeding BLR gas binding energy. These sizes, lifetimes, and energies require either non-spherical or patchy covering (leaving an escape path away from the X-ray sight line), or continual rebuilding of a closed shell on dynamical timescales, implying super-Eddington mass supply in J0923+4157 and either circulating flows or 1--2 dex revisions to nominal $L_{\\rm bol}$ or $M_{\\rm BH}$ in sub-Eddington J1200+3312. Radio-undetected ",
+   "first_seen": "2026-12-10",
+   "status": "todo"
+  },
   {
    "arxiv": "2612.13562",
    "title": "Excluding not-quite-primordial black holes as seeds of Little Red Dots",
