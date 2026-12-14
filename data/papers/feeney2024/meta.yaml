@@ -1,0 +1,21 @@
+key: feeney2024
+first_author: Feeney
+authors: "Feeney, J., Kavanagh, P., Regan, J. A."
+year: 2024
+title: "Searching For JWST's Little Red Dots"
+arxiv: "2409.13441"
+selection: photometric
+sample_is_lrd: true
+tags: [photometry]
+n_objects: 14
+source_url: "https://arxiv.org/e-print/2409.13441"
+source_note: >-
+  arXiv v1 (only version) LaTeX source, main.tex Table tab:Coords "The Program ID, coordinates (measured in
+  F277W), redshift and AGN Fraction of our LRD candidates": RA/Dec as printed (decimal degrees, 6-7 decimals),
+  EAZY z_phot, CIGALE AGN fraction (in notes). The table gives no IDs: id = F24-<row number>. Converted with
+  ingest.py.
+notes: >-
+  14 photometric LRD candidates (F444W-F277W > 1.5, compact by eye, V-shaped SED) from public NIRCam imaging of
+  JWST programs 2756, 1199, 2767 and 1176 (PEARLS), reduced by the authors; summer research project, not
+  published in a journal. Three candidates (F24-06, F24-09, F24-10) have z_phot 11.3-11.9 and could not be fit
+  with CIGALE. The paper names the programs, not the fields, so field is left empty.
