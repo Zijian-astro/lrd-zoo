@@ -1,8 +1,86 @@
 {
- "updated": "2026-12-13",
+ "updated": "2026-12-14",
  "query": "(ti:\"little red dot\" OR ti:\"little red dots\" OR abs:\"little red dot\" OR abs:\"little red dots\" OR abs:LRDs) AND (cat:astro-ph.GA OR cat:astro-ph.CO OR cat:astro-ph.HE OR cat:astro-ph.SR)",
  "ads": true,
  "papers": [
+  {
+   "arxiv": "2612.18864",
+   "title": "Radio Properties of BBQSORS: an Object in Advanced Transition from Little Red Dot to Quasar",
+   "authors": [
+    "Luis F. Rodriguez",
+    "I. Felix Mirabel"
+   ],
+   "published": "2026-12-11",
+   "primary": "astro-ph.GA",
+   "journal_ref": null,
+   "sample_hint": false,
+   "abstract": "We present an analysis of the radio emission of the source BBQSORS from 0.144 to 3.0 GHz. The source has a radio luminosity orders of magnitude larger than that inferred from the upper limits to the cosmological Little Red Dots. In the evolutionary sequence Little Red Dot - (U)LIRG - ordinary unobscured quasar, BBQSORS represents a more advanced stage than the source J2048. The radio spectrum shows a turnover at 0.188 GHz that cannot be accounted in terms of synchrotron self- absorption or free-free absorption.",
+   "first_seen": "2026-12-14",
+   "status": "todo"
+  },
+  {
+   "arxiv": "2612.17577",
+   "title": "The shape of broad Balmer lines in quasars: accretion, inclination, and everything in between",
+   "authors": [
+    "Bartolomeo Trefoloni",
+    "Stefano Carniani",
+    "Roberto Maiolino",
+    "Francesco D'Eugenio",
+    "Xihan Ji",
+    "Alessandro Marconi",
+    "Cosimo Marconcini",
+    "Giovanni Mazzolari",
+    "Eleonora Parlanti",
+    "Guido Risaliti",
+    "Andrea Sacchi",
+    "Jan Scholtz",
+    "Matilde Signorini",
+    "Sandra Zamora"
+   ],
+   "published": "2026-12-10",
+   "primary": "astro-ph.GA",
+   "journal_ref": null,
+   "sample_hint": false,
+   "abstract": "The shape of broad emission lines encodes the kinematics of the broad line region (BLR), yet single-epoch profiles are routinely reduced to simple analytical forms whose physical meaning is rarely tested. We present a systematic study of broad H$α$ and H$β$ profiles in $\\sim$1000 high signal-to-noise spectra of quasars from SDSS at $z<0.35$, which we fit with Gaussian, Lorentzian, Voigt, double-Gaussian, and Gaussian$\\ast$Exponential profiles. Gaussian and Lorentzian profiles are preferred respectively at the high and low ends of the FWHM distribution, while the other profiles cluster at intermediate widths, with little dependence on luminosity. A more robust, model-independent descriptor is the ratio of FWHM to line dispersion, FWHM/$σ$. Narrower lines have lower FWHM/$σ$, suggesting that isotropic motions carry more weight relative to rotation. While this trend could align with decreasing black hole masses (i.e. higher Eddington ratios at fixed luminosity), a simple projection argument shows that inclination alone can reproduce a similar trend. Quasars with high [OIII] equivalent widths, preferentially observed at higher inclinations, show higher FWHM/$σ$ (at $\\sim4\\,σ$): this supports the inclination interpretation, but an Eddington-ratio origin of this trend cannot be excluded. Finally, the exponential profile, recently invoked as a signature of electron scattering in the \\textit{JWST}-discovered `little red dots' (LRDs), is statistically preferred in $\\sim$20\\% of our qu",
+   "first_seen": "2026-12-14",
+   "status": "todo"
+  },
+  {
+   "arxiv": "2612.17552",
+   "title": "MIDIS: Probing Little Red Dots at the Highest Redshifts",
+   "authors": [
+    "Gaurav Senthil Kumar",
+    "Jens Melinder",
+    "Soumil Maulick",
+    "Göran Östlin",
+    "Monish A. Poojar",
+    "Pierluigi Rinaldi",
+    "Pablo G. Pérez-González",
+    "Victoria Bollo",
+    "Mahmoud Hamed",
+    "Kaj Grimstrup",
+    "Laura Belling Fuglsang",
+    "Luis Colina",
+    "Almudena Alonso-Herrero",
+    "Santosh Harish",
+    "J. Álvarez-Márquez",
+    "Aayush Arya",
+    "Arjan Bik",
+    "Karina I. Caputi",
+    "Alejandro Crespo Gómez",
+    "Anjasha Gangopadhyay",
+    "Avinash Singh",
+    "Paul P. van der Werf",
+    "Fabian Walter"
+   ],
+   "published": "2026-12-10",
+   "primary": "astro-ph.GA",
+   "journal_ref": null,
+   "sample_hint": false,
+   "abstract": "JWST has revealed a population of compact sources in the early universe known as Little Red Dots (LRDs). Their V-shaped continua show features common to both active galactic nuclei (AGN) and non-AGN sources. The observed number density of LRDs declines sharply beyond $z=7$. Whether this decline is intrinsic or reflects limitations of NIRCam colour selection remains unclear. This work develops three redshift-optimised NIRCam-MIRI colour and compactness cuts to select LRDs at $z>6$ across 7.6 square arcminutes of JADES and MIDIS/MIDIS-Red imaging. Three continuum models are fitted to the photometry using Prospector, representing star formation (SF), a dust-obscured AGN (DOA), and a gas-obscured AGN (GOA). The selection yields six LRDs at $6.3\\leq z\\leq8.5$. The adopted LRD templates satisfy the colour cuts out to $z=12$. Model comparison disfavours the SF model relative to the best-fitting AGN model for all six sources ($Δ\\mathrm{BIC}>9$). Four sources favour GOA over DOA, while the two models are degenerate for the remaining two. The UV luminosity function is flat across $-19\\leq M_{\\mathrm{UV}}\\leq-17$ and is consistent with the UV-integrated number density. The number density integrated above the optical luminosity threshold shows little or no evolution over $6<z<10$ compared with NIRCam-only studies, reflecting MIRI's ability to recover LRDs. For all six sources, the GOA black hole mass estimates are 1-2 dex lower than both the DOA estimates and published single-epoch viria",
+   "first_seen": "2026-12-14",
+   "status": "todo"
+  },
   {
    "arxiv": "2612.15183",
    "title": "The 1.4 μm Absorption Feature in X-ray-selected AGN and LRDs: Establishing a Stellar-population Baseline",
@@ -11120,7 +11198,12 @@
    "first_seen": "2026-10-18",
    "status": "todo",
    "bibcode": "2026ApJ...996...93L",
-   "doi": "10.3847/1538-4357/ae1b9b"
+   "doi": "10.3847/1538-4357/ae1b9b",
+   "pr": {
+    "number": 121,
+    "url": "https://github.com/Zijian-astro/lrd-zoo/pull/121",
+    "title": "Ingest batch 2026-12-14: 2 papers, 1 ignored"
+   }
   },
   {
    "arxiv": "2504.08032",
@@ -13191,7 +13274,12 @@
    "first_seen": "2026-10-18",
    "status": "todo",
    "bibcode": "2025ApJ...979..138H",
-   "doi": "10.3847/1538-4357/ad9920"
+   "doi": "10.3847/1538-4357/ad9920",
+   "pr": {
+    "number": 121,
+    "url": "https://github.com/Zijian-astro/lrd-zoo/pull/121",
+    "title": "Ingest batch 2026-12-14: 2 papers, 1 ignored"
+   }
   },
   {
    "arxiv": "2409.18208",
@@ -13252,7 +13340,12 @@
    "abstract": "Recent observations by the James Webb Space Telescope (JWST) have revealed a previously hidden population of extremely bright and compact objects between redshifts of $z \\sim 4$ and $z \\sim 10$. Given their extreme red colouring in the observed frame these galaxies have been dubbed Little Red Dots (LRDs). The aim of this project was to identify LRDs using photometric data from previously uninvestigated JWST datasets and to estimate their AGN fractions by fitting the spectral energy distribution of each galaxy against well calibrated templates using CIGALE. We identified a list of potential LRDs using a single colour cut of F444W-F277W $>$1.5 mag and by applying a morphological analysis. We used EAZY to estimate the (photometric) redshift and CIGALE to estimate the AGN fraction of each LRD. Overall, we identified 14 LRDs, applying accurate SED fits to 11 of them. We found that 7 of them had a high AGN fraction (with the AGN component generating more than 50\\% of the observed flux), a further two LRDs had AGN contribution in excess of approximately 40\\%. In total nine LRDs (our of 14) are likely to have a supermassive black hole in their centre. Interestingly, the three LRDs which could not be well fit by CIGALE displayed extremely high photometric redshifts ($z_{phot} \\gtrsim 11$) and require further analysis (and may also host a supermassive black hole in their centre).",
    "first_seen": "2026-10-18",
    "status": "todo",
-   "doi": "10.48550/arXiv.2409.13441"
+   "doi": "10.48550/arXiv.2409.13441",
+   "pr": {
+    "number": 121,
+    "url": "https://github.com/Zijian-astro/lrd-zoo/pull/121",
+    "title": "Ingest batch 2026-12-14: 2 papers, 1 ignored"
+   }
   },
   {
    "arxiv": "2409.11468",
