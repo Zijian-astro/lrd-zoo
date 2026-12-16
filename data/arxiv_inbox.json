@@ -1,8 +1,40 @@
 {
- "updated": "2026-12-14",
+ "updated": "2026-12-16",
  "query": "(ti:\"little red dot\" OR ti:\"little red dots\" OR abs:\"little red dot\" OR abs:\"little red dots\" OR abs:LRDs) AND (cat:astro-ph.GA OR cat:astro-ph.CO OR cat:astro-ph.HE OR cat:astro-ph.SR)",
  "ads": true,
  "papers": [
+  {
+   "arxiv": "2612.19264",
+   "title": "DIVER: Nitrogen Enrichment and High-density Ionized Gas across Galaxies, AGNs and LRDs",
+   "authors": [
+    "Sijia Cai",
+    "Zheng Cai",
+    "Xiaojing Lin",
+    "Yongda Zhu",
+    "Fengwu Sun",
+    "Eiichi Egami",
+    "Xiaohui Fan",
+    "Fuyan Bian",
+    "Andrew J. Bunker",
+    "Kevin Hainline",
+    "Ryota Ikeda",
+    "Mingyu Li",
+    "Jianwei Lyu",
+    "Roberto Maiolino",
+    "Kimihiko Nakajima",
+    "Brant Robertson",
+    "Xiaohan Wang",
+    "Yunjing Wu",
+    "Junyu Zhang"
+   ],
+   "published": "2026-12-11",
+   "primary": "astro-ph.GA",
+   "journal_ref": null,
+   "sample_hint": false,
+   "abstract": "JWST has uncovered a growing population of high-redshift galaxies with unusually strong rest-frame ultraviolet (UV) nitrogen emission, whose origin remains uncertain. We present five nitrogen-emitters (N-emitters) at 5<z<9 uniformly selected from DIVER, a deep JWST/NIRSpec rest-frame UV spectroscopic survey, using 20.6 hours per mask of G140M/F070LP observations. The sample comprises two star-forming galaxies, two broad-line active galactic nuclei (AGNs), and a Little Red Dot. Spanning -20.6$\\lesssim M_{1500}\\lesssim$-19.3, our sample extends detailed UV-line studies to fainter systems. Their N/O ratios lie 0.7--1.5 dex above those of local metal-poor H II regions at comparable O/H, while four of them also show elevated N/C without enhanced C/O, consistent with CNO-processed enrichment. Four sources have $\\log(n_{\\rm e}/{\\rm cm^{-3}})=$4.9--5.6, and UV diagnostics indicate hard ionizing radiation fields associated with AGN activity or star formation. The two star-forming galaxies have $\\log(M_\\star/M_\\odot)\\sim$8 and recent starbursts with $\\mathrm{SFR}_{10\\,\\mathrm{Myr}}/\\mathrm{SFR}_{100\\,\\mathrm{Myr}}\\simeq$7--10, with one reaching a stellar-mass surface density of $\\sim10^{2.5}~M_\\odot~{\\rm pc^{-2}}$. The N-emitter incidence tentatively increases with redshift and is higher among broad-H$α$ AGNs than star-forming galaxies, although limited by small-number statistics. Although the specific stellar polluters remain uncertain, our results favor massive-star enrichment in den",
+   "first_seen": "2026-12-16",
+   "status": "todo"
+  },
   {
    "arxiv": "2612.18864",
    "title": "Radio Properties of BBQSORS: an Object in Advanced Transition from Little Red Dot to Quasar",
