@@ -1,0 +1,28 @@
+key: loiacono2026
+first_author: Loiacono
+authors: "Loiacono, F., Gilli, R., Mignoli, M., Brusa, M., Calura, F., Chiaberge, M., Comastri, A., et al."
+year: 2026
+title: "No evolution in the number density of little red dots from cosmic dawn to cosmic noon"
+arxiv: "2606.30253"
+selection: grism
+sample_is_lrd: false      # 18 red point-like sources; only BiRD, 8511, 9008 are called LRDs
+tags: [grism, photometry]
+fields: [J1030]
+n_objects: 18
+source_url: "https://arxiv.org/e-print/2606.30253"
+source_note: >-
+  arXiv v1 LaTeX source (submitted to A&A), main.tex Table 1 (tab:sample) "The 18 point-like sources with
+  F200W-F356W > 0 ... excluding the X-ray detected AGNs": ID, RA, Dec (decimal degrees, 5 decimals, written as
+  published), z_spec (NIRCam F356W WFSS line redshift; z_type=grism; empty where the table has none).
+  lrd=1 for BiRD (974), 8511, 9008 ("confirmed LRDs"), lrd=0 for 3646 ("a confirmed LBD"), empty for 1017
+  ("intermediate properties") and the rest (Table 1 caption; Sect. 3.3). broad_line=1 for the five boldface
+  IDs, 0 for the six other line emitters ("no evidence for a broad line", Table 1 caption), empty otherwise.
+  xray=nondet only for the five broad-line emitters (abstract; Sect. 3.3 criterion iii). spec=NIRCam/grism for
+  all rows (Sect. 3.2: WFSS spectra of all point-like sources analysed). Lines and F356W mag in notes.
+  Not on VizieR (unpublished). Converted with ingest.py.
+notes: >-
+  JWST EIGER (GTO 1243) NIRCam imaging + F356W WFSS of the field around the z=6.3 quasar SDSS J1030+0524.
+  Point-like sources (154) with F200W-F356W > 0, X-ray detected AGNs removed. The paper's IDs are bare numbers,
+  prefixed here with J1030-. 974 is BiRD (Loiacono+25). The z=4.50 values of 8511 and 9008 (and 4.39 of 3348)
+  come from a single line identified as Halpha using the SED (Sect. 3.2). 6351's broad-line fit is
+  inconclusive (contaminated spectrum, Sect. 3.3). The five broad-line emitters are used for the LF/BHMF.
