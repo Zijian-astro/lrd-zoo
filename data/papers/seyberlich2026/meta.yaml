@@ -1,0 +1,25 @@
+key: seyberlich2026
+first_author: Seyberlich
+authors: "Seyberlich, L., Bosman, S. E. I."
+year: 2026
+title: "Where did all the Little Red Dots go? The abundance of LRD analogues among objects with broad lines at z < 0.35"
+arxiv: "2608.05267"
+selection: local
+sample_is_lrd: true
+facility: SDSS
+tags: [ground-spec, photometry]
+fields: [SDSS]
+n_objects: 9
+source_url: "https://arxiv.org/e-print/2608.05267"
+source_note: >-
+  arXiv v2 LaTeX source, main.tex table tab:analogues_props_basic ("Basic properties of the selected local LRD
+  analogues"): SDSS name, RA/DEC (deg, 4-7 decimals) and z, nine rows. z_type=spec (SDSS spectra);
+  field=SDSS; spec=ground (SDSS/eBOSS spectra, Sect. 2); broad_line=1 for all ("all nine sources show ... clear
+  broad Halpha lines", Sect. 4.1). Converted with ingest.py.
+notes: >-
+  Local (z=0.10-0.21) LRD analogues selected from the Liu+19 catalogue of SDSS DR7 broad-line objects at z<0.35
+  by v-shaped SED and a modified-black-body-like optical continuum; compactness was not required. J1025+1402 is
+  'The Egg' (also in lin2026; here the Dec 14.035377 agrees with SDSS, unlike lin2026's Table 1). The authors
+  call all nine 'local LRD analogues' but say only J0302-0101 shows all LRD hallmarks, J1227+3214 is ambiguous and
+  the other six may have alternative explanations; J1302+2949 and J1415+1936 are clearly variable in ZTF
+  (variable column left empty: qualitative light-curve inspection only). J1443+5201 is radio-detected.
