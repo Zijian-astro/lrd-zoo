@@ -1,8 +1,86 @@
 {
- "updated": "2026-12-20",
+ "updated": "2026-12-21",
  "query": "(ti:\"little red dot\" OR ti:\"little red dots\" OR abs:\"little red dot\" OR abs:\"little red dots\" OR abs:LRDs) AND (cat:astro-ph.GA OR cat:astro-ph.CO OR cat:astro-ph.HE OR cat:astro-ph.SR)",
  "ads": true,
  "papers": [
+  {
+   "arxiv": "2612.30794",
+   "title": "Connecting the dots: evolution of radio emission from little to local red dots",
+   "authors": [
+    "Krisztina Perger",
+    "Judit Fogasy",
+    "Sándor Frey",
+    "Krisztina É. Gabányi"
+   ],
+   "published": "2026-12-18",
+   "primary": "astro-ph.GA",
+   "journal_ref": null,
+   "sample_hint": true,
+   "abstract": "Context. Little red dots (LRDs) discovered by the James Webb Space Telescope (JWST) are active galactic nuclei-like objects only found to be present in the early Universe. They exhibit peculiar characteristics, including a V-shaped spectral energy distribution and the total lack of radio emission. A quest for finding LRD-analogue objects in the more local Universe is on the rise. Aims. To test the compatibility of the recently proposed analogue candidates, the local red dots (LoRDs) with the JWST LRDs, we investigate the radio properties of this large sample of lower-redshift objects, and discuss the implications of the differences between the two groups. Methods. After collecting the radio counterparts of LoRDs from various radio sky surveys between $76$~MHz and $3$~GHz, we analysed the radio continuum spectra of sources with multiple radio associations. Based on the spectra, the expected levels of flux densities were determined for redshifts corresponding to those of LRDs. Results. The radio spectra of LoRDs are generally flat, in agreement with being dominated by active galactic nucleus cores. The LoRD population, if placed at cosmological distances comparable to those of the JWST LRDs, would exhibit observed flux densities in the orders of magnitude of $10-100\\,μ$Jy. Conclusions. The expected levels of radio emission at higher redshifts indicate that the detection of LoRDs would be possible both in noise-reduced stacked images and sensitive targeted observations of indivi",
+   "first_seen": "2026-12-21",
+   "status": "todo"
+  },
+  {
+   "arxiv": "2612.29858",
+   "title": "Photospheric inverse-Compton cooling sets a parsec-scale radio escape threshold in little red dots",
+   "authors": [
+    "Tao An"
+   ],
+   "published": "2026-12-18",
+   "primary": "astro-ph.GA",
+   "journal_ref": null,
+   "sample_hint": false,
+   "abstract": "Little red dots (LRDs) at $z\\gtrsim4$ are bolometrically luminous yet rarely detected in deep radio surveys or stacks, whereas several low-redshift LRD analogs show optically thin megahertz synchrotron emission. Neither sub-parsec free--free absorption nor cosmic microwave background inverse-Compton (IC) cooling accounts for faintness in parsec-scale milligauss fields. Here we show that IC cooling off the reprocessed nuclear radiation field, $u_{\\mathrm{rad}}=L_{\\mathrm{bol}}/(4πr^2 c)$ (equivalent field $B_{\\mathrm{eq,rad}}\\approx84\\;\\mathrm{mG}\\,L_{45}^{1/2}(r/\\mathrm{pc})^{-1}$), defines a spatial escape radius $r_{\\mathrm{esc}}\\approx0.45\\;\\mathrm{pc}\\,L_{45}(ν_{\\mathrm{rest}}/\\mathrm{GHz})^{1/2}(B/\\mathrm{mG})^{-1/2}(v/c)^{-1}$. When dense sub-parsec cocoons slow outflows to $v\\ll c$, $r_{\\mathrm{esc}}$ reaches $\\sim1$--$10$~pc and suppresses synchrotron emission inside $r_{\\mathrm{esc}}$ by two to four orders of magnitude, while the accompanying unabsorbed IC X-rays remain below deep \\textit{Chandra} and \\textit{Einstein Probe} limits. Because $r_{\\mathrm{esc}}$ acts at all redshifts and scales as $(1+z)^{1/2}$ at fixed observing frequency, it accounts for both the $\\approx18\\%$ radio detection rate of local analogs and high-redshift non-detections. The model can be tested with parsec-scale very long baseline interferometry (VLBI) imaging, a gigahertz cooling break ($Δα=0.5$), and sub-$100$~nJy Square Kilometre Array (SKA) and Next Generation Very Large Array (ngVLA) st",
+   "first_seen": "2026-12-21",
+   "status": "todo"
+  },
+  {
+   "arxiv": "2612.29503",
+   "title": "GalaxyFriends: Accelerating the Identification of Rare Objects in Photometric Catalogs with Machine Learning",
+   "authors": [
+    "Anavi Uppal",
+    "Brant E. Robertson",
+    "Tobias J. Looser",
+    "Petra Mengistu",
+    "Qiao Duan",
+    "James A. A. Trussler",
+    "Elster C. Young",
+    "Sophia Geris",
+    "Andrew J. Bunker",
+    "Courtney Carreira",
+    "Kevin Hainline",
+    "Zhiyuan Ji",
+    "Roberto Maiolino",
+    "Pierluigi Rinaldi",
+    "Sandro Tacchella",
+    "Christina C. Williams",
+    "Christopher N. A. Willmer",
+    "Zihao Wu"
+   ],
+   "published": "2026-12-17",
+   "primary": "astro-ph.IM",
+   "journal_ref": null,
+   "sample_hint": true,
+   "abstract": "With the rise of large telescope surveys, searches for new examples of objects of interest have become increasingly computationally-expensive. Effectively leveraging the full power of these survey datasets requires us to design a way to efficiently and inexpensively expand samples of rare object candidates, even when we may only have one candidate currently identified. We present a framework called GalaxyFriends that uses Uniform Manifold Approximation and Projection (UMAP) to perform a similarity search for objects within a photometric catalog. This framework reduces the JWST Advanced Deep Extragalactic Survey (JADES) Data Release 5 (DR5) photometric catalog into a three-dimensional UMAP embedding, and we find that objects that lie near each other in this lower-dimensional map appear visually similar to each other, and also have similar SEDs and object classifications. This map enables the efficient identification of collections of galaxies whose commonalities are not immediately obvious at the catalog level. We demonstrate use-cases for this framework by using GalaxyFriends to identify new mini-quenched galaxy candidates and little red dot candidates missed by other selection methods, and such searches can be expanded to many photometrically-defined object classes. This machine learning framework can be applied to accelerate object identification in large upcoming surveys such as those from the Vera C. Rubin Observatory and the Nancy Grace Roman Space Telescope, and is adva",
+   "first_seen": "2026-12-21",
+   "status": "todo"
+  },
+  {
+   "arxiv": "2612.29499",
+   "title": "The Protocluster Environments of Little Red Dots",
+   "authors": [
+    "Gianluca Castignani",
+    "Rosa Calvi",
+    "Greta Toni"
+   ],
+   "published": "2026-12-17",
+   "primary": "astro-ph.GA",
+   "journal_ref": null,
+   "sample_hint": true,
+   "abstract": "We perform a systematic search for protoclusters around 38 spectroscopically confirmed Little Red Dots (LRDs) at $2.9\\lesssim z_{\\rm spec}\\lesssim10.4$ in COSMOS-Web: (i) we apply the Poisson Probability Method (PPM) to the COSMOS2025 photometric catalogue, and (ii) we identify spectroscopic systems through an LRD-centred search using the COSMOS spectroscopic compilation. We find that 23 of the 38 LRDs ($61^{+7}_{-8}\\%$) are associated with photometric overdensities with radii of $0.3-0.9$ pMpc, and are offset from their peaks by $0.1-0.8$ pMpc. The spectroscopic analysis reveals 13 group-scale haloes hosting 16 LRDs. We examine the spatial distribution of LRDs with respect to known large-scale structures. Four LRDs lie in the centre of a known structure, while 16 are located in the outskirts. The two LRDs at $z\\simeq2.9$ reside in galaxy groups along a $\\simeq13$ pMpc-long filament. Other spatial associations of LRDs, extending over $\\simeq1-6$ pMpc, are found at $z\\simeq4.6$, $5.1$, and $7$. The inferred halo masses of the LRD systems fall within the regime where cold filamentary streams are expected to penetrate the hot halo gas and fuel star formation. The narrow Ly$α$ emission detected in four LRDs implies star formation rates of $\\sim10-100~M_\\odot~{\\rm yr}^{-1}$. The LRDs also accrete efficiently (median $\\logλ_{\\rm Edd}\\simeq-0.9$), with those associated with overdensities exhibiting $\\simeq1.5-1.7$ times higher median Eddington ratios than the others. Our results sug",
+   "first_seen": "2026-12-21",
+   "status": "todo"
+  },
   {
    "arxiv": "2612.29432",
    "title": "Beyond Little Red Dots: a RUBIES Census of Broad-line AGN at $3<z<9$",
@@ -988,7 +1066,12 @@
    "sample_hint": true,
    "abstract": "Gas envelope models of Little Red Dots (LRDs) predict a transition from cool ($T\\sim5000\\,\\mathrm{K}$), gas-enshrouded accretion to an exposed quasar, but observational candidates remain scarce. We identify two blackbody quasars (BBQs), JADES1180 at $z=3.711$ and GTO1215 at $z=4.552$, among 3,553 sources with archival NIRSpec/PRISM spectra. Both show extremely red rest-frame UV ($β_\\mathrm{UV}>2.0$) but blue optical continua ($β_\\mathrm{opt}<-0.75$), where $f_λ\\proptoλ^β$. Their $Λ$-shaped UV-optical continua peak at $λ\\approx3000-4000$ Å and are not reproduced by a quasar template reddened with an SMC-like extinction curve. Under the gas envelope interpretation, UV-to-mid-infrared spectral energy distribution fitting indicates $T_\\mathrm{env}\\approx7600-10300\\,\\mathrm{K}$ and $L_\\mathrm{env}\\simeq(3-15)\\times10^{45}\\,\\mathrm{erg\\,s^{-1}}$, placing both sources just above the typical LRD ranges in temperature and luminosity. Both BBQs show hot-dust emission with $T_\\mathrm{dust}\\simeq1400-1550\\,\\mathrm{K}$ and X-ray emission with $L_\\mathrm{2-10\\,keV}\\simeq(1.3-4.5)\\times10^{44}\\,\\mathrm{erg\\,s^{-1}}$. The gas absorption is $N_\\mathrm{H}<1.5\\times10^{23}\\,\\mathrm{cm^{-2}}$, indicating Compton-thin absorption sightlines. Both also exhibit far-infrared and millimeter detections, suggesting an additional cooler dust component, potentially associated with their host galaxies. These properties are consistent with a transitional phase in which a hotter gaseous envelope partially ex",
    "first_seen": "2026-11-23",
-   "status": "todo"
+   "status": "todo",
+   "pr": {
+    "number": 139,
+    "url": "https://github.com/Zijian-astro/lrd-zoo/pull/139",
+    "title": "Ingest batch 2026-12-21: 4 papers, 1 ignored"
+   }
   },
   {
    "arxiv": "2611.26710",
@@ -4209,7 +4292,12 @@
    "abstract": "One of the most puzzling discoveries since the launch of the James Webb Space Telescope is a numerous population of sources at high redshift nicknamed ``Little Red Dots'' (LRDs). Characterized by broad Balmer emission lines, compact morphologies and v-shaped spectral energy distributions (SEDs) in the rest-frame optical, the nature of LRDs remains elusive. A major challenge is the high redshift nature of LRDs, which makes observations very expensive and difficult. Finding local LRD analogues is a crucial step in unravelling the physical processes giving rise to LRDs, as cheaper observations with many facilities would become available. In this paper, we conduct a search for local LRD analogues by starting from an unbiased parent catalogue of all SDSS objects with broad H$α$ or H$β$ emission lines (both galaxies and quasars) at $0 < z < 0.35$, complemented by archival photometry and spectroscopy. We find that among broad-line objects, $19\\%$ show a v-shaped SED. We then select objects whose SED is well described by a modified black body (MBB), and identify nine local LRD analogues, corresponding to $0.08\\%$ of all objects with broad lines. Among only objects which match the typical continuum and emission line luminosities of LRDs, $5\\%$ display a v-shape and $0.37\\%$ display a MBB-like SED. We recover one previously-identified local LRD analogue (the so-called ``Egg''), validating our methodology. Among the other eight analogues, one (J0302$-$0101) shows all the hallmarks of an",
    "first_seen": "2026-10-18",
    "status": "todo",
-   "doi": "10.48550/arXiv.2608.05267"
+   "doi": "10.48550/arXiv.2608.05267",
+   "pr": {
+    "number": 139,
+    "url": "https://github.com/Zijian-astro/lrd-zoo/pull/139",
+    "title": "Ingest batch 2026-12-21: 4 papers, 1 ignored"
+   }
   },
   {
    "arxiv": "2608.04101",
@@ -4363,7 +4451,12 @@
    "abstract": "We present the statistical properties of H$α$ and H$β$ line absorption in little red dots (LRDs) at $z\\simeq2.5$--7.2 using archival JWST/NIRSpec spectra from the DAWN JWST Archive and complementary NIRSpec/IFU observations. Among 40 LRDs with broad H$α$ and [O~{\\sc iii}] obtained with medium- or high-resolution gratings, 14 objects exhibit H$α$ absorption. We find that the incidence of Balmer line absorption is $\\sim35$\\% ($=14/40$), significantly higher than that in SDSS low-$z$ type 1 AGNs ($\\sim0.04$\\%), demonstrating that Balmer line absorption occurs approximately 850 times more frequently in LRDs than in type 1 AGNs. We combine our 14 detections with 32 additional LRD Balmer absorbers from the literature, yielding a census of 46 absorbers. Their velocities span $Δv_\\mathrm{abs}(\\mathrm{Hα})\\sim-430$ to $+140\\ {\\rm km\\,s^{-1}}$, markedly narrower than the $-800$ to $+1600\\ {\\rm km\\,s^{-1}}$ range of Balmer absorption in SDSS type~1 AGNs, for which our simulations confirm that the velocity difference is too large to be explained by detection incompleteness. The lower absolute absorber velocities in LRDs may partly reflect the shallower gravitational potential at their characteristic BLR radii. We also find that 38 of the 46 absorbers (83\\%) are blueshifted, with only eight redshifted, indicating that most of Balmer absorbers are moving outward. An analytic model with radiation pressure suggests that most absorbers with $N_{\\rm H}\\gtrsim10^{24}\\ {\\rm cm^{-2}}$ remains gra",
    "first_seen": "2026-10-18",
    "status": "todo",
-   "doi": "10.48550/arXiv.2607.26269"
+   "doi": "10.48550/arXiv.2607.26269",
+   "pr": {
+    "number": 139,
+    "url": "https://github.com/Zijian-astro/lrd-zoo/pull/139",
+    "title": "Ingest batch 2026-12-21: 4 papers, 1 ignored"
+   }
   },
   {
    "arxiv": "2607.22835",
@@ -4750,7 +4843,12 @@
    "abstract": "We present our search for little red dots (LRDs) in the \"J1030 field\", a region of the sky around the $z\\sim 6.3$ quasar SDSS J1030+0524, observed by the JWST EIGER program. Over 154 point-like sources selected in a JWST-based photometric catalog, we find five broad line emitters (with $FWHM \\gtrsim 1000\\ \\rm km s^{-1}$) that are red ($F200W - F356W > 0$) and are undetected in the X-rays. We use these sources to derive the bolometric luminosity function (LF) of LRDs at $z = 2.4$ and $z = 4.5$. At $z = 2.4$, the space density of LRDs is only a factor of $\\sim 2$ lower than that of all pre-JWST active galactic nuclei (AGNs) with bolometric luminosity $L_{\\rm bol} \\gtrsim 3 \\times 10^{44}\\ \\rm erg\\ s^{-1}$. At $z = 4.5$, our estimate is consistent with those derived for LRDs based on larger areas of the sky. A similar behaviour is observed in the black hole mass function. More importantly, we study the number density of LRDs from cosmic dawn to cosmic noon. We find that there is no significant evolution in the abundance of LRDs with $L_{\\rm bol} \\gtrsim 3 \\times 10^{44}\\ \\rm erg\\ s^{-1}$ at $z > 2$. We speculate that the drop at $z < 4$ seen by other studies is due to their sampling of only the bright-end of the LRDs LF. At cosmic noon, the abundance of LRDs is $n = 3.4^{+5.6}_{-2.4} \\times 10^{-5}\\ \\rm Mpc^{-3}$, which is a factor of $\\sim 350$ larger than recent model predictions and is comparable with that of X-ray selected AGNs with similar bolometric luminosity. Our result ",
    "first_seen": "2026-10-18",
    "status": "todo",
-   "doi": "10.48550/arXiv.2606.30253"
+   "doi": "10.48550/arXiv.2606.30253",
+   "pr": {
+    "number": 139,
+    "url": "https://github.com/Zijian-astro/lrd-zoo/pull/139",
+    "title": "Ingest batch 2026-12-21: 4 papers, 1 ignored"
+   }
   },
   {
    "arxiv": "2606.29607",
@@ -6925,7 +7023,12 @@
    "first_seen": "2026-10-18",
    "status": "todo",
    "bibcode": "2026ApJ..1004L...2Z",
-   "doi": "10.3847/2041-8213/ae633b"
+   "doi": "10.3847/2041-8213/ae633b",
+   "pr": {
+    "number": 139,
+    "url": "https://github.com/Zijian-astro/lrd-zoo/pull/139",
+    "title": "Ingest batch 2026-12-21: 4 papers, 1 ignored"
+   }
   },
   {
    "arxiv": "2603.10162",
