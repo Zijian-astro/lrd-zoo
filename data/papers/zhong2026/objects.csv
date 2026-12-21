@@ -1,0 +1,2 @@
+id,ra,dec,z,z_type,lrd,spec,xray,notes
+BBQSORS,214.798360,52.096000,1.715,spec,1,ground,det,"Blackbody Quasar and Radio Source; SDSS quasar, radio-loud in UNIONS-VLASS; z from CIII] (z=1.720 from broad MgII); Subaru/PFS spectrum; position = centroid of BBQSORS (tab:properties note b; PFS fiber centroid 0.2 arcsec off); companion galaxy 0.7 arcsec away; candidate transitional LRD at z=1.7, not a JWST object"
