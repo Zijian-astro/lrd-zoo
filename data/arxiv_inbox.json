@@ -1,8 +1,52 @@
 {
- "updated": "2026-12-21",
+ "updated": "2026-12-22",
  "query": "(ti:\"little red dot\" OR ti:\"little red dots\" OR abs:\"little red dot\" OR abs:\"little red dots\" OR abs:LRDs) AND (cat:astro-ph.GA OR cat:astro-ph.CO OR cat:astro-ph.HE OR cat:astro-ph.SR)",
  "ads": true,
  "papers": [
+  {
+   "arxiv": "2612.35148",
+   "title": "From Light Seeds to Quasars via Little Red Dots",
+   "authors": [
+    "Juan Urrutia",
+    "Malcolm Fairbairn",
+    "Ville Vaskonen",
+    "John Ellis"
+   ],
+   "published": "2026-12-21",
+   "primary": "astro-ph.CO",
+   "journal_ref": null,
+   "sample_hint": false,
+   "abstract": "If black holes (BHs) grow below the Eddington rate, the quasars observed at $z \\gtrsim 7.5$ can only be formed by heavy seeds. We argue that a BH growing faster is hidden in an opaque envelope that shines red at its Eddington luminosity, appearing as a Little Red Dot (LRD). Fitting merger-triggered growth to the masses of the quasars and to the LRDs, we find that the envelopes give light seeds the $e$-folds of growth they lack, and that the {abundance and luminosity functions of LRDs require} a BH in nearly every massive halo. The remnants of Pop-III stars are abundant enough, whereas seeds from Lyman--Werner direct collapse are too rare. Even abundant seeds are disfavoured above $\\sim10^5M_\\odot$.",
+   "first_seen": "2026-12-22",
+   "status": "todo"
+  },
+  {
+   "arxiv": "2612.31550",
+   "title": "Nancy Grace Roman Space Telescope: A First Look at the Number Density of Little Red Dots at $z\\approx 2.2$ and 1.6",
+   "authors": [
+    "Bangzheng Sun",
+    "Haojing Yan",
+    "Kyle Finner",
+    "Huimin Qu",
+    "Nikhil Padmanabhan",
+    "Keith Buckholz",
+    "Vihang Mehta",
+    "Gregory L. Walth",
+    "Andreas Faisst",
+    "Yun Wang",
+    "Claudia Scarlata",
+    "Kalina V. Nedkova",
+    "Lado Samushia",
+    "Shun Saito"
+   ],
+   "published": "2026-12-18",
+   "primary": "astro-ph.GA",
+   "journal_ref": null,
+   "sample_hint": true,
+   "abstract": "Little Red Dots (LRDs) are one of the most surprising discoveries from the James Webb Space Telescope. They are abundant at $z\\sim4$--8 but seem to decline in number density towards low redshifts. The decline, however, is not yet well quantified because their number density at lower redshifts remains poorly constrained due to the lack of wide-field optical-to-near-IR imaging and spectroscopy of sufficient spatial and spectral resolutions. The Nancy Grace Roman Space Telescope (Roman) offers an unprecedented opportunity to remedy this problem. Here, we present a first assessment of the LRD number density at $z\\approx 2.2$ and 1.6 using the Roman commissioning data in the Abell~3128 field (0.487~deg$^2$) and the Euclid Deep Field South (0.714~deg$^2$). We selected 72 and 367 compact sources at $m_{158}<24$~mag in the two fields, respectively, which have a V-shaped spectral energy distribution (SED) with the turnover point in either F106 or F087. The Roman prism and grism spectra afford us redshifts for 36 of these sources. Our final sample consists of 16 of them (at $z=1.416$--2.537) that still maintain their V-shaped SEDs after subtracting the emission line contributions from their broad-band fluxes. As the current data cannot assess the widths of their permitted lines, they remain as candidates. Assuming that they are indeed LRDs, they imply number density lower limits of $6.5\\times10^{-7}$~Mpc$^{-3}$ and $2.2\\times10^{-6}$~Mpc$^{-3}$ at $z\\approx 2.2$ and 1.6, respectively. ",
+   "first_seen": "2026-12-22",
+   "status": "todo"
+  },
   {
    "arxiv": "2612.30794",
    "title": "Connecting the dots: evolution of radio emission from little to local red dots",
