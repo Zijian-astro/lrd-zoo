@@ -1,0 +1,28 @@
+key: lin2025
+first_author: Lin
+label: "X. Lin+25"
+authors: "Lin, X., Fan, X., Wang, F., Sun, F., Champagne, J. B., Egami, E., Kakiichi, K., Lyu, J., et al."
+year: 2025
+title: "Bridging Quasars and Little Red Dots: Insights into Broad-Line AGNs at z=5-8 from the First JWST COSMOS-3D Dataset"
+arxiv: "2504.08039"
+doi: "10.3847/1538-4357/ae1b9b"
+selection: grism
+sample_is_lrd: false
+tags: [grism, photometry, variability, miri]
+fields: [COSMOS]
+n_objects: 13
+source_url: "https://arxiv.org/e-print/2504.08039"
+source_note: >-
+  arXiv v2 (accepted by ApJ) LaTeX source, 03_Result.tex Table tab:property "Broad Halpha and Hbeta emitters
+  in this work": ID, RA/Dec as printed (decimal degrees, 4 decimals), grism z, F444W mag, beta_opt.
+  broad_line=1 for all (selection criteria: broad component FWHM > 1000 km/s, S/N > 5); variable=0 for all
+  (Section "Variability": no significant F115W variability between COSMOS-Web and COSMOS-3D, 50-82 rest-frame days).
+  lrd left empty: the paper does not classify individual objects as LRDs (see notes). The ApJ machine-readable
+  table was not reachable from the ingestion environment. Converted with ingest.py.
+notes: >-
+  13 broad-line AGN (12 broad Halpha at z=5-6, 1 broad Hbeta at z=7.646, C3D-z7AGN-1) from the first 10% of the
+  COSMOS-3D NIRCam F444W grism survey, selected without an SED-shape cut. The paper says the 10 with
+  beta_opt > 0 have LRD-like SEDs and the 3 with beta_opt < 0 quasar-like SEDs, but does not call individual
+  objects LRDs; beta_opt is in notes. Five overlap with the Akins+24 COSMOS-Web LRD candidates (Section
+  "Comparison with photometric selected LRDs"). ids: C3D-<paper ID>. Positions rounded to 1e-4 deg (~0.36 arcsec).
+  Published in ApJ (2025; volume not checked).

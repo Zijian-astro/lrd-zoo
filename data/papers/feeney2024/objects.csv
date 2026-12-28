@@ -1,0 +1,15 @@
+id,ra,dec,z,z_type,lrd,notes
+F24-01,3.592097,-30.380469,5.5106,phot,1,row 1 of the paper's Table (no ID given); JWST PID 2756; CIGALE AGN fraction 0.99
+F24-02,3.634261,-30.437710,6.6114,phot,1,row 2 of the paper's Table (no ID given); JWST PID 2756; CIGALE AGN fraction 0.99
+F24-03,177.375518,22.404280,7.7023,phot,1,row 3 of the paper's Table (no ID given); JWST PID 1199; CIGALE AGN fraction 0.68
+F24-04,177.401306,22.429563,4.1407,phot,1,row 4 of the paper's Table (no ID given); JWST PID 1199; CIGALE AGN fraction 0.32
+F24-05,177.4093204,22.465634,9.1109,phot,1,row 5 of the paper's Table (no ID given); JWST PID 1199; CIGALE AGN fraction 0.81
+F24-06,322.396653,0.108467,11.3411,phot,1,row 6 of the paper's Table (no ID given); JWST PID 2767; CIGALE AGN fraction not given (SED not well fit)
+F24-07,3.562758,-30.390941,5.2929,phot,1,row 7 of the paper's Table (no ID given); JWST PID 1176; CIGALE AGN fraction 0.90
+F24-08,15.702524,-49.264881,5.8163,phot,1,row 8 of the paper's Table (no ID given); JWST PID 1176; CIGALE AGN fraction 0.81
+F24-09,53.185419,-27.680834,11.9051,phot,1,row 9 of the paper's Table (no ID given); JWST PID 1176; CIGALE AGN fraction not given (SED not well fit)
+F24-10,53.187655,-27.712561,11.5905,phot,1,row 10 of the paper's Table (no ID given); JWST PID 1176; CIGALE AGN fraction not given (SED not well fit)
+F24-11,53.167202,-27.715468,4.9898,phot,1,row 11 of the paper's Table (no ID given); JWST PID 1176; CIGALE AGN fraction 0.29
+F24-12,64.043419,-24.112786,4.9647,phot,1,row 12 of the paper's Table (no ID given); JWST PID 1176; CIGALE AGN fraction 0.43
+F24-13,64.064852,-24.096925,9.8365,phot,1,row 13 of the paper's Table (no ID given); JWST PID 1176; CIGALE AGN fraction 0.94
+F24-14,171.796909,42.483895,9.3746,phot,1,row 14 of the paper's Table (no ID given); JWST PID 1176; CIGALE AGN fraction 0.87

@@ -1,0 +1,14 @@
+id,ra,dec,z,z_type,field,lrd,spec,broad_line,variable,f444w,notes
+C3D-3878,150.1634,2.4392,5.024,grism,COSMOS,,NIRCam/grism,1,0,24.40,COSMOS-3D ID 3878; broad Halpha; beta_opt=0.50+/-0.16
+C3D-27974,150.0545,2.5261,5.027,grism,COSMOS,,NIRCam/grism,1,0,23.48,COSMOS-3D ID 27974; broad Halpha; beta_opt=-1.69+/-0.05
+C3D-24359,149.9233,2.5396,5.052,grism,COSMOS,,NIRCam/grism,1,0,24.83,COSMOS-3D ID 24359; broad Halpha; beta_opt=1.32+/-0.19
+C3D-20938,150.0664,2.4532,5.120,grism,COSMOS,,NIRCam/grism,1,0,24.56,COSMOS-3D ID 20938; broad Halpha; beta_opt=1.51+/-0.24
+C3D-12739,149.9793,2.4981,5.126,grism,COSMOS,,NIRCam/grism,1,0,24.80,COSMOS-3D ID 12739; broad Halpha; beta_opt=-0.78+/-0.16
+C3D-25997,149.9107,2.5351,5.137,grism,COSMOS,,NIRCam/grism,1,0,24.74,COSMOS-3D ID 25997; broad Halpha; beta_opt=0.93+/-0.15
+C3D-16912,150.1104,2.5043,5.216,grism,COSMOS,,NIRCam/grism,1,0,24.94,COSMOS-3D ID 16912; broad Halpha; beta_opt=0.88+/-0.09
+C3D-23915,149.9034,2.4859,5.317,grism,COSMOS,,NIRCam/grism,1,0,24.45,COSMOS-3D ID 23915; broad Halpha; beta_opt=-0.97+/-0.10
+C3D-17455,149.9729,2.5549,5.345,grism,COSMOS,,NIRCam/grism,1,0,24.48,COSMOS-3D ID 17455; broad Halpha; beta_opt=1.42+/-0.22
+C3D-23756,150.0667,2.4897,5.686,grism,COSMOS,,NIRCam/grism,1,0,25.00,COSMOS-3D ID 23756; broad Halpha; beta_opt=1.50+/-0.13
+C3D-19661,150.0537,2.4058,5.760,grism,COSMOS,,NIRCam/grism,1,0,24.06,COSMOS-3D ID 19661; broad Halpha; beta_opt=0.14+/-0.10
+C3D-18221,150.0586,2.3993,6.061,grism,COSMOS,,NIRCam/grism,1,0,23.23,COSMOS-3D ID 18221; broad Halpha; beta_opt=0.96+/-0.08
+C3D-13852,149.9514,2.4488,7.646,grism,COSMOS,,NIRCam/grism,1,0,23.64,COSMOS-3D ID 13852; broad Hbeta; beta_opt=1.12+/-0.05; C3D-z7AGN-1
