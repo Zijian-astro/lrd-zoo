@@ -1,0 +1,26 @@
+key: yanagisawa2026b
+first_author: Yanagisawa
+authors: "Yanagisawa, H., Ouchi, M., Kiyota, T., Ando, M., Harikane, Y., Kageura, Y., Nakane, M., Ono, Y., Takeda, Y."
+year: 2026
+title: "ATLAS. II. Extremely High Incidence of Balmer Line Absorption with Predominant Blueshifts in LRDs: Statistical Insights through Comparison with Type 1 AGNs"
+arxiv: "2607.26269"
+selection: spectroscopic
+sample_is_lrd: true
+tags: [nirspec]
+fields: [EGS, GOODS-N, GOODS-S, UDS, Abell 2744]
+n_objects: 14
+source_url: "https://arxiv.org/e-print/2607.26269"
+source_note: >-
+  arXiv v1 LaTeX source, emission_properties_table.tex (appendix table tab:balmer_emission_properties,
+  "Reported Halpha Emission Properties of Balmer Absorbers"): only the 14 rows with Ref = "this work" (the LRDs
+  with Halpha absorption detected in this paper; abstract). The table's other 37 positioned rows are a literature
+  compilation (31 JWST and local LRD absorbers from other papers, 6 SDSS type-1 AGN of Shangguan+26) and are
+  not included. RA/Dec as printed (deg, 5 decimals); z = [OIII]5007 systemic redshift (Sect. 3, z_type=spec);
+  spec=NIRSpec/grating and broad_line=1 for all (parent sample = broad-Halpha sources with medium/high-resolution
+  grating spectra, Sect. 2). Converted with ingest.py.
+notes: >-
+  ATLAS paper II. The absorption-search sample is 40 colour+compactness-selected broad-Halpha LRDs from DJA v4.4
+  and NIRSpec/IFU (GO 5664, GO 5015); only the 14 with Halpha absorption are tabulated. JADES-GN-68797 fails the
+  compactness cut but is kept as an LRD by the authors. BT-J1148 colours come from PRISM synthetic photometry.
+  11 of the 14 overlap yanagisawa2026 (ATLAS I) at <0.1 arcsec (BT-159717 = JADES-GS-159717, BT-J1148 = J1148-18404,
+  RUBIES-182791 = RUBIES-UDS-182791); DeepDive-20910, DeepDive-51909 and RUBIES-EGS-49140 are not in ATLAS I.

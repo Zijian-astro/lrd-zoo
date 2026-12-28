@@ -1,0 +1,19 @@
+id,ra,dec,z,z_type,field,lrd,spec,broad_line,xray,notes
+J1030-974,157.57507,5.37915,2.33,grism,J1030,1,NIRCam/grism,1,nondet,"BiRD; lines: HeI, Pagamma, [OI]; F356W=22.37"
+J1030-1017,157.58558,5.40887,2.50,grism,J1030,,NIRCam/grism,1,nondet,"lines: HeI, Pagamma; F356W=24.03; intermediate between LRD and LBD"
+J1030-3646,157.60693,5.42235,2.41,grism,J1030,0,NIRCam/grism,1,nondet,"lines: HeI, Pagamma, Padelta, [SIII]; F356W=24.14"
+J1030-1575,157.58518,5.39816,,,J1030,,NIRCam/grism,,,no line in WFSS spectrum; F356W=24.64
+J1030-9008,157.63721,5.42677,4.50,grism,J1030,1,NIRCam/grism,1,nondet,lines: Halpha; F356W=24.90
+J1030-8511,157.63166,5.41995,4.50,grism,J1030,1,NIRCam/grism,1,nondet,lines: Halpha; F356W=25.29
+J1030-2495,157.58051,5.36899,,,J1030,,NIRCam/grism,,,no line in WFSS spectrum; F356W=25.38
+J1030-8827,157.64115,5.44069,6.4,grism,J1030,,NIRCam/grism,0,,"lines: [OIII], Hbeta; F356W=25.40"
+J1030-990,157.60228,5.45633,,,J1030,,NIRCam/grism,,,no line in WFSS spectrum; F356W=25.63
+J1030-4879,157.60447,5.39907,5.95,grism,J1030,,NIRCam/grism,0,,"lines: [OIII], Hbeta; F356W=25.67"
+J1030-3348,157.60895,5.43500,4.39,grism,J1030,,NIRCam/grism,0,,lines: Halpha; F356W=26.25
+J1030-3557,157.59061,5.38026,,,J1030,,NIRCam/grism,,,no line in WFSS spectrum; F356W=26.46
+J1030-5697,157.62438,5.44310,,,J1030,,NIRCam/grism,,,no line in WFSS spectrum; F356W=26.58
+J1030-6419,157.62694,5.43941,5.7,grism,J1030,,NIRCam/grism,0,,"lines: [OIII], Hbeta; F356W=26.74"
+J1030-1472,157.60510,5.45610,,,J1030,,NIRCam/grism,,,no line in WFSS spectrum; F356W=26.75
+J1030-6351,157.63181,5.45420,2.52,grism,J1030,,NIRCam/grism,0,,"lines: HeI, Pagamma; F356W=26.83; broad component inconclusive (contaminated spectrum)"
+J1030-8589,157.64073,5.44417,,,J1030,,NIRCam/grism,,,no line in WFSS spectrum; F356W=27.05
+J1030-5247,157.60412,5.39300,5.61,grism,J1030,,NIRCam/grism,0,,lines: [OIII]; F356W=27.11; object A8 of Kim+09 (HST/ACS i-dropout)

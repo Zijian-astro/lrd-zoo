@@ -1,0 +1,23 @@
+key: zhong2026
+first_author: Zhong
+facility: SDSS
+authors: "Zhong, Y., Chen, X., Ichikawa, K., Kong, Y., Aoki, K., Yamada, S., Nagao, T., Kido, D., et al."
+year: 2026
+title: "Blackbody Quasar and Radio Source (BBQSORS): A Candidate of Transitional Little Red Dots with a T~10^4 K Blackbody Spectrum"
+arxiv: "2603.13736"
+selection: individual
+sample_is_lrd: true
+tags: [ground-spec, photometry, xray, radio]
+n_objects: 1
+source_url: "https://arxiv.org/e-print/2603.13736"
+source_note: >-
+  arXiv v2 LaTeX source, ms.tex, Table tab:properties ("Summary of the fitting results and physical properties"):
+  header rows give z_CIII]=1.715 and the centroid RA=214.79836, Dec=52.09600 (decimal degrees, footnote b
+  "Centroid of BBQSORS"). xray=det from Sect. "XMM-Newton X-ray Analysis" (3.42 sigma pn detection; 4XMM ~3 sigma).
+  spec=ground (Subaru/PFS, plus SDSS and DESI spectra). Converted with ingest.py.
+notes: >-
+  Single radio-loud, X-ray-detected SDSS quasar at z=1.715 (Subaru/PFS follow-up; selected from the UNIONS-VLASS
+  radio AGN catalogue), proposed as a candidate "transitional" LRD emerging from an LRD-like envelope phase
+  (T~10^4 K blackbody continuum, V-shape near 1400 A rest). Not a JWST object. Broad lines are CIII] and MgII
+  (FWHM > 4000 km/s), not Balmer, so broad_line is left empty. A companion galaxy lies 0.7 arcsec away; the
+  position is the centroid of BBQSORS itself. Accepted for publication in ApJL (no volume/DOI yet), hence year 2026.

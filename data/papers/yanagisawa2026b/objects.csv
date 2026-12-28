@@ -1,0 +1,15 @@
+id,ra,dec,z,z_type,lrd,spec,broad_line,notes
+EGS-47962,214.892480,52.856890,6.72701,spec,1,NIRSpec/grating,1,Table 1 RA/Dec 214.89248 52.85689 (5 decimals); Halpha absorption detected in this paper
+JADES-GN-68797,189.229140,62.146190,5.03923,spec,1,NIRSpec/grating,1,Table 1 RA/Dec 189.22914 62.14619 (5 decimals); Halpha absorption detected in this paper
+RUBIES-EGS-49140,214.892250,52.877410,6.68494,spec,1,NIRSpec/grating,1,Table 1 RA/Dec 214.89225 52.87741 (5 decimals); Halpha absorption detected in this paper
+RUBIES-EGS-42046,214.795370,52.788850,5.27623,spec,1,NIRSpec/grating,1,Table 1 RA/Dec 214.79537 52.78885 (5 decimals); Halpha absorption detected in this paper
+RUBIES-EGS-55604,214.983030,52.956000,6.98354,spec,1,NIRSpec/grating,1,Table 1 RA/Dec 214.98303 52.95600 (5 decimals); Halpha absorption detected in this paper
+DeepDive-20910,214.949020,52.851750,3.71973,spec,1,NIRSpec/grating,1,Table 1 RA/Dec 214.94902 52.85175 (5 decimals); Halpha absorption detected in this paper
+DeepDive-51909,34.454930,-5.132710,4.62577,spec,1,NIRSpec/grating,1,Table 1 RA/Dec 34.45493 -5.13271 (5 decimals); Halpha absorption detected in this paper
+GN-9771,189.281000,62.247300,5.53457,spec,1,NIRSpec/grating,1,Table 1 RA/Dec 189.28100 62.24730 (5 decimals); Halpha absorption detected in this paper
+BT-159717,53.097500,-27.901300,5.07746,spec,1,NIRSpec/grating,1,Table 1 RA/Dec 53.09750 -27.90130 (5 decimals); Halpha absorption detected in this paper
+UNCOVER-4286,3.619200,-30.423300,5.83150,spec,1,NIRSpec/grating,1,Table 1 RA/Dec 3.61920 -30.42330 (5 decimals); Halpha absorption detected in this paper
+GN-15498,189.285500,62.280800,5.08465,spec,1,NIRSpec/grating,1,Table 1 RA/Dec 189.28550 62.28080 (5 decimals); Halpha absorption detected in this paper
+GS-13971,53.138600,-27.790300,5.48161,spec,1,NIRSpec/grating,1,Table 1 RA/Dec 53.13860 -27.79030 (5 decimals); Halpha absorption detected in this paper
+RUBIES-182791,34.213810,-5.087050,4.71492,spec,1,NIRSpec/grating,1,Table 1 RA/Dec 34.21381 -5.08705 (5 decimals); Halpha absorption detected in this paper
+BT-J1148,177.057960,52.862800,5.01148,spec,1,NIRSpec/grating,1,Table 1 RA/Dec 177.05796 52.86280 (5 decimals); Halpha absorption detected in this paper
